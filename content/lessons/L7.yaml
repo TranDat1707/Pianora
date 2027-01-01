@@ -729,3 +729,943 @@ L7M5:
       - {q: "Lần vào thứ ba trong Fugue nhỏ ở đâu?", o: ["Bè trên", "Bè giữa", "Bass"], a: 2, why: "Ô 5 và 6."}
     test: {say: "Fugue nhỏ ở 63 BPM.", play: {tempo: 63, rh: "G4:q@3 E4:e@1 F4@2 G4:q@3 C5@5 | B4:e@5 A4@4 G4@3 F4@2 E4:h@1 | C5:q@2 B4:e@1 C5@2 D5:q@3 G5@5 | F#5:e@5 E5@4 D5@3 C5@2 B4:h@1 | [E4 C5]:h@1,5 [D4 B4]:q@1,4 [E4 G4]@1,3 | [D4 G4]:q@1,3 [D4 B4]@1,5 [G4 C5]:h@1,4 | [A4 C5]:q@2,4 [F4 D5]@1,5 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5", lh: "r:w | r:w | E4:q@1 D4@2 B3:e@4 C4@3 D4@2 B3@4 | C4:q@2 A3@4 G3:h@5 | G3:q@2 E3:e@4 F3@3 G3:q@2 C4@1 | B3:e@1 A3@2 G3@3 F3@4 E3:h@5 | F3:q@2 D3@4 G3@1 G2@5 | C3:w@2"}, pass: 78, real: true}
     sum: ["Lần lượt vào cửa.", "Chủ đề rõ vì bè khác nhường.", "Tô màu bản đồ trước khi chơi."]
+L7M6:
+  - id: L7M6-1
+    title: ["Hình thức sonata", "Sonata form"]
+    min: 19
+    pre: [L7M5-3, L4M9-2, L5M4-4]
+    comps: [theory, repertoire]
+    learn: ["Nhận ra trình bày, phát triển và tái hiện", "Nghe chủ đề hai đổi từ giọng V về giọng I"]
+    why: "Hàng nghìn chương nhạc dùng khung này. Biết khung, bạn luôn biết mình đang ở đâu trong tám trang giấy."
+    know: "Bạn cần nghe được chuyển giọng lên quãng năm."
+    recall: {q: "Từ Đô trưởng lên giọng quãng năm là giọng nào?", o: ["Fa trưởng", "Sol trưởng"], a: 1, why: "Sol là bậc năm của Đô.", from: L5M4-4}
+    idea: |
+      Hai nhân vật từ **hai thị trấn khác nhau** xuất hiện. Câu chuyện đưa họ qua sóng gió. Cuối phim cả hai cùng sống ở **một thị trấn**. Sonata kể đúng câu chuyện đó, bằng giọng.
+    theory: |
+      | Phần | Điều xảy ra | Giọng |
+      |---|---|---|
+      | **Trình bày** | chủ đề 1, cầu, chủ đề 2, kết phần | I, rồi **V** |
+      | **Phát triển** | mảnh chủ đề đi qua nhiều giọng | không ổn định |
+      | **Tái hiện** | cả hai chủ đề trở lại | đều ở **I** |
+
+      Ở giọng thứ, chủ đề 2 thường ở giọng trưởng song song (III).
+
+      **Sonata nhỏ, chương một** do Pianora viết, 24 ô:
+
+      - Ô 1–4 chủ đề 1, ô 5–6 cầu, ô 7–11 chủ đề 2 ở **Sol**
+      - Ô 12–15 phát triển
+      - Ô 16–19 chủ đề 1, ô 20–24 chủ đề 2 ở **Đô**
+
+      Đây là mô hình quen thuộc, không phải khuôn cứng. Haydn và Beethoven thường xuyên chơi đùa với nó.
+    see: {cap: "Trình bày: từ Đô sang Sol.", score: {rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5", chords: "C | C | G7 | C | Am | D7 | G | D7 | G | D7 | G"}}
+    hear: {cap: "Cả chương.", score: {tempo: 108, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2 | A4:q@1 C5@3 E5:h@5 | D5:e@4 E5@5 D5@4 C5@3 A4:h@1 | G#4:q@1 B4@3 D5:h@5 | G4:q@1 B4@2 D5@4 F5@5 | C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | E4:q.@3 F4:e@4 G4:q@5 E4@3 | D4:q.@2 E4:e@3 F4:q@4 D4@2 | E4:q@3 G4@5 C4:h@1 | F4:q@5 D4@3 B3@1 D4@3 | C4:w@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | D3:e@5 A3@1 F3@3 A3@1 D3@5 A3@1 F3@3 A3@1 | B2:e@5 G#3@1 E3@2 G#3@1 B2@5 G#3@1 E3@2 G#3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3:h@5", chords: "C | C | G7 | C | Am | D7 | G | D7 | G | D7 | G | Am | Dm | E7 | G7 | C | C | G7 | C | C | G7 | C | G7 | C"}}
+    guide:
+      - {say: "Chủ đề 2 ở Sol.", play: {tempo: 80, rh: "B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2", lh: "B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5"}}
+      - {say: "Chủ đề 2 trở lại ở Đô.", play: {tempo: 80, rh: "E4:q.@3 F4:e@4 G4:q@5 E4@3 | D4:q.@2 E4:e@3 F4:q@4 D4@2 | E4:q@3 G4@5 C4:h@1 | F4:q@5 D4@3 B3@1 D4@3 | C4:w@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3:h@5"}}
+    solo:
+      - {say: "Phần trình bày.", play: {tempo: 76, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5"}}
+    mistakes:
+      - ["Chỉ tìm giai điệu quen mà không để ý giọng.", "Đánh dấu giọng ở đầu mỗi phần."]
+      - ["Chơi tái hiện như chép lại phần đầu.", "Chủ đề 2 giờ đã về nhà. Cho nó cảm giác yên hơn."]
+    quiz:
+      - {q: "Trong tái hiện, chủ đề 2 ở giọng nào?", o: ["V", "I", "IV"], a: 1, why: "Xung đột giọng được giải quyết."}
+      - {q: "Phần phát triển thường có đặc điểm gì?", o: ["Giọng không ổn định", "Chỉ có chủ đề 2", "Không có nhịp"], a: 0, why: "Chất liệu cũ đi qua nhiều giọng."}
+      - {q: "Ở sonata giọng thứ, chủ đề 2 thường ở đâu?", o: ["ii", "vii°", "III"], a: 2, why: "Giọng trưởng song song."}
+    test: {say: "Trình bày ở 92 BPM.", play: {tempo: 92, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5"}, pass: 80, real: true}
+    sum: ["Hai nhân vật, hai giọng, rồi một giọng.", "Trình bày, phát triển, tái hiện.", "Theo dõi giọng, không chỉ giai điệu."]
+  - id: L7M6-2
+    title: ["Rondo và biến tấu", "Rondo and variations"]
+    min: 17
+    pre: [L7M6-1]
+    comps: [theory, repertoire]
+    learn: ["Nhận ra rondo qua phần trở lại", "Biết điều gì giữ nguyên trong một bộ biến tấu"]
+    why: "Hai hình thức này là chương cuối và chương giữa của rất nhiều sonata. Chúng cũng rất hợp để viết bài của riêng bạn."
+    know: "Bạn cần theo dõi được các phần của một bài dài."
+    recall: {q: "Trong tái hiện sonata, cả hai chủ đề ở giọng nào?", o: ["Giọng chính", "Giọng quãng năm"], a: 0, why: "Câu chuyện đã giải quyết.", from: L7M6-1}
+    idea: |
+      **Rondo** là bài hát có điệp khúc: đi chơi rồi về nhà, đi chỗ khác rồi lại về nhà. **Biến tấu** là cùng một người mặc nhiều bộ đồ. Một bên đổi cảnh, một bên đổi áo.
+    theory: |
+      **Rondo:** A B A, A B A C A, hoặc A B A C A B A.
+      A luôn trở lại ở giọng chính. Các phần giữa gọi là **episode**.
+
+      **Chủ đề và biến tấu:** giữ **hòa âm và độ dài câu**, đổi:
+
+      - nhịp: móc đơn, liên ba, móc kép
+      - giọng: trưởng sang **thứ** (*minore*)
+      - âm vực, kết cấu, nhịp điệu
+
+      Khi chơi A lần ba, đừng chơi y như lần một: đổi cường độ hoặc thêm hoa mỹ nhỏ.
+
+      Trong bộ biến tấu, chọn **một tempo chung** mà biến tấu nhanh nhất vẫn chơi được.
+    see: {cap: "Chủ đề, rồi biến tấu móc đơn.", score: {key: F, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1 | C5:e@5 Bb4@4 A4@3 G4@2 F4@1 G4@2 A4@3 F4@1 | Bb4:e@4 A4@3 G4@2 F4@1 E4:h@1 | F4:e@1 E4@2 F4@1 G4@2 A4@3 G4@2 A4@3 Bb4@4 | G4:e@2 A4@3 G4@2 E4@1 F4:h@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1 | [F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}}
+    hear: {cap: "Chủ đề, biến tấu 1, biến tấu thứ.", score: {key: F, tempo: 84, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1 | C5:e@5 Bb4@4 A4@3 G4@2 F4@1 G4@2 A4@3 F4@1 | Bb4:e@4 A4@3 G4@2 F4@1 E4:h@1 | F4:e@1 E4@2 F4@1 G4@2 A4@3 G4@2 A4@3 Bb4@4 | G4:e@2 A4@3 G4@2 E4@1 F4:h@1 | C5:q@4 Ab4@2 F4@1 Ab4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 Ab4@3 Bb4@4 | G4:h@2 F4@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1 | [F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1 | [F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 Ab3]@3,1"}}
+    guide:
+      - {say: "Biến tấu 1.", play: {key: F, tempo: 66, rh: "C5:e@5 Bb4@4 A4@3 G4@2 F4@1 G4@2 A4@3 F4@1 | Bb4:e@4 A4@3 G4@2 F4@1 E4:h@1 | F4:e@1 E4@2 F4@1 G4@2 A4@3 G4@2 A4@3 Bb4@4 | G4:e@2 A4@3 G4@2 E4@1 F4:h@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}}
+      - {say: "Phần A của Rondo nhỏ.", play: {key: G, time: "2/4", tempo: 66, rh: "D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@3 G4@1 A4@2 B4@3 | A4:q@2 D4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@4 A4@3 F#4@1 A4@3 | G4:h@2", lh: "G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:h@5", chords: "G | D7 | G | D7 | G | D7 | D7 | G"}}
+    solo:
+      - {say: "Phần B của Rondo nhỏ, ở Mi thứ.", play: {key: G, time: "2/4", tempo: 63, rh: "E4:e@1 G4@2 B4@4 G4@2 | F#4:e@2 A4@4 D#4@1 F#4@2 | E4:e@1 G4@2 B4@4 E5@5 | D5:e@5 C5@4 A4@2 F#4@1", lh: "E2:e@5 [G2 B2]@3,1 E2@5 [G2 B2]@3,1 | D#2:e@5 [A2 B2]@2,1 D#2@5 [A2 B2]@2,1 | E2:e@5 [G2 B2]@3,1 E2@5 [G2 B2]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1", chords: "Em | B7 | Em | D7"}}
+      - {say: "Viết một biến tấu.", do: ["Tôi giữ hòa âm của chủ đề", "Tôi chỉ đổi một thứ: nhịp, giọng hoặc âm vực", "Người nghe vẫn nhận ra chủ đề"]}
+    mistakes:
+      - ["Chọn tempo theo chủ đề rồi vỡ ở biến tấu nhanh.", "Thử biến tấu khó nhất trước."]
+      - ["Lao thẳng vào A mỗi lần trở lại.", "Cho một nhịp thở trước khi về nhà."]
+    quiz:
+      - {q: "Trong rondo, phần nào luôn trở lại?", o: ["B", "C", "A"], a: 2, why: "A là điệp khúc."}
+      - {q: "Biến tấu thường giữ điều gì?", o: ["Hòa âm và độ dài câu", "Mọi nốt", "Cường độ"], a: 0, why: "Đó là bộ xương của chủ đề."}
+      - {q: "*Minore* nghĩa là gì?", o: ["Nhỏ dần", "Biến tấu ở giọng thứ", "Chậm hơn"], a: 1, why: "Cùng chủ âm, đổi sang thứ."}
+    test: {say: "Phần A của Rondo nhỏ ở 84 BPM.", play: {key: G, time: "2/4", tempo: 84, rh: "D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@3 G4@1 A4@2 B4@3 | A4:q@2 D4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@4 A4@3 F#4@1 A4@3 | G4:h@2", lh: "G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:h@5", chords: "G | D7 | G | D7 | G | D7 | D7 | G"}, pass: 82, real: true}
+    sum: ["Rondo đổi cảnh, biến tấu đổi áo.", "A luôn về nhà.", "Tempo chọn theo chỗ khó nhất."]
+  - id: L7M6-3
+    title: ["Lập bản đồ tác phẩm", "Mapping a piece"]
+    min: 14
+    pre: [L7M6-2]
+    comps: [theory, memory, repertoire]
+    learn: ["Vẽ bản đồ một trang cho tác phẩm dài", "Dùng bản đồ để chia việc tập"]
+    why: "Một bài tám trang không còn đáng sợ khi nó nằm gọn trên một tờ giấy."
+    know: "Bạn cần nhận ra các hình thức chính."
+    recall: {q: "Rondo và biến tấu khác nhau thế nào?", o: ["Rondo đổi cảnh và trở lại, biến tấu đổi cùng một chủ đề", "Không khác"], a: 0, why: "Một bên có episode, một bên giữ chủ đề.", from: L7M6-2}
+    idea: |
+      Lần đầu tới Hội An, bạn nhìn bản đồ trước: sông ở đâu, chùa Cầu ở đâu. Sau đó mới đi vào từng con hẻm. Đọc nốt từ ô 1 mà chưa có bản đồ là **đi hẻm khi chưa biết sông ở phía nào**.
+    theory: |
+      **Bản đồ một trang gồm năm dòng:**
+
+      1. **Phần:** A, B, phát triển... với số ô
+      2. **Giọng:** ở đầu mỗi phần
+      3. **Chất liệu:** chủ đề nào, lặp lại ở đâu
+      4. **Năng lượng:** từ 1 tới 5, và một đỉnh duy nhất
+      5. **Độ khó:** đánh dấu ba chỗ khó nhất
+
+      **Dùng bản đồ:**
+
+      - Phần lặp lại chỉ học **một lần**, rồi học chỗ **khác nhau**
+      - Bắt đầu tập từ chỗ khó nhất, không từ ô 1
+      - Mỗi buổi chọn ba ô trên bản đồ
+
+      Trong Sonata nhỏ, ô 16–19 giống hệt ô 1–4. Bạn đã có sẵn bốn ô.
+    see: {cap: "Hai lần chủ đề 2. Cùng chất liệu, khác giọng.", score: {rh: "B4:q.@3 C5:e@4 D5:q@5 B4@3 | E4:q.@3 F4:e@4 G4:q@5 E4@3", chords: "G | C"}}
+    hear: {cap: "Nghe Sonata nhỏ và chỉ tay vào bản đồ.", score: {tempo: 108, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2 | A4:q@1 C5@3 E5:h@5 | D5:e@4 E5@5 D5@4 C5@3 A4:h@1 | G#4:q@1 B4@3 D5:h@5 | G4:q@1 B4@2 D5@4 F5@5 | C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | E4:q.@3 F4:e@4 G4:q@5 E4@3 | D4:q.@2 E4:e@3 F4:q@4 D4@2 | E4:q@3 G4@5 C4:h@1 | F4:q@5 D4@3 B3@1 D4@3 | C4:w@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | D3:e@5 A3@1 F3@3 A3@1 D3@5 A3@1 F3@3 A3@1 | B2:e@5 G#3@1 E3@2 G#3@1 B2@5 G#3@1 E3@2 G#3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3:h@5"}}
+    guide:
+      - {say: "Phần phát triển: bốn ô, bốn hòa âm.", play: {tempo: 72, rh: "A4:q@1 C5@3 E5:h@5 | D5:e@4 E5@5 D5@4 C5@3 A4:h@1 | G#4:q@1 B4@3 D5:h@5 | G4:q@1 B4@2 D5@4 F5@5", lh: "C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | D3:e@5 A3@1 F3@3 A3@1 D3@5 A3@1 F3@3 A3@1 | B2:e@5 G#3@1 E3@2 G#3@1 B2@5 G#3@1 E3@2 G#3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1", chords: "Am | Dm | E7 | G7"}}
+      - {say: "Vẽ bản đồ Sonata nhỏ.", do: ["Tôi viết số ô và giọng của từng phần", "Tôi đánh dấu những ô giống hệt nhau", "Tôi chọn một đỉnh năng lượng"]}
+    solo:
+      - {say: "Bản đồ cho bài của bạn.", do: ["Bản đồ vừa một trang", "Tôi biết bao nhiêu ô là lặp lại", "Tôi có ba chỗ khó được đánh dấu"]}
+    mistakes:
+      - ["Bản đồ quá chi tiết, thành chép lại bản nhạc.", "Mỗi phần tối đa một dòng."]
+      - ["Luôn tập từ đầu bài.", "Bắt đầu từ chỗ khó nhất trên bản đồ."]
+    quiz:
+      - {q: "Nên bắt đầu tập từ đâu?", o: ["Ô 1", "Chỗ khó nhất", "Ô cuối cùng luôn luôn"], a: 1, why: "Nó cần nhiều thời gian nhất."}
+      - {q: "Khi một phần lặp lại có thay đổi, nên học gì?", o: ["Chỉ chỗ khác nhau", "Lại từ đầu", "Bỏ qua"], a: 0, why: "Phần giống nhau bạn đã có."}
+      - {q: "Mỗi bài nên có mấy đỉnh chính?", o: ["Năm", "Không có", "Một"], a: 2, why: "Để cả bài có một hướng đi."}
+    test: {say: "Phần phát triển ở 88 BPM.", play: {tempo: 88, rh: "A4:q@1 C5@3 E5:h@5 | D5:e@4 E5@5 D5@4 C5@3 A4:h@1 | G#4:q@1 B4@3 D5:h@5 | G4:q@1 B4@2 D5@4 F5@5", lh: "C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | D3:e@5 A3@1 F3@3 A3@1 D3@5 A3@1 F3@3 A3@1 | B2:e@5 G#3@1 E3@2 G#3@1 B2@5 G#3@1 E3@2 G#3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1"}, pass: 81}
+    sum: ["Một trang cho cả bài.", "Khó trước, dễ sau.", "Giống nhau thì học một lần."]
+L7M7:
+  - id: L7M7-1
+    title: ["Bốn loại trí nhớ", "Four kinds of memory"]
+    min: 14
+    pre: [L7M6-3]
+    comps: [memory]
+    learn: ["Phân biệt trí nhớ tay, tai, mắt và phân tích", "Kiểm tra từng loại riêng"]
+    why: "Trí nhớ tay là thứ biến mất đầu tiên khi hồi hộp. Ba loại kia giữ bạn lại."
+    know: "Bạn cần có bản đồ của bài."
+    recall: {q: "Bản đồ tác phẩm ghi gì ở mỗi phần?", o: ["Mọi nốt", "Ô, giọng, chất liệu, năng lượng"], a: 1, why: "Đủ để biết mình ở đâu.", from: L7M6-3}
+    idea: |
+      Chiếc ghế **bốn chân**: gãy một chân vẫn đứng được. Thuộc bài chỉ bằng ngón tay là ngồi trên ghế một chân. Nó đứng được cho tới khi có người đẩy nhẹ.
+    theory: |
+      | Loại | Là gì | Cách kiểm tra |
+      |---|---|---|
+      | **Tay** | chuỗi cử động | chơi bình thường |
+      | **Tai** | nghe trước trong đầu | hát giai điệu và bass |
+      | **Mắt** | hình trang nhạc, hình phím | nhắm mắt tả lại một ô |
+      | **Phân tích** | hợp âm, hình thức | nói vòng hòa âm không có đàn |
+
+      **Học thuộc từ ngày đầu:** chọn hai ô. Nhìn, **rời mắt**, chơi. Kiểm tra lại với bản nhạc.
+
+      **Trí nhớ tay cần tốc độ thật.** Chơi **rất chậm** sẽ lộ ra chỗ bạn chỉ thuộc bằng tay.
+
+      Nhớ lại nhiều lần cách quãng thường bền hơn đọc lại nhiều lần.
+    see: {cap: "Hai ô để thử: nói tên hợp âm trước khi chơi.", score: {rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1", chords: "C | C"}}
+    hear: {cap: "Nghe chủ đề 1 và hát lại bass: Đô, Đô, Si, Đô.", score: {tempo: 100, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}}
+    guide:
+      - {say: "Nhìn bốn ô trong một phút, rồi chơi không nhìn.", play: {tempo: 76, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}}
+      - {say: "Kiểm tra ba loại còn lại.", do: ["Tôi hát được giai điệu không có đàn", "Tôi nói được bốn hợp âm theo thứ tự", "Tôi tả được thế tay ở ô 3 khi nhắm mắt"]}
+    solo:
+      - {say: "Phép thử chậm.", play: {tempo: 44, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}}
+    mistakes:
+      - ["Chờ chơi trôi chảy rồi mới học thuộc.", "Học thuộc từng hai ô ngay từ đầu."]
+      - ["Đọc lại bản nhạc mỗi khi quên.", "Cố nhớ trong mười giây trước, rồi mới nhìn."]
+    quiz:
+      - {q: "Loại trí nhớ nào dễ mất nhất khi hồi hộp?", o: ["Tay", "Phân tích", "Tai"], a: 0, why: "Nó tự động, nên dễ vỡ khi bạn bắt đầu để ý."}
+      - {q: "Chơi rất chậm kiểm tra điều gì?", o: ["Độ to", "Pedal", "Bạn có chỉ thuộc bằng tay không"], a: 2, why: "Chậm làm chuỗi tự động bị ngắt."}
+      - {q: "Cách kiểm tra trí nhớ phân tích?", o: ["Chơi nhanh", "Nói vòng hòa âm không có đàn", "Nghe bản thu"], a: 1, why: "Không có tay nào giúp bạn."}
+    test: {say: "Chơi thuộc chủ đề 1 ở 92 BPM, che bản nhạc lại.", play: {tempo: 92, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}, pass: 85, real: true}
+    sum: ["Ghế bốn chân.", "Chậm là phép thử thật.", "Nhớ lại tốt hơn đọc lại."]
+  - id: L7M7-2
+    title: ["Điểm khởi động lại", "Restart points"]
+    min: 13
+    pre: [L7M7-1, L3M9-3]
+    comps: [memory, repertoire]
+    learn: ["Đặt các điểm vào lại trong bài", "Nhảy tới điểm bất kỳ không cần chơi từ đầu"]
+    why: "Ai cũng có lúc quên. Khác nhau ở chỗ người chuẩn bị mất nửa giây, người không chuẩn bị phải chơi lại từ đầu."
+    know: "Bạn cần thuộc bài bằng nhiều loại trí nhớ."
+    recall: {q: "Trí nhớ phân tích gồm những gì?", o: ["Hợp âm và hình thức", "Cử động ngón"], a: 0, why: "Nó cho bạn biết đang ở đâu.", from: L7M7-1}
+    idea: |
+      Trò chơi điện tử có **điểm lưu**. Nếu chết ở màn 7, bạn không phải chơi lại từ màn 1. Hãy đặt điểm lưu trong bản nhạc của bạn trước khi cần tới chúng.
+    theory: |
+      **Đặt điểm ở:** đầu mỗi câu hoặc mỗi phần, khoảng **8 ô** một điểm.
+
+      **Mỗi điểm cần bốn thông tin:**
+
+      1. số và tên ("số 3, chủ đề 2")
+      2. hợp âm đầu tiên
+      3. thế tay của hai tay
+      4. nốt giai điệu đầu tiên
+
+      **Luyện:**
+
+      - Chơi các điểm theo thứ tự **ngược**: cuối tới đầu
+      - Rút thăm số, chơi ngay trong ba giây
+      - Nhờ người khác gọi số khi bạn đang chơi
+
+      Khi lỡ trên sân khấu: nhảy tới điểm **kế tiếp**, không quay lại.
+    see: {cap: "Điểm vào của chủ đề 2 ở Sol và phần phát triển.", score: {rh: "B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q@1 C5@3 E5:h@5", lh: "B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1", chords: "G | Am"}}
+    hear: {cap: "Nghe và gọi số khi tới mỗi điểm.", score: {tempo: 108, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5"}}
+    guide:
+      - {say: "Điểm số 2: cầu và vào chủ đề 2.", play: {tempo: 76, rh: "C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2", lh: "C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1"}}
+      - {say: "Đặt điểm cho bài của bạn.", do: ["Có một điểm cho mỗi 8 ô hoặc ít hơn", "Tôi viết bốn thông tin cho mỗi điểm", "Tôi chơi các điểm theo thứ tự ngược"]}
+    solo:
+      - {say: "Rút thăm.", do: ["Tôi bắt đầu được trong ba giây từ tám điểm khác nhau", "Tôi làm lại sau một ngày", "Tôi nhảy tới điểm kế khi đang chơi mà không dừng phách"]}
+    mistakes:
+      - ["Chỉ vào được sau khi chơi hai ô trước đó.", "Nói hợp âm và đặt tay trước, không chơi lấy đà."]
+      - ["Quá nhiều điểm để nhớ.", "Điểm trùng với cấu trúc thì dễ nhớ hơn."]
+    quiz:
+      - {q: "Khi lỡ trên sân khấu nên nhảy đi đâu?", o: ["Điểm trước", "Đầu bài", "Điểm kế tiếp"], a: 2, why: "Người nghe thấy bài vẫn đi tới."}
+      - {q: "Vì sao tập các điểm theo thứ tự ngược?", o: ["Để không dựa vào đà", "Để nhanh hơn"], a: 0, why: "Mỗi điểm phải tự đứng được."}
+      - {q: "Khoảng cách hợp lý giữa các điểm?", o: ["50 ô", "Khoảng 8 ô", "Mỗi nốt"], a: 1, why: "Gần bằng một câu dài."}
+    test: {say: "Kiểm tra lưới an toàn.", do: ["Tám điểm, mỗi điểm vào trong ba giây", "Người khác gọi số ngẫu nhiên và tôi vào đúng", "Tôi làm được cả khi tay lạnh"], pass: 65, real: true}
+    sum: ["Điểm lưu trước khi cần.", "Hợp âm, thế tay, nốt đầu.", "Lỡ thì nhảy về phía trước."]
+  - id: L7M7-3
+    title: ["Tập không đàn", "Mental practice"]
+    min: 12
+    pre: [L7M7-2]
+    comps: [memory, ear]
+    learn: ["Chơi cả câu trong đầu với âm thanh và cảm giác tay", "Dùng thời gian không có đàn để củng cố bài"]
+    why: "Trên xe buýt, trước khi ngủ, khi tay cần nghỉ: bạn vẫn tập được. Nghiên cứu cho thấy tập trong đầu có ích, nhất là khi xen với tập thật."
+    know: "Bạn cần có các điểm vào lại."
+    recall: {q: "Mỗi điểm vào lại cần biết gì đầu tiên?", o: ["Hợp âm và thế tay", "Số trang"], a: 0, why: "Để vào ngay không lấy đà.", from: L7M7-2}
+    idea: |
+      Vận động viên trượt tuyết nhắm mắt trước khi xuất phát, nghiêng người theo **từng khúc cua trong đầu**. Họ đã trượt xong một lần trước khi chạm vào tuyết.
+    theory: |
+      **Bốn mức, khó dần:**
+
+      1. Đọc bản nhạc và **nghe** trong đầu
+      2. Nghe và **cảm** ngón tay, tay để yên
+      3. Không bản nhạc, từng câu
+      4. Cả bài, đúng tempo, kể cả thở và pedal
+
+      **Khi tắc ở đâu** thì đó là chỗ chưa thuộc. Mở bản nhạc, xem đúng ô đó, rồi làm lại.
+
+      **Một buổi:** 5 tới 10 phút, một trang là đủ. Mệt nhanh là bình thường.
+
+      Tập trong đầu **bổ sung** cho tập thật, không thay thế.
+    see: {cap: "Câu để thử. Nhìn một phút rồi nhắm mắt.", score: {key: F, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}}
+    hear: {cap: "Chỉ nghe sau khi bạn đã tự nghe trong đầu.", score: {key: F, tempo: 80, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}}
+    guide:
+      - {say: "Nghe trong đầu trước, rồi chơi để kiểm tra.", play: {key: F, tempo: 66, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}}
+      - {say: "Mức 2 và 3.", do: ["Tôi cảm thấy từng ngón mà tay để yên", "Tôi đi hết câu không mở bản nhạc", "Tôi biết chính xác ô nào bị mờ"]}
+    solo:
+      - {say: "Nghe và chép lại câu ngắn, không thử trước trên đàn.", drill: {gen: earMelody, params: {level: 6}, n: 3}}
+      - {say: "Ba ngày.", do: ["Mỗi ngày tôi tập trong đầu 5 phút", "Tôi chơi thật ngay sau đó", "Tôi ghi lại ô nào rõ lên"]}
+    mistakes:
+      - ["Lướt qua chỗ mờ.", "Dừng lại đúng ở đó. Đó là lý do bạn tập."]
+      - ["Chỉ nhìn nốt mà không nghe âm.", "Hát thầm giai điệu trong khi tưởng tượng."]
+    quiz:
+      - {q: "Chỗ bị tắc trong đầu cho biết gì?", o: ["Bạn chưa thuộc chỗ đó", "Bạn không có khiếu", "Cần chơi to hơn"], a: 0, why: "Nó chỉ đúng nơi cần xem lại."}
+      - {q: "Một buổi tập trong đầu nên dài bao lâu?", o: ["Hai giờ", "5 tới 10 phút", "30 giây"], a: 1, why: "Tập trung cao nên mệt nhanh."}
+      - {q: "Tập trong đầu có thay được tập thật không?", o: ["Có", "Chỉ với bài khó", "Không, nó bổ sung"], a: 2, why: "Tay vẫn cần cử động thật."}
+    test: {say: "Chơi câu sau khi chỉ tập trong đầu, 72 BPM.", play: {key: F, tempo: 72, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}, pass: 82}
+    sum: ["Nghe, cảm, rồi bỏ bản nhạc.", "Chỗ mờ là chỗ cần học.", "Ngắn và xen với tập thật."]
+L7M8:
+  - id: L7M8-1
+    title: ["Diễn thử", "Mock performance"]
+    min: 14
+    pre: [L7M7-3, PH1-3]
+    comps: [repertoire, expression]
+    learn: ["Tổ chức ba lần diễn thử với áp lực tăng dần", "Thu thập dữ liệu thay vì cảm xúc"]
+    why: "Buổi diễn đầu tiên luôn lộ ra những chỗ mà phòng tập giấu đi. Hãy để nó xảy ra trước ngày thật."
+    know: "Bạn cần có chương trình thuộc và điểm vào lại."
+    recall: {q: "Khi nào nên xem lại video buổi diễn?", o: ["Hôm sau", "Ngay lúc vừa xong"], a: 0, why: "Khoảng cách giúp nhìn công bằng.", from: PH1-3}
+    idea: |
+      Diễn tập phòng cháy không đợi tới lúc có cháy. Người ta bấm chuông thật, đi cầu thang thật. Diễn thử cũng phải **giống thật**: quần áo, ghế, cúi chào, một lần duy nhất.
+    theory: |
+      **Ba bậc thang:**
+
+      1. **Máy quay**, một mình. Bấm quay, rời phòng, quay lại và chơi.
+      2. **Một người quen.** Không giải thích trước.
+      3. **Nhóm nhỏ** hoặc đàn lạ.
+
+      **Luật:** một lần, không dừng, không chơi lại.
+
+      **Sau mỗi lần, ghi ba cột:**
+
+      | Ô | Điều xảy ra | Nguyên nhân có thể |
+      |---|---|---|
+
+      Lỗi ở **cùng ô** hai lần là lỗi chuẩn bị. Lỗi **rải rác** thường do tập trung hoặc hồi hộp.
+
+      **Lịch:** hai tuần, một tuần và ba ngày trước.
+    see: {cap: "Câu mở đầu: chỗ quan trọng nhất của mỗi lần diễn thử.", score: {rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}}
+    hear: {cap: "Tưởng tượng hai ô trong đầu rồi mới bắt đầu.", score: {tempo: 108, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}}
+    guide:
+      - {say: "Vào bài lạnh: đứng dậy, ngồi xuống, chơi ngay một lần.", play: {tempo: 92, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}}
+      - {say: "Bậc 1.", do: ["Tôi quay một lần duy nhất, kể cả đi vào và cúi chào", "Tôi không dừng khi vấp", "Tôi điền ba cột vào hôm sau"]}
+    solo:
+      - {say: "Bậc 2 và 3.", do: ["Tôi chơi cho một người mà không xin lỗi trước", "Tôi chơi trên một cây đàn khác hoặc cho nhóm nhỏ", "Tôi so sánh ba bảng ghi chú"]}
+    mistakes:
+      - ["Quay đi quay lại tới khi được bản đẹp.", "Mục đích là dữ liệu của lần **đầu**."]
+      - ["Kết luận \"tôi chơi tệ\".", "Viết số ô và sự việc. Cảm xúc không sửa được ô nào."]
+    quiz:
+      - {q: "Lỗi lặp lại ở cùng một ô thường do đâu?", o: ["Chuẩn bị chưa đủ ở đó", "Xui", "Khán giả"], a: 0, why: "Nó cần được chẩn đoán và tập."}
+      - {q: "Diễn thử nên có mấy lần chơi?", o: ["Tới khi hoàn hảo", "Một", "Mười"], a: 1, why: "Giống như buổi thật."}
+      - {q: "Lần diễn thử cuối nên cách buổi thật bao lâu?", o: ["Một giờ", "Một tháng", "Khoảng ba ngày"], a: 2, why: "Còn thời gian sửa nhỏ và nghỉ."}
+    test: {say: "Kiểm tra ba bậc.", do: ["Tôi đã làm ít nhất hai lần diễn thử trọn vẹn", "Tôi có bảng ghi chú cho mỗi lần", "Ít nhất một lỗi lặp lại đã được chữa"], pass: 65, real: true}
+    sum: ["Giống thật, một lần.", "Máy quay, một người, nhóm nhỏ.", "Ghi sự việc, không ghi phán xét."]
+  - id: L7M8-2
+    title: ["Hồi hộp và hơi thở", "Nerves and breath"]
+    min: 12
+    pre: [L7M8-1]
+    comps: [expression, repertoire]
+    learn: ["Hiểu cơ thể làm gì khi hồi hộp", "Có một thói quen hai phút trước khi chơi"]
+    why: "Người chơi chuyên nghiệp cũng hồi hộp. Họ có một kế hoạch cho nó."
+    know: "Bạn cần đã trải qua ít nhất một lần diễn thử."
+    recall: {q: "Diễn thử nên ghi lại điều gì?", o: ["Ô nào, chuyện gì, vì sao", "Mình dở thế nào"], a: 0, why: "Sự việc thì sửa được.", from: L7M8-1}
+    idea: |
+      Tim đập nhanh trước buổi diễn và tim đập nhanh trước chuyến tàu lượn là **cùng một phản ứng**. Khác ở cái tên bạn đặt cho nó. Nói "mình đang hào hứng" là một cái tên trung thực không kém.
+    theory: |
+      **Cơ thể:** adrenaline làm tim nhanh, tay lạnh, thời gian như trôi nhanh hơn. Vì vậy hầu hết mọi người **chơi nhanh hơn** dự định.
+
+      **Thói quen hai phút:**
+
+      1. Hít vào 4 nhịp, thở ra **6 nhịp**, năm lần. Thở ra dài giúp cơ thể dịu lại.
+      2. Thả vai, mở hàm, cảm nhận hai bàn chân trên sàn.
+      3. Nghe trong đầu **hai ô đầu ở đúng tempo**.
+      4. Nói một câu về **âm nhạc**, không về bản thân: "Câu này mở ra như buổi sáng".
+
+      **Trong khi chơi:** thở ra ở đầu mỗi câu.
+
+      Nếu lo lắng thường xuyên làm bạn mất ngủ hoặc tránh né cuộc sống hằng ngày, nói chuyện với người có chuyên môn là một bước tốt.
+    see: {cap: "Câu dài để tập thở: thở ra ở đầu ô 1 và ô 3.", score: {key: F, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1"}}
+    hear: {cap: "Nghe và thở theo câu.", score: {key: F, tempo: 72, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}}
+    guide:
+      - {say: "Thở ra khi vào mỗi hai ô.", play: {key: F, tempo: 66, rh: "C5:q@4 A4@2 F4@1 A4@2 | Bb4:q@3 G4@1 E4:h@1 | F4:q@1 G4@2 A4@3 Bb4@4 | G4:h@2 F4@1", lh: "[F3 C4]:w@4,1 | [C3 Bb3]:w@5,1 | [F3 C4]:h@4,1 [Bb2 F3]@5,1 | [C3 Bb3]:h@5,1 [F3 A3]@3,1"}}
+      - {say: "Thử thói quen hai phút.", do: ["Năm hơi thở với thở ra dài hơn", "Hai bàn chân chạm sàn, vai thả", "Tôi nghe được hai ô đầu trước khi chơi"]}
+    solo:
+      - {say: "Tạo nhịp tim cao rồi chơi.", do: ["Tôi lên xuống cầu thang hoặc nhảy tại chỗ một phút, ở mức phù hợp sức khỏe", "Tôi làm thói quen hai phút", "Tôi chơi câu mở đầu đúng tempo đã định"]}
+    mistakes:
+      - ["Cố ép mình phải bình tĩnh.", "Cho phép tim đập nhanh và chơi cùng nó."]
+      - ["Vào bài theo nhịp tim.", "Nghe trong đầu hai ô trước khi nhấn phím đầu tiên."]
+    quiz:
+      - {q: "Khi hồi hộp, tempo thường bị gì?", o: ["Chậm lại", "Không đổi", "Nhanh lên"], a: 2, why: "Cảm nhận thời gian thay đổi."}
+      - {q: "Phần nào của hơi thở nên dài hơn?", o: ["Thở ra", "Hít vào", "Nín thở"], a: 0, why: "Thở ra dài giúp cơ thể dịu lại."}
+      - {q: "Câu nói nào có ích hơn trước khi chơi?", o: ["Đừng sai", "Câu này mở ra như buổi sáng", "Ai cũng đang nhìn mình"], a: 1, why: "Nó hướng chú ý vào âm nhạc."}
+    test: {say: "Kiểm tra thói quen.", do: ["Tôi thuộc thói quen hai phút", "Tôi đã dùng nó trong một lần diễn thử", "Bản ghi cho thấy tempo mở đầu gần với tempo đã định"], pass: 65}
+    sum: ["Hồi hộp là năng lượng.", "Thở ra dài, nghe trước hai ô.", "Nghĩ về âm nhạc."]
+  - id: L7M8-3
+    title: ["Phục hồi sau lỗi", "Recovering from slips"]
+    min: 13
+    pre: [L7M8-2]
+    comps: [memory, timing, repertoire]
+    learn: ["Giữ phách và đi tiếp sau một lỗi", "Tập phục hồi một cách có chủ đích"]
+    why: "Khán giả quên một nốt sai trong vài giây. Họ nhớ khoảnh khắc bạn dừng lại và nhăn mặt."
+    know: "Bạn cần có điểm vào lại và một thói quen thở."
+    recall: {q: "Khi hồi hộp, hơi thở nào giúp dịu lại?", o: ["Thở ra dài", "Nín thở"], a: 0, why: "Thở ra dài hơn hít vào.", from: L7M8-2}
+    idea: |
+      Diễn viên xiếc tung hứng làm rơi một quả bóng. Người giỏi **giữ những quả còn lại trên không**, mỉm cười, và nhặt quả kia ở nhịp tới. Người mới dừng cả tiết mục để xin lỗi.
+    theory: |
+      **Bậc thang phục hồi:**
+
+      1. **Nốt sai:** không làm gì. Đi tiếp.
+      2. **Một tay lạc:** giữ tay kia, vào lại ở phách 1.
+      3. **Cả hai lạc:** chơi **bass và hợp âm** của ô đó, vì bạn biết vòng hòa âm.
+      4. **Mất hẳn:** ngân hợp âm, thở, nhảy tới điểm kế.
+
+      **Gương mặt** giữ nguyên. Nhăn mặt là thông báo lỗi cho cả phòng.
+
+      **Tập có chủ đích:** nhờ bạn gọi tên, làm rơi bút, hoặc tự bỏ một ô rồi vào lại.
+
+      **Sau buổi diễn:** mỗi lỗi chỉ được nghĩ tới **một lần**, khi viết bảng ghi chú.
+    see: {cap: "Bộ xương cứu hộ cho chủ đề 1.", score: {rh: "C5:h@1 G5@5 | E5:h@3 C5@1 | B4:h@1 F5@4 | E5:h@3 C5@1", lh: "[C3 G3]:w@5,1 | [C3 G3]:w@5,1 | [B2 G3]:w@5,1 | [C3 G3]:w@5,1", chords: "C | C | G7 | C"}}
+    hear: {cap: "Bản đầy đủ với hai ô chỉ còn bộ xương. Phách không đổi.", score: {tempo: 100, rh: "C5:q E5 G5:h | E5:h C5 | B4:h F5 | E5:q D5 C5:h", lh: "C3:e G3 E3 G3 C3 G3 E3 G3 | [C3 G3]:w | [B2 G3]:w | C3:e G3 E3 G3 C3 G3 E3 G3"}}
+    guide:
+      - {say: "Chơi bộ xương.", play: {tempo: 80, rh: "C5:h@1 G5@5 | E5:h@3 C5@1 | B4:h@1 F5@4 | E5:h@3 C5@1", lh: "[C3 G3]:w@5,1 | [C3 G3]:w@5,1 | [B2 G3]:w@5,1 | [C3 G3]:w@5,1"}}
+      - {say: "Chuyển từ bản đầy đủ sang bộ xương rồi về.", play: {tempo: 80, rh: "C5:q@1 E5@3 G5:h@5 | E5:h@3 C5@1 | B4:h@1 F5@4 | E5:q@3 D5@2 C5:h@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | [C3 G3]:w@5,1 | [B2 G3]:w@5,1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1"}}
+    solo:
+      - {say: "Gây nhiễu.", do: ["Người khác làm ồn hoặc gọi tên tôi khi tôi chơi, và tôi không dừng", "Tôi cố ý bỏ trống một ô rồi vào lại đúng phách", "Mặt tôi trong video không báo lỗi nào"]}
+    mistakes:
+      - ["Quay lại sửa nốt.", "Người nghe phải nghe lỗi hai lần."]
+      - ["Nghĩ về lỗi trong mười ô tiếp theo.", "Nói thầm tên phần kế tiếp để kéo chú ý về phía trước."]
+    quiz:
+      - {q: "Một tay lạc thì làm gì?", o: ["Dừng cả hai", "Giữ tay kia và vào lại ở phách 1", "Chơi lại câu"], a: 1, why: "Một tay đủ giữ dòng nhạc."}
+      - {q: "Biết vòng hòa âm giúp gì khi lạc?", o: ["Chơi được bộ xương", "Chơi nhanh hơn", "Không giúp gì"], a: 0, why: "Bass và hợp âm đủ để bài tiếp tục."}
+      - {q: "Nốt sai đơn lẻ nên xử lý thế nào?", o: ["Chơi lại", "Xin lỗi", "Đi tiếp"], a: 2, why: "Hầu hết người nghe không nhận ra."}
+    test: {say: "Kiểm tra phục hồi.", do: ["Tôi chơi được bộ xương của cả bài", "Tôi qua được ba lần gây nhiễu mà phách không dừng", "Tôi biết điểm vào kế tiếp ở mọi chỗ"], pass: 65, real: true}
+    sum: ["Giữ bóng còn lại trên không.", "Bộ xương cứu bạn.", "Gương mặt cũng biểu diễn."]
+L7M9:
+  - id: L7M9-1
+    title: ["Nốt dẫn đường", "Guide tones"]
+    min: 15
+    pre: [L7M4-1, PD1-4]
+    comps: [improv, ear]
+    learn: ["Nối các nốt 3 và 7 thành một đường", "Trang trí đường đó thành câu solo"]
+    why: "Solo nghe \"đúng hợp âm\" vì nó chạm vào nốt dẫn đường đúng lúc. Học đường này trước, câu hay tới sau."
+    know: "Bạn cần chơi được một head jazz và biết guide tones."
+    recall: {q: "Từ Dm9 sang G13, nốt nào đi xuống nửa cung?", o: ["Đô xuống Si", "La xuống Sol"], a: 0, why: "Nốt 7 thành nốt 3.", from: L7M4-1}
+    idea: |
+      Đi bộ trong rừng theo **các dải ruy băng buộc trên cây**. Giữa hai dải bạn đi đường nào cũng được, hái hoa cũng được. Nhưng bạn luôn tới dải kế tiếp. Nốt dẫn đường là ruy băng.
+    theory: |
+      **Dm7 – G7 – Cmaj7 – Am7.** Đường trên:
+
+      **Đô (7) – Si (3) – Si (7) – La (gốc)**
+
+      Đường này gần như chỉ đi **xuống từng bậc**.
+
+      **Ba bước:**
+
+      1. Chơi đường bằng nốt tròn.
+      2. Thêm nốt **tới gần** từ trên hoặc dưới: bậc liền hoặc nửa cung.
+      3. Đặt nốt dẫn đường ở **phách 1**, lấp phần còn lại tự do.
+
+      Đường thứ hai bắt đầu từ **Fa**: Fa – Fa – Mi – Sol.
+    see: {cap: "Đường nốt tròn, rồi trang trí.", score: {rh: "C5:w@5 | B4:w@4 | B4:w@4 | A4:w@3 | A4:q@3 B4@4 C5:h@5 | C5:q@5 A4@3 B4:h@4 | B4:q@4 D5@5 B4:h@4 | C5:q@5 B4@4 A4:h@3", chords: "Dm7 | G7 | Cmaj7 | Am7 | Dm7 | G7 | Cmaj7 | Am7"}}
+    hear: {cap: "Hai phiên bản trên shell.", score: {tempo: 108, rh: "C5:w@5 | B4:w@4 | B4:w@4 | A4:w@3 | A4:q@3 B4@4 C5:h@5 | C5:q@5 A4@3 B4:h@4 | B4:q@4 D5@5 B4:h@4 | C5:q@5 B4@4 A4:h@3", lh: "[D3 C4]:w@5,1 | [G2 F3]:w@5,1 | [C3 B3]:w@5,1 | [A2 G3]:w@5,1 | [D3 C4]:w@5,1 | [G2 F3]:w@5,1 | [C3 B3]:w@5,1 | [A2 G3]:w@5,1"}}
+    guide:
+      - {say: "Đường nốt tròn.", play: {tempo: 88, rh: "C5:w@5 | B4:w@4 | B4:w@4 | A4:w@3", lh: "[D3 C4]:w@5,1 | [G2 F3]:w@5,1 | [C3 B3]:w@5,1 | [A2 G3]:w@5,1", chords: "Dm7 | G7 | Cmaj7 | Am7"}}
+      - {say: "Trang trí nhẹ.", play: {tempo: 76, rh: "A4:q@3 B4@4 C5:h@5 | C5:q@5 A4@3 B4:h@4 | B4:q@4 D5@5 B4:h@4 | C5:q@5 B4@4 A4:h@3", lh: "[D3 C4]:w@5,1 | [G2 F3]:w@5,1 | [C3 B3]:w@5,1 | [A2 G3]:w@5,1", chords: "Dm7 | G7 | Cmaj7 | Am7"}}
+    solo:
+      - {say: "Câu của bạn.", do: ["Phách 1 của mỗi ô là một nốt dẫn đường", "Tôi chơi ba phiên bản khác nhau", "Không có tay trái, người nghe vẫn đoán được hợp âm đổi"]}
+    mistakes:
+      - ["Chạy âm giai ngang qua chỗ đổi hợp âm.", "Nhắm vào nốt dẫn đường ở phách 1 kế tiếp."]
+      - ["Nốt dẫn đường nào cũng ở phách 1, nghe cứng.", "Khi đã chắc, cho nó tới sớm nửa phách."]
+    quiz:
+      - {q: "Nốt dẫn đường là những nốt nào của hợp âm?", o: ["1 và 5", "3 và 7", "9 và 11"], a: 1, why: "Chúng cho biết loại hợp âm."}
+      - {q: "Nốt 3 của G7 là gì?", o: ["Si", "Rê", "Fa"], a: 0, why: "Sol Si Rê Fa."}
+      - {q: "Cách kiểm tra một câu solo có \"nghe ra hợp âm\" không?", o: ["Chơi nhanh hơn", "Thêm pedal", "Bỏ tay trái và nghe"], a: 2, why: "Câu tốt tự kể được hòa âm."}
+    test: {say: "Câu trang trí ở 96 BPM.", play: {tempo: 96, rh: "A4:q@3 B4@4 C5:h@5 | C5:q@5 A4@3 B4:h@4 | B4:q@4 D5@5 B4:h@4 | C5:q@5 B4@4 A4:h@3", lh: "[D3 C4]:w@5,1 | [G2 F3]:w@5,1 | [C3 B3]:w@5,1 | [A2 G3]:w@5,1"}, pass: 82, real: true}
+    sum: ["Ruy băng trên cây.", "3 và 7 ở phách 1.", "Ở giữa bạn tự do."]
+  - id: L7M9-2
+    title: ["Blues 12 ô", "Twelve-bar blues"]
+    min: 17
+    pre: [L7M9-1, PD1-3]
+    comps: [improv, coordination, rhythm]
+    learn: ["Chơi walking bass cho blues 12 ô", "Solo đơn giản trên bass đi"]
+    why: "Walking bass biến bạn thành cả ban nhạc. Đó là thử thách độc lập hai tay vui nhất trong jazz."
+    know: "Bạn cần solo được trên blues với shell."
+    recall: {q: "Dạng lời ca blues là gì?", o: ["AAB", "ABC"], a: 0, why: "Nói, nói lại, trả lời.", from: PD1-3}
+    idea: |
+      Người dắt chó đi dạo: **bước chân đều**, còn chú chó chạy trước, dừng, ngửi, chạy tiếp. Tay trái là bước chân. Tay phải là chú chó. Sợi dây giữa họ là phách.
+    theory: |
+      **Walking bass:** bốn nốt đen mỗi ô.
+
+      - **Phách 1:** nốt gốc, hoặc nốt của hợp âm
+      - **Phách 2, 3:** nốt hợp âm hoặc âm giai
+      - **Phách 4:** nốt **dẫn** tới gốc kế tiếp, cách một bậc hoặc nửa cung
+
+      Ví dụ C7: Đô Mi Sol La. F7: Fa La Đô Rê.
+
+      Chơi **legato**, nhấn nhẹ phách 2 và 4.
+
+      **Ghép tay phải:** bắt đầu bằng **một** riff lặp. Chỉ vào khi bass chạy không cần nghĩ.
+
+      Học thuộc một chorus bass mẫu trước khi tự nghĩ.
+    see: {cap: "Bass cả 12 ô.", score: {lh: "C3:q@5 E3@3 G3@2 A3@1 | F2:q@5 A2@3 C3@2 D3@1 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | F2:q@5 A2@3 C3@2 D3@1 | Eb3:q@1 D3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | G2:q@5 B2@3 D3@2 F3@1 | F3:q@1 Eb3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | G2:q@4 A2@3 B2@2 G2@4", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}}
+    hear: {cap: "Bass đi với solo mẫu.", score: {tempo: 120, rh: "C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:h Eb4:q3@3 C4:e3@1 C4:q@1 | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | G4:q3@4 F#4:e3@3 F4:q3@2 Eb4:e3@1 F4:h@2 | G4:q3@5 F4:e3@4 Eb4:q3@3 C4:e3@1 C4:h@1 | C4:w@1 | r:w", lh: "C3:q@5 E3@3 G3@2 A3@1 | F2:q@5 A2@3 C3@2 D3@1 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | F2:q@5 A2@3 C3@2 D3@1 | Eb3:q@1 D3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | G2:q@5 B2@3 D3@2 F3@1 | F3:q@1 Eb3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | G2:q@4 A2@3 B2@2 G2@4", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}}
+    guide:
+      - {say: "Bốn ô bass.", play: {tempo: 84, lh: "C3:q@5 E3@3 G3@2 A3@1 | F2:q@5 A2@3 C3@2 D3@1 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5", chords: "C7 | F7 | C7 | C7"}}
+      - {say: "Cả 12 ô.", play: {tempo: 80, lh: "C3:q@5 E3@3 G3@2 A3@1 | F2:q@5 A2@3 C3@2 D3@1 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | F2:q@5 A2@3 C3@2 D3@1 | Eb3:q@1 D3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | G2:q@5 B2@3 D3@2 F3@1 | F3:q@1 Eb3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | G2:q@4 A2@3 B2@2 G2@4", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}}
+    solo:
+      - {say: "Ghép với solo mẫu.", play: {tempo: 76, rh: "C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:h Eb4:q3@3 C4:e3@1 C4:q@1 | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | G4:q3@4 F#4:e3@3 F4:q3@2 Eb4:e3@1 F4:h@2 | G4:q3@5 F4:e3@4 Eb4:q3@3 C4:e3@1 C4:h@1 | C4:w@1 | r:w", lh: "C3:q@5 E3@3 G3@2 A3@1 | F2:q@5 A2@3 C3@2 D3@1 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | F2:q@5 A2@3 C3@2 D3@1 | Eb3:q@1 D3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | G2:q@5 B2@3 D3@2 F3@1 | F3:q@1 Eb3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | G2:q@4 A2@3 B2@2 G2@4", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}}
+      - {say: "Riff của bạn.", do: ["Bass chạy hai chorus không dừng", "Tôi thêm một riff ba nốt ở mỗi câu", "Bass không đổi tempo khi tay phải vào"]}
+    mistakes:
+      - ["Bass dừng khi tay phải chơi khó.", "Làm tay phải đơn giản hơn. Bass không bao giờ dừng."]
+      - ["Mọi nốt bass to như nhau.", "Nhẹ ở 1 và 3, đẩy chút ở 2 và 4."]
+    quiz:
+      - {q: "Phách 4 của walking bass có vai trò gì?", o: ["Nghỉ", "Dẫn tới gốc kế tiếp", "Chơi hợp âm"], a: 1, why: "Nó kéo tai sang ô sau."}
+      - {q: "Khi hai tay vướng nhau, nên đơn giản hóa tay nào?", o: ["Tay phải", "Tay trái", "Cả hai dừng"], a: 0, why: "Nhịp nằm ở bass."}
+      - {q: "Walking bass có mấy nốt mỗi ô 4/4?", o: ["Hai", "Tám", "Bốn"], a: 2, why: "Mỗi phách một bước."}
+    test: {say: "Bass với solo mẫu ở 88 BPM.", play: {tempo: 88, rh: "C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:h Eb4:q3@3 C4:e3@1 C4:q@1 | C4:q3@1 Eb4:e3@2 F4:q3@3 F#4:e3@4 G4:h@5 | r:w | G4:q3@4 F#4:e3@3 F4:q3@2 Eb4:e3@1 F4:h@2 | G4:q3@5 F4:e3@4 Eb4:q3@3 C4:e3@1 C4:h@1 | C4:w@1 | r:w", lh: "C3:q@5 E3@3 G3@2 A3@1 | F2:q@5 A2@3 C3@2 D3@1 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | F2:q@5 A2@3 C3@2 D3@1 | Eb3:q@1 D3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | Bb3:q@1 A3@2 G3@3 E3@5 | G2:q@5 B2@3 D3@2 F3@1 | F3:q@1 Eb3@2 C3@3 A2@5 | C3:q@5 E3@3 G3@2 A3@1 | G2:q@4 A2@3 B2@2 G2@4", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}, pass: 76, real: true}
+    sum: ["Bước chân đều, chú chó tự do.", "Phách 4 dẫn đường.", "Bass không bao giờ dừng."]
+  - id: L7M9-3
+    title: ["Phát triển động cơ", "Motivic development"]
+    min: 15
+    pre: [L7M9-2, PE1-1]
+    comps: [improv, rhythm]
+    learn: ["Giữ một động cơ qua nhiều hợp âm", "Xây solo có hướng đi thay vì nhiều ý rời"]
+    why: "Solo đáng nhớ kể một câu chuyện. Nhân vật chính là động cơ của bạn."
+    know: "Bạn cần solo được trên blues và biết cách biến đổi động cơ."
+    recall: {q: "Yếu tố nào của động cơ dễ nhận ra nhất?", o: ["Tiết tấu", "Cường độ"], a: 0, why: "Người ta nhận ra từ nhịp gõ.", from: PE1-1}
+    idea: |
+      Trong một bộ phim hay, nhân vật chính xuất hiện ở cảnh đầu và **thay đổi dần** qua từng cảnh. Nếu mỗi cảnh một người mới, bạn sẽ không biết phải quan tâm ai.
+    theory: |
+      **Động cơ mẫu:** Sol Si♭ Đô (ngắn, ngắn, dài).
+
+      **Qua 12 ô:**
+
+      - Ô 1: nguyên bản. Ô 2: đổi nốt **cuối** theo F7 (Si♭ xuống **La**)
+      - Ô 3: kéo dài thành câu
+      - Ô 5–6: Si♭ thành **La** để hợp với F7
+      - Ô 9–10: cùng nhịp, đảo hướng
+      - Ô 11: trả lời về Đô
+
+      **Công cụ:** đổi nốt cuối, dời chỗ trong ô, kéo dài, cắt ngắn, đảo.
+
+      **Luật 3:** người nghe cần nghe ý ít nhất **ba lần** mới coi nó là nhân vật.
+    see: {cap: "Bốn ô đầu: nguyên bản, đổi cuối, kéo dài, nghỉ.", score: {rh: "G4:q3@2 Bb4:e3@4 C5:h.@5 | G4:q3@2 Bb4:e3@4 A4:h.@3 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w", chords: "C7 | F7 | C7 | C7"}}
+    hear: {cap: "Một chorus từ một động cơ.", score: {tempo: 116, rh: "G4:q3@2 Bb4:e3@4 C5:h.@5 | G4:q3@2 Bb4:e3@4 A4:h.@3 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | G4:q3@2 A4:e3@3 C5:h.@5 | G4:q3@2 A4:e3@3 F4:h.@1 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | B4:q3@3 D5:e3@5 B4:q3@3 G4:e3@1 B4:h@3 | A4:q3@3 C5:e3@5 A4:q3@3 F4:e3@1 A4:h@3 | G4:q3@5 F4:e3@4 Eb4:q3@3 C4:e3@1 C4:h@1 | r:w", lh: "[C3 Bb3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [C3 Bb3]:w@5,1 | [F2 Eb3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [C3 Bb3]:w@5,1 | [G2 F3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [G2 F3]:w@5,1", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}}
+    guide:
+      - {say: "Bốn ô đầu.", play: {tempo: 84, rh: "G4:q3@2 Bb4:e3@4 C5:h.@5 | G4:q3@2 Bb4:e3@4 A4:h.@3 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w"}}
+      - {say: "Cả chorus, tay phải.", play: {tempo: 84, rh: "G4:q3@2 Bb4:e3@4 C5:h.@5 | G4:q3@2 Bb4:e3@4 A4:h.@3 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | G4:q3@2 A4:e3@3 C5:h.@5 | G4:q3@2 A4:e3@3 F4:h.@1 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | B4:q3@3 D5:e3@5 B4:q3@3 G4:e3@1 B4:h@3 | A4:q3@3 C5:e3@5 A4:q3@3 F4:e3@1 A4:h@3 | G4:q3@5 F4:e3@4 Eb4:q3@3 C4:e3@1 C4:h@1 | r:w"}}
+    solo:
+      - {say: "Với shell.", play: {tempo: 84, rh: "G4:q3@2 Bb4:e3@4 C5:h.@5 | G4:q3@2 Bb4:e3@4 A4:h.@3 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | G4:q3@2 A4:e3@3 C5:h.@5 | G4:q3@2 A4:e3@3 F4:h.@1 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | B4:q3@3 D5:e3@5 B4:q3@3 G4:e3@1 B4:h@3 | A4:q3@3 C5:e3@5 A4:q3@3 F4:e3@1 A4:h@3 | G4:q3@5 F4:e3@4 Eb4:q3@3 C4:e3@1 C4:h@1 | r:w", lh: "[C3 Bb3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [C3 Bb3]:w@5,1 | [F2 Eb3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [C3 Bb3]:w@5,1 | [G2 F3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [G2 F3]:w@5,1", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}}
+      - {say: "Chorus của bạn.", do: ["Tôi dùng một động cơ cho cả 12 ô", "Nó xuất hiện ít nhất năm lần, với ba kiểu biến đổi", "Người nghe hát lại được động cơ"]}
+    mistakes:
+      - ["Bỏ ý sau hai ô vì sợ nhàm.", "Nhàm với bạn thường là rõ với người nghe."]
+      - ["Giữ nguyên nốt dù hợp âm đổi.", "Chỉnh một nốt cho hợp hợp âm mới."]
+    quiz:
+      - {q: "Người nghe cần nghe ý khoảng mấy lần?", o: ["Một", "Mười hai", "Ba"], a: 2, why: "Lặp tạo ra nhân vật."}
+      - {q: "Trên F7, Si♭ trong động cơ được đổi thành gì?", o: ["La", "Si", "Rê"], a: 0, why: "La là nốt 3 của F7."}
+      - {q: "Giữ gì để động cơ còn nhận ra được?", o: ["Cường độ", "Tiết tấu", "Âm vực"], a: 1, why: "Tiết tấu là khuôn mặt của nó."}
+    test: {say: "Cả chorus ở 100 BPM.", play: {tempo: 100, rh: "G4:q3@2 Bb4:e3@4 C5:h.@5 | G4:q3@2 Bb4:e3@4 A4:h.@3 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | G4:q3@2 A4:e3@3 C5:h.@5 | G4:q3@2 A4:e3@3 F4:h.@1 | G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2 | r:w | B4:q3@3 D5:e3@5 B4:q3@3 G4:e3@1 B4:h@3 | A4:q3@3 C5:e3@5 A4:q3@3 F4:e3@1 A4:h@3 | G4:q3@5 F4:e3@4 Eb4:q3@3 C4:e3@1 C4:h@1 | r:w", lh: "[C3 Bb3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [C3 Bb3]:w@5,1 | [F2 Eb3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [C3 Bb3]:w@5,1 | [G2 F3]:w@5,1 | [F2 Eb3]:w@5,1 | [C3 Bb3]:w@5,1 | [G2 F3]:w@5,1", chords: "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"}, pass: 79, real: true}
+    sum: ["Một nhân vật chính.", "Ba lần để nhớ.", "Chỉnh nốt, giữ tiết tấu."]
+  - id: L7M9-4
+    title: ["Chép một đoạn solo", "Transcribing a solo"]
+    min: 16
+    pre: [L7M9-3, L5M6-3]
+    comps: [ear, improv]
+    learn: ["Chép một câu solo bằng tai theo sáu bước", "Biến câu đã chép thành từ vựng của mình"]
+    why: "Mọi người chơi jazz giỏi đều học như thế. Sách cho bạn nốt, tai cho bạn **cách nói**."
+    know: "Bạn cần nghe được bass và hòa âm của một đoạn nhạc."
+    recall: {q: "Khi biến đổi động cơ, nên giữ gì?", o: ["Tiết tấu", "Mọi nốt"], a: 0, why: "Để người nghe còn nhận ra.", from: L7M9-3}
+    idea: |
+      Trẻ con học nói bằng cách **bắt chước** cả giọng điệu, không đọc từ điển. Chép solo là học nói: bạn lấy cả chỗ nhấn, chỗ trễ, chỗ thở.
+    theory: |
+      1. **Chọn** hai tới bốn ô, tempo vừa, âm rõ.
+      2. **Nghe** hai mươi lần. Chưa chạm đàn.
+      3. **Hát** theo, kể cả nhịp và chỗ nhấn.
+      4. **Tìm** trên đàn, từng ba nốt.
+      5. **Chơi cùng** bản thu. Giảm tốc độ nếu cần.
+      6. **Phân tích:** mỗi nốt là số mấy của hợp âm?
+
+      **Biến thành của bạn:** dịch sang ba giọng, đổi nốt cuối, dùng trong một bài khác.
+
+      Viết ra giấy là bước **cuối**, và không bắt buộc.
+
+      Chép để tự học là việc bình thường. Đăng bản chép đầy đủ của người khác có thể liên quan tới bản quyền.
+    see: {cap: "Câu đã chép với số bậc trên C7: 5, ♭7, 1, ♭7, 5.", score: {rh: "G4:q3@2 Bb4:e3@4 C5:q3@5 Bb4:e3@4 G4:h@2", chords: "C7"}}
+    hear: {cap: "Câu để chép. Hát lại trước khi tìm.", score: {tempo: 92, rh: "G4:q3 A4:e3 Bb4:q3 D5:e3 C5:h | r:w", chords: "C7 |"}}
+    guide:
+      - {say: "Câu vừa nghe.", play: {tempo: 76, rh: "G4:q3@1 A4:e3@2 Bb4:q3@3 D5:e3@5 C5:h@4"}}
+      - {say: "Chép câu ngắn bằng tai.", drill: {gen: earMelody, params: {level: 7}, n: 4}}
+    solo:
+      - {say: "Chép thật.", do: ["Tôi chọn hai tới bốn ô từ một bản thu", "Tôi hát được trước khi chơi", "Tôi chơi cùng bản thu ở tempo gốc hoặc chậm hơn"]}
+      - {say: "Dịch sang Fa.", play: {tempo: 76, rh: "C4:q3@1 D4:e3@2 Eb4:q3@3 G4:e3@5 F4:h@4", chords: "F7"}}
+    mistakes:
+      - ["Tìm bản chép sẵn trên mạng.", "Bạn sẽ mất phần quan trọng nhất: luyện tai."]
+      - ["Chọn solo quá dài.", "Hai ô thuộc thật sự hơn hai trang chép dở."]
+    quiz:
+      - {q: "Bước nào đứng trước khi chạm đàn?", o: ["Phân tích", "Hát theo", "Viết ra giấy"], a: 1, why: "Hát được nghĩa là tai đã có."}
+      - {q: "Nên chép dài bao nhiêu lúc đầu?", o: ["Hai tới bốn ô", "Cả bài", "Một nốt"], a: 0, why: "Đủ ngắn để thuộc hẳn."}
+      - {q: "Làm sao để câu chép thành từ vựng của bạn?", o: ["Cất đi", "Chơi y như cũ mãi", "Dịch giọng và dùng trong bài khác"], a: 2, why: "Dùng trong ngữ cảnh mới mới là biết nói."}
+    test: {say: "Chép bằng tai, 5 câu.", drill: {gen: earMelody, params: {level: 7}, n: 5}, pass: 72}
+    sum: ["Nghe, hát, tìm, chơi cùng.", "Hai ô là đủ.", "Dùng lại thì mới là của bạn."]
+PA2:
+  - id: PA2-1
+    title: ["Chọn ấn bản", "Choosing an edition"]
+    min: 12
+    pre: [L7M8-3, L6M4-4]
+    comps: [repertoire]
+    learn: ["Hiểu Urtext và ấn bản biên tập khác nhau thế nào", "Kiểm tra một ấn bản trong năm phút"]
+    why: "Dấu luyến, ngón và pedal trên giấy có khi không phải của tác giả. Biết ai viết gì thì bạn mới chọn được."
+    know: "Bạn cần biết quyết định hoa mỹ theo nguồn."
+    recall: {q: "Khi có hai cách chơi hoa mỹ hợp lý thì làm gì?", o: ["Chọn một và nhất quán", "Đổi mỗi lần"], a: 0, why: "Nhất quán cho thấy chủ ý.", from: L6M4-4}
+    idea: |
+      Một bức thư cổ được đánh máy lại. Người đánh máy sửa chính tả, thêm dấu phẩy, gạch dưới vài chữ. Tiện thật, nhưng bạn cần biết **chữ nào là của người viết thư**.
+    theory: |
+      | Loại | Đặc điểm |
+      |---|---|
+      | **Bản thảo, bản in đầu** | nguồn gốc, có thể có lỗi |
+      | **Urtext** | dựa trên nguồn, ghi chú rõ phần biên tập thêm |
+      | **Biên tập** | thêm ngón, pedal, sắc thái theo ý người biên tập |
+
+      **Năm phút kiểm tra:**
+
+      1. Có **tên** người biên tập và lời giới thiệu không?
+      2. Phần thêm vào có được đánh dấu không, ví dụ trong ngoặc?
+      3. Có chú thích các **nguồn khác nhau** không?
+      4. Khổ chữ và chỗ lật trang có dễ dùng không?
+
+      **Miễn phí:** IMSLP có nhiều bản in cũ. Kiểm tra quy định bản quyền ở nơi bạn sống. Một bản scan cũ thường là bản **biên tập**, không phải Urtext.
+    see: {cap: "Cùng bốn nốt. Dấu staccato có thể là của người biên tập.", score: {rh: "C5:q@1 E5@3 G5:h@5 | C5:q@1' E5@3' G5:h@5"}}
+    hear: {cap: "Hai cách đọc cùng câu.", score: {tempo: 108, rh: "C5:q E5 G5:h | E5:e F5 E5 D5 C5:h | C5:q' E5' G5:h | E5:e F5 E5 D5 C5:h"}}
+    guide:
+      - {say: "Chơi cả hai cách.", play: {tempo: 92, rh: "C5:q@1 E5@3 G5:h@5 | C5:q@1' E5@3' G5:h@5"}}
+      - {say: "So sánh hai ấn bản.", do: ["Tôi tìm hai ấn bản của cùng một trang", "Tôi đánh dấu ít nhất ba chỗ khác nhau", "Tôi biết ấn bản nào ghi rõ phần thêm vào"]}
+    solo:
+      - {say: "Quyết định cho bài của bạn.", do: ["Tôi chọn một ấn bản chính và viết lý do", "Tôi sửa ngón theo tay mình", "Tôi giữ dấu của tác giả trừ khi có lý do"]}
+    mistakes:
+      - ["Tin mọi dấu trên giấy là của tác giả.", "Tìm phần chú thích ở đầu hoặc cuối sách."]
+      - ["Nghĩ Urtext nghĩa là hoàn hảo.", "Người làm Urtext vẫn phải chọn giữa các nguồn."]
+    quiz:
+      - {q: "Urtext khác ấn bản biên tập ở điểm nào?", o: ["Giấy đẹp hơn", "Dễ chơi hơn", "Cho biết phần nào được thêm vào"], a: 2, why: "Nó tách nguồn khỏi ý kiến."}
+      - {q: "Pedal trong bản scan cũ của Bach có thể là của ai?", o: ["Người biên tập", "Chắc chắn của Bach"], a: 0, why: "Thời Bach chưa có pedal đó."}
+      - {q: "Nên làm gì với ngón in sẵn?", o: ["Bắt buộc theo", "Thử, rồi sửa theo tay mình", "Xóa hết"], a: 1, why: "Tay mỗi người khác nhau."}
+    test: {say: "Kiểm tra lựa chọn.", do: ["Tôi biết ai biên tập ấn bản mình dùng", "Tôi chỉ ra được một dấu của tác giả và một dấu được thêm", "Tôi có lý do cho lựa chọn"], pass: 65}
+    sum: ["Ai viết dấu này?", "Urtext ghi rõ phần thêm.", "Ngón là của bạn."]
+  - id: PA2-2
+    title: ["Sonata ba chương", "A three-movement sonata"]
+    min: 26
+    pre: [PA2-1, L7M6-3]
+    comps: [repertoire, technique, memory]
+    learn: ["Học một sonata trọn vẹn theo kế hoạch nhiều tuần", "Chọn tempo cho ba chương liên hệ với nhau"]
+    why: "Giữ ba chương cùng lúc dạy sức bền, trí nhớ và cách kể một câu chuyện dài."
+    know: "Bạn cần lập được bản đồ và hiểu hình thức sonata, rondo."
+    recall: {q: "Nên bắt đầu tập từ đâu trên bản đồ?", o: ["Chỗ khó nhất", "Luôn từ ô 1"], a: 0, why: "Nó cần nhiều thời gian nhất.", from: L7M6-3}
+    idea: |
+      Leo một ngọn núi ba ngày: ngày đầu hăng hái, ngày hai ngắm cảnh, ngày ba **vui vì sắp về**. Không ai chạy hết sức ngày đầu. Sonata ba chương cũng cần chia sức như thế.
+    theory: |
+      **Bộ tập của Pianora:**
+
+      1. **Sonata nhỏ, chương một**, Đô trưởng, hình thức sonata
+      2. **Andante trong vườn** làm chương chậm
+      3. **Rondo nhỏ**, Sol trưởng. Dịch về Đô nếu bạn muốn bộ cùng giọng.
+
+      **Bước tới tác phẩm thật:** Mozart K. 545 (ba chương), Haydn, hoặc Beethoven Op. 49 số 2 (hai chương).
+
+      **Kế hoạch tám tuần:**
+
+      | Tuần | Việc |
+      |---|---|
+      | 1–3 | chỗ khó của **cả ba** chương |
+      | 4–5 | ghép từng chương, học thuộc |
+      | 6 | hai chương liền |
+      | 7 | cả ba, diễn thử |
+      | 8 | giảm tải, diễn |
+
+      Bắt đầu chương ba **ngay tuần 1**, vì nó thường bị bỏ quên.
+    see: {cap: "Chương ba: phần A của Rondo nhỏ.", score: {key: G, time: "2/4", rh: "D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@3 G4@1 A4@2 B4@3 | A4:q@2 D4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@4 A4@3 F#4@1 A4@3 | G4:h@2", lh: "G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:h@5", chords: "G | D7 | G | D7 | G | D7 | D7 | G"}}
+    hear: {cap: "Rondo nhỏ trọn vẹn.", score: {key: G, time: "2/4", tempo: 100, rh: "D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@3 G4@1 A4@2 B4@3 | A4:q@2 D4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@4 A4@3 F#4@1 A4@3 | G4:h@2 | E4:e@1 G4@2 B4@4 G4@2 | F#4:e@2 A4@4 D#4@1 F#4@2 | E4:e@1 G4@2 B4@4 E5@5 | D5:e@5 C5@4 A4@2 F#4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@3 G4@1 A4@2 B4@3 | A4:q@2 D4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@4 A4@3 F#4@1 A4@3 | G4:h@2", lh: "G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:h@5 | E2:e@5 [G2 B2]@3,1 E2@5 [G2 B2]@3,1 | D#2:e@5 [A2 B2]@2,1 D#2@5 [A2 B2]@2,1 | E2:e@5 [G2 B2]@3,1 E2@5 [G2 B2]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:h@5", chords: "G | D7 | G | D7 | G | D7 | D7 | G | Em | B7 | Em | D7 | G | D7 | G | D7 | G | D7 | D7 | G"}}
+    guide:
+      - {say: "Phần phát triển của chương một.", play: {tempo: 84, rh: "A4:q@1 C5@3 E5:h@5 | D5:e@4 E5@5 D5@4 C5@3 A4:h@1 | G#4:q@1 B4@3 D5:h@5 | G4:q@1 B4@2 D5@4 F5@5", lh: "C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | D3:e@5 A3@1 F3@3 A3@1 D3@5 A3@1 F3@3 A3@1 | B2:e@5 G#3@1 E3@2 G#3@1 B2@5 G#3@1 E3@2 G#3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1"}}
+      - {say: "Rondo: chỗ nối B về A.", play: {key: G, time: "2/4", tempo: 72, rh: "E4:e@1 G4@2 B4@4 E5@5 | D5:e@5 C5@4 A4@2 F#4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2"}}
+    solo:
+      - {say: "Chương một.", play: {tempo: 84, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2 | A4:q@1 C5@3 E5:h@5 | D5:e@4 E5@5 D5@4 C5@3 A4:h@1 | G#4:q@1 B4@3 D5:h@5 | G4:q@1 B4@2 D5@4 F5@5 | C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | E4:q.@3 F4:e@4 G4:q@5 E4@3 | D4:q.@2 E4:e@3 F4:q@4 D4@2 | E4:q@3 G4@5 C4:h@1 | F4:q@5 D4@3 B3@1 D4@3 | C4:w@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | D3:e@5 A3@1 F3@3 A3@1 D3@5 A3@1 F3@3 A3@1 | B2:e@5 G#3@1 E3@2 G#3@1 B2@5 G#3@1 E3@2 G#3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3:h@5", chords: "C | C | G7 | C | Am | D7 | G | D7 | G | D7 | G | Am | Dm | E7 | G7 | C | C | G7 | C | C | G7 | C | G7 | C"}}
+      - {say: "Chương ba.", play: {key: G, time: "2/4", tempo: 76, rh: "D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@3 G4@1 A4@2 B4@3 | A4:q@2 D4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@4 A4@3 F#4@1 A4@3 | G4:h@2 | E4:e@1 G4@2 B4@4 G4@2 | F#4:e@2 A4@4 D#4@1 F#4@2 | E4:e@1 G4@2 B4@4 E5@5 | D5:e@5 C5@4 A4@2 F#4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@3 G4@1 A4@2 B4@3 | A4:q@2 D4@1 | D5:e@5 B4@3 G4@1 B4@3 | C5:e@4 A4@2 F#4@1 A4@2 | B4:e@4 A4@3 F#4@1 A4@3 | G4:h@2", lh: "G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:h@5 | E2:e@5 [G2 B2]@3,1 E2@5 [G2 B2]@3,1 | D#2:e@5 [A2 B2]@2,1 D#2@5 [A2 B2]@2,1 | E2:e@5 [G2 B2]@3,1 E2@5 [G2 B2]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:e@5 [B2 D3]@3,1 G2@5 [B2 D3]@3,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | F#2:e@5 [C3 D3]@2,1 F#2@5 [C3 D3]@2,1 | G2:h@5", chords: "G | D7 | G | D7 | G | D7 | D7 | G | Em | B7 | Em | D7 | G | D7 | G | D7 | G | D7 | D7 | G"}}
+    mistakes:
+      - ["Chương một bóng loáng, chương ba chưa biết.", "Chia thời gian theo độ khó, không theo thứ tự."]
+      - ["Nghỉ giữa chương quá ngắn.", "Hạ tay, thở, nghe tempo mới trong đầu."]
+    quiz:
+      - {q: "Tuần đầu nên tập gì?", o: ["Chỉ trang 1", "Chỗ khó của cả ba chương", "Cả sonata nhanh"], a: 1, why: "Khó cần nhiều ngày nhất."}
+      - {q: "K. 545 của Mozart có mấy chương?", o: ["Hai", "Bốn", "Ba"], a: 2, why: "Nhanh, chậm, rondo."}
+      - {q: "Nên làm gì giữa hai chương?", o: ["Hạ tay và nghe tempo mới", "Vỗ tay", "Chơi ngay"], a: 0, why: "Chương mới cần một thế giới mới."}
+    test: {say: "Chương một ở 96 BPM.", play: {tempo: 96, rh: "C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | C5:e@1 D5@2 E5@3 F#5@4 G5:q@5 E5@3 | F#5:q@3 E5@2 D5:h@1 | B4:q.@3 C5:e@4 D5:q@5 B4@3 | A4:q.@2 B4:e@3 C5:q@4 A4@2 | B4:q@3 D5@5 G4:h@1 | C5:q@5 A4@3 F#4@1 A4@3 | G4:w@2 | A4:q@1 C5@3 E5:h@5 | D5:e@4 E5@5 D5@4 C5@3 A4:h@1 | G#4:q@1 B4@3 D5:h@5 | G4:q@1 B4@2 D5@4 F5@5 | C5:q@1 E5@3 G5:h@5 | E5:e@3 F5@4 E5@3 D5@2 C5:h@1 | B4:q@1 D5@2 F5:h@4 | E5:q@3 D5@2 C5:h@1 | E4:q.@3 F4:e@4 G4:q@5 E4@3 | D4:q.@2 E4:e@3 F4:q@4 D4@2 | E4:q@3 G4@5 C4:h@1 | F4:q@5 D4@3 B3@1 D4@3 | C4:w@1", lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 A3@1 F#3@2 A3@1 C3@5 A3@1 F#3@2 A3@1 | G2:e@5 D3@2 B2@3 D3@2 G2:h@5 | C3:e@5 A3@1 E3@3 A3@1 C3@5 A3@1 E3@3 A3@1 | D3:e@5 A3@1 F3@3 A3@1 D3@5 A3@1 F3@3 A3@1 | B2:e@5 G#3@1 E3@2 G#3@1 B2@5 G#3@1 E3@2 G#3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 F3@2 G3@1 B2@5 G3@1 F3@2 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3:h@5", chords: "C | C | G7 | C | Am | D7 | G | D7 | G | D7 | G | Am | Dm | E7 | G7 | C | C | G7 | C | C | G7 | C | G7 | C"}, pass: 80, real: true}
+    sum: ["Ba chương, một câu chuyện.", "Chương ba bắt đầu từ tuần 1.", "Thở giữa các chương."]
+  - id: PA2-3
+    title: ["Chương trình cân bằng", "A balanced program"]
+    min: 13
+    pre: [PA2-2]
+    comps: [repertoire]
+    learn: ["Lập chương trình 20 phút có nhiều thời kỳ", "Lên kế hoạch giữ các bài cũ"]
+    why: "Chương trình cân bằng cho thấy bạn là ai, và giữ bạn khỏi chỉ học một kiểu nhạc."
+    know: "Bạn cần đã học một sonata hoặc bộ nhiều chương."
+    recall: {q: "Chương nào của sonata hay bị bỏ quên?", o: ["Chương ba", "Chương một"], a: 0, why: "Vì thường học sau cùng.", from: PA2-2}
+    idea: |
+      Mâm cơm Việt: món mặn, món canh, món rau, chút chua. Không ai dọn **bốn món kho**. Chương trình của bạn cũng cần canh và rau.
+    theory: |
+      **Khung bốn màu, khoảng 20 phút:**
+
+      1. **Đa âm:** Bach hoặc một fugue nhỏ
+      2. **Cổ điển:** sonata hoặc một chương
+      3. **Lãng mạn hoặc Ấn tượng:** nocturne, prelude
+      4. **Thế kỷ 20, hiện đại hoặc Việt Nam**
+
+      **Kiểm tra cân bằng:** nhanh và chậm, giọng trưởng và thứ, khó tay và khó nhạc.
+
+      **Tỉ lệ độ khó:** một bài thử thách, hai bài vừa, một bài dễ chơi rất đẹp.
+
+      **Giữ bài:** chia ba nhóm. *Đang học* mỗi ngày. *Đang giữ* hai lần một tuần. *Đã cất* một lần một tháng.
+
+      Nếu chọn cho kỳ thi, luôn đọc đề cương chính thức mới nhất.
+    see: {cap: "Hai màu cạnh nhau: fugue rồi nocturne.", score: {rh: "G4:q@3 E4:e@1 F4@2 G4:q@3 C5@5 | C5:q.@5 A4:q@3 Bb4:e@4 A4:q@3"}}
+    hear: {cap: "Fugue nhỏ: màu đa âm.", score: {tempo: 80, rh: "G4:q@3 E4:e@1 F4@2 G4:q@3 C5@5 | B4:e@5 A4@4 G4@3 F4@2 E4:h@1 | C5:q@2 B4:e@1 C5@2 D5:q@3 G5@5 | F#5:e@5 E5@4 D5@3 C5@2 B4:h@1 | [E4 C5]:h@1,5 [D4 B4]:q@1,4 [E4 G4]@1,3 | [D4 G4]:q@1,3 [D4 B4]@1,5 [G4 C5]:h@1,4 | [A4 C5]:q@2,4 [F4 D5]@1,5 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5", lh: "r:w | r:w | E4:q@1 D4@2 B3:e@4 C4@3 D4@2 B3@4 | C4:q@2 A3@4 G3:h@5 | G3:q@2 E3:e@4 F3@3 G3:q@2 C4@1 | B3:e@1 A3@2 G3@3 F3@4 E3:h@5 | F3:q@2 D3@4 G3@1 G2@5 | C3:w@2"}}
+    guide:
+      - {say: "Ôn màu đa âm.", play: {tempo: 60, rh: "G4:q@3 E4:e@1 F4@2 G4:q@3 C5@5 | B4:e@5 A4@4 G4@3 F4@2 E4:h@1 | C5:q@2 B4:e@1 C5@2 D5:q@3 G5@5 | F#5:e@5 E5@4 D5@3 C5@2 B4:h@1 | [E4 C5]:h@1,5 [D4 B4]:q@1,4 [E4 G4]@1,3 | [D4 G4]:q@1,3 [D4 B4]@1,5 [G4 C5]:h@1,4 | [A4 C5]:q@2,4 [F4 D5]@1,5 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5", lh: "r:w | r:w | E4:q@1 D4@2 B3:e@4 C4@3 D4@2 B3@4 | C4:q@2 A3@4 G3:h@5 | G3:q@2 E3:e@4 F3@3 G3:q@2 C4@1 | B3:e@1 A3@2 G3@3 F3@4 E3:h@5 | F3:q@2 D3@4 G3@1 G2@5 | C3:w@2"}}
+      - {say: "Viết chương trình.", do: ["Có ít nhất ba thời kỳ hoặc phong cách", "Tổng thời gian 15 tới 25 phút", "Có một bài tôi chơi rất thoải mái"]}
+    solo:
+      - {say: "Lịch giữ bài.", do: ["Mỗi bài có một nhóm: đang học, đang giữ, đã cất", "Tôi chạy thử cả chương trình một lần", "Tôi viết một câu giới thiệu cho mỗi bài"]}
+    mistakes:
+      - ["Bốn bài cùng thời kỳ và cùng tempo.", "Đổi một bài để có tương phản."]
+      - ["Mọi bài đều ở giới hạn khả năng.", "Chỉ một bài thử thách."]
+    quiz:
+      - {q: "Nên có mấy bài ở mức thử thách?", o: ["Một", "Bốn", "Không bài nào"], a: 0, why: "Để còn sức chơi đẹp."}
+      - {q: "Nhóm \"đang giữ\" nên chơi bao lâu một lần?", o: ["Mỗi năm", "Mỗi giờ", "Khoảng hai lần một tuần"], a: 2, why: "Đủ để không quên."}
+      - {q: "Khi chọn bài thi, nguồn nào là chính?", o: ["Lời khuyên trên mạng", "Đề cương chính thức mới nhất", "Chương trình của bạn bè"], a: 1, why: "Danh sách bài thay đổi theo năm."}
+    test: {say: "Kiểm tra chương trình.", do: ["Ba thời kỳ hoặc phong cách trở lên", "Đã chạy liền một lần", "Có lịch giữ bài cho ba tháng tới"], pass: 65, real: true}
+    sum: ["Mâm cơm đủ món.", "Một bài khó là đủ.", "Giữ bài cũ theo lịch."]
+PF2:
+  - id: PF2-1
+    title: ["Chép hai bè", "Two-voice dictation"]
+    min: 14
+    pre: [PF1-3, L7M5-1]
+    comps: [ear, theory]
+    learn: ["Chép bass và giọng trên của một câu ngắn", "Dùng quãng giữa hai bè để kiểm tra"]
+    why: "Nghe được hai đường cùng lúc là nền của mọi việc chép nhạc, phối nhạc và chơi cùng người khác."
+    know: "Bạn cần chép được một bè và biết quãng thuận."
+    recall: {q: "Ở loài 1, những quãng nào được phép?", o: ["3, 5, 6, 8", "2, 4, 7"], a: 0, why: "Các quãng thuận.", from: L7M5-1}
+    idea: |
+      Trong quán cà phê đông, bạn nghe được chuyện ở bàn bên nếu **chọn** nghe. Lần sau bạn chọn bàn kia. Chép hai bè là chọn từng bàn, rồi ghép câu chuyện.
+    theory: |
+      **Bốn lượt nghe:**
+
+      1. **Khung:** giọng, nhịp, nốt đầu và cuối của mỗi bè
+      2. **Giọng trên**
+      3. **Bass**
+      4. **Kiểm tra:** quãng giữa hai bè ở mỗi phách mạnh
+
+      **Mẹo nghe bass:** hát thầm một quãng tám cao hơn.
+
+      **Kiểm tra bằng lý thuyết:** nếu bạn viết ra một quãng bảy ở phách mạnh của câu đơn giản, hãy nghe lại chỗ đó.
+
+      Viết **nhịp trước**, cao độ sau. Chừa chỗ trống còn hơn đoán bừa.
+    see: {cap: "Câu đã chép. Quãng: 10, 10, 10, 10...", score: {rh: "E4:h@1 G4@3 | F4:h@2 D4@1 | E4:h@1 C4@1 | D4:h@2 C4@1", lh: "C3:h@3 E3@1 | D3:h@2 B2@4 | C3:h@3 A2@5 | B2:h@4 C3@3"}}
+    hear: {cap: "Câu hai bè. Nghe bốn lượt như trên.", score: {tempo: 66, rh: "E4:h@1 G4@3 | F4:h@2 D4@1 | E4:h@1 C4@1 | D4:h@2 C4@1", lh: "C3:h@3 E3@1 | D3:h@2 B2@4 | C3:h@3 A2@5 | B2:h@4 C3@3"}}
+    guide:
+      - {say: "Chơi bass, hát giọng trên.", play: {tempo: 60, lh: "C3:h@3 E3@1 | D3:h@2 B2@4 | C3:h@3 A2@5 | B2:h@4 C3@3"}}
+      - {say: "Ghép để kiểm tra.", play: {tempo: 60, rh: "E4:h@1 G4@3 | F4:h@2 D4@1 | E4:h@1 C4@1 | D4:h@2 C4@1", lh: "C3:h@3 E3@1 | D3:h@2 B2@4 | C3:h@3 A2@5 | B2:h@4 C3@3"}}
+    solo:
+      - {say: "Chép từng bè.", drill: {gen: earMelody, params: {level: 7}, n: 4}}
+      - {say: "Từ nhạc thật.", do: ["Tôi chọn hai ô có hai bè rõ", "Tôi chép nhịp trước", "Tôi kiểm tra quãng ở mỗi phách mạnh"]}
+    mistakes:
+      - ["Cố nghe cả hai bè ngay lượt đầu.", "Mỗi lượt chỉ một việc."]
+      - ["Nghe bass thành nốt của hợp âm khác.", "Hát bass lên một quãng tám rồi tìm."]
+    quiz:
+      - {q: "Lượt nghe đầu tiên để làm gì?", o: ["Viết mọi nốt", "Tìm khung", "Chơi theo"], a: 1, why: "Giọng, nhịp, nốt đầu và cuối."}
+      - {q: "Nên viết gì trước?", o: ["Cao độ", "Cường độ", "Nhịp"], a: 2, why: "Nhịp cho bạn các ô trống để điền."}
+      - {q: "Mẹo để nghe bass rõ hơn?", o: ["Hát lên một quãng tám", "Nghe to hết cỡ"], a: 0, why: "Giọng bạn ở âm vực dễ nhận hơn."}
+    test: {say: "Chép 5 câu.", drill: {gen: earMelody, params: {level: 7}, n: 5}, pass: 75}
+    sum: ["Mỗi lượt một việc.", "Nhịp trước, cao độ sau.", "Quãng là người kiểm tra."]
+  - id: PF2-2
+    title: ["Chép vòng hòa âm", "Harmonic dictation"]
+    min: 14
+    pre: [PF2-1, L7M3-1]
+    comps: [ear, theory, chords]
+    learn: ["Nghe vòng hòa âm bằng bass, loại và chức năng", "Nhận ra hợp âm mượn và át phụ"]
+    why: "Khi nghe ra hòa âm, bạn học một bài hát trong thời gian nghe nó hai lần."
+    know: "Bạn cần chép được bass và biết màu hợp âm mượn."
+    recall: {q: "Nốt dấu hiệu của iv ở Đô trưởng là gì?", o: ["La giáng", "Si"], a: 0, why: "Bậc sáu hạ.", from: L7M3-1}
+    idea: |
+      Nhận ra một người bạn từ xa: trước tiên là **dáng đi**, rồi chiều cao, cuối cùng mới tới nét mặt. Với hợp âm: bass là dáng đi, trưởng hay thứ là chiều cao, màu thêm là nét mặt.
+    theory: |
+      **Ba câu hỏi:**
+
+      1. **Bass** đi đâu? Bước hay nhảy?
+      2. **Trưởng, thứ hay bảy?**
+      3. **Chức năng:** nhà, đi, hay căng?
+
+      **Dấu hiệu nhanh:**
+
+      | Nghe thấy | Nghĩ tới |
+      |---|---|
+      | bậc 4 thăng đi lên | **V/V** |
+      | bậc 6 hạ đi xuống | **iv** hoặc ♭VI |
+      | V rồi bất ngờ buồn | **vi** |
+      | bass xuống từng nấc | thể đảo |
+
+      Hát **nốt lạ**: nó cho biết hợp âm.
+    see: {cap: "Át phụ với Fa thăng, rồi iv với La giáng.", score: {rh: "[E4 G4 C5]:h@1,2,5 [D4 F#4 C5]@1,2,5 | [D4 G4 B4]:w@1,3,5 | [C4 F4 Ab4]:h@1,3,5 [C4 E4 G4]@1,3,5", lh: "C3:h D3 | G2:w | F2:h C3", chords: "C D7 | G | Fm C"}}
+    hear: {cap: "Ba vòng ngắn.", score: {tempo: 63, rh: "[E4 G4 C5]:h [D4 F#4 C5] | [D4 G4 B4]:w | [C4 F4 Ab4]:h [C4 E4 G4] | [D4 G4 B4]:h [C4 E4 A4]", lh: "C3:h D3 | G2:w | F2:h C3 | G2:h A2"}}
+    guide:
+      - {say: "Phân biệt có và không có át phụ.", drill: {gen: earProgression, params: {level: 7, pool: ["I–IV–V–I", "I–V7/V–V–I", "I–vi–IV–V"]}, n: 4}}
+      - {say: "Thêm hợp âm mượn.", drill: {gen: earProgression, params: {level: 7, pool: ["I–IV–I", "I–iv–I", "I–V–vi"]}, n: 4}}
+    solo:
+      - {say: "Trộn tất cả.", drill: {gen: earProgression, params: {level: 7, pool: ["I–V–vi–IV", "I–iv–I", "ii7–V7–Imaj7", "I–V7/V–V–I", "bVI–bVII–I"]}, n: 6}}
+    mistakes:
+      - ["Đoán theo thói quen \"chắc là bốn hợp âm pop\".", "Nghe bass trước khi đoán."]
+      - ["Bỏ qua nốt lạ.", "Hát nó, rồi hỏi nó là bậc mấy."]
+    quiz:
+      - {q: "Nghe bậc 4 thăng đi lên bậc 5, bạn nghĩ tới gì?", o: ["iv", "V/V", "vi"], a: 1, why: "Đó là nốt dẫn của V."}
+      - {q: "Nên nghe gì trước tiên?", o: ["Bass", "Nốt 9", "Nhịp trống"], a: 0, why: "Nó thu hẹp lựa chọn nhanh nhất."}
+      - {q: "V đi tới vi gọi là gì?", o: ["Kết trọn", "Kết nửa", "Kết lừa"], a: 2, why: "Người nghe chờ I mà gặp vi."}
+    test: {say: "Trộn 8 câu.", drill: {gen: earProgression, params: {level: 7, pool: ["I–V–vi–IV", "I–iv–I", "ii7–V7–Imaj7", "I–V7/V–V–I", "bVI–bVII–I"]}, n: 8}, pass: 76}
+    sum: ["Dáng đi, chiều cao, nét mặt.", "Hát nốt lạ.", "Chức năng trước, tên sau."]
+  - id: PF2-3
+    title: ["Nghe chuyển giọng", "Hearing modulation"]
+    min: 13
+    pre: [PF2-2, L7M3-4]
+    comps: [ear, theory]
+    learn: ["Nhận ra khi chủ âm đã đổi", "Xác định giọng mới theo quan hệ với giọng cũ"]
+    why: "Chuyển giọng là lúc người nghe giật mình. Người nghe giỏi biết chuyện gì vừa xảy ra."
+    know: "Bạn cần nghe được vòng hòa âm và hiểu chuyển giọng."
+    recall: {q: "Chuyển giọng xa thường dựa vào gì?", o: ["Một nốt chung", "Nhịp nhanh hơn"], a: 0, why: "Nốt giữ lại nối hai cảnh.", from: L7M3-4}
+    idea: |
+      Bạn ngủ quên trên tàu. Khi tỉnh dậy, bạn nhìn cửa sổ và hỏi: **đây còn là ga cũ không?** Tai cũng làm thế: thử hát "Đô" cũ. Nếu nó không còn nghe như nhà, tàu đã chạy.
+    theory: |
+      **Phép thử chủ âm:** dừng nhạc, hát nốt nghe như **nhà**. So với nhà cũ.
+
+      **Chỉ tạm ghé hay đã chuyển?**
+
+      - **Át phụ:** nốt lạ xuất hiện một lần rồi biến mất
+      - **Chuyển giọng:** có **kết câu** ở giọng mới và nốt lạ ở lại
+
+      **Các đích hay gặp:**
+
+      | Đích | Cảm giác |
+      |---|---|
+      | **V** | sáng hơn, mở ra |
+      | **IV** | dịu, lùi lại |
+      | **vi** hoặc **III** | đổi trưởng và thứ |
+      | **lên một cung** | nâng, kịch tính |
+      | **quãng ba xa** | như mơ |
+    see: {cap: "Từ Đô sang Sol. Fa thăng ở lại và có kết câu.", score: {rh: "[E4 G4 C5]:h [F4 A4 C5] | [E4 G4 C5]:h [E4 A4 C5] | [D4 F#4 C5]:h [D4 G4 B4]", lh: "C3:h F2 | G2:h A2 | D2:h G2", chords: "C F | C/G Am | D7 G"}}
+    hear: {cap: "Chuyển sang V. Cuối câu, hãy hát nhà mới.", score: {tempo: 63, rh: "[E4 G4 C5]:h [F4 A4 C5] | [E4 G4 C5]:h [E4 A4 C5] | [D4 F#4 C5]:h [D4 G4 B4]", lh: "C3:h F2 | G2:h A2 | D2:h G2"}}
+    guide:
+      - {say: "Chơi và hát nhà cũ, rồi nhà mới.", play: {tempo: 54, rh: "[E4 G4 C5]:h [F4 A4 C5] | [E4 G4 C5]:h [E4 A4 C5] | [D4 F#4 C5]:h [D4 G4 B4]", lh: "C3:h F2 | G2:h A2 | D2:h G2"}}
+      - {say: "Nghe một lần ghé V: nhận ra át phụ.", drill: {gen: earProgression, params: {level: 7, pool: ["I–V7/V–V–I", "I–IV–V–I"]}, n: 4}}
+    solo:
+      - {say: "Từ nhạc thật.", do: ["Tôi tìm ba bài có chuyển giọng", "Với mỗi bài, tôi hát được nhà cũ và nhà mới", "Tôi xác định khoảng cách giữa hai giọng"]}
+      - {say: "Nghe điệu thức.", drill: {gen: earScale, params: {level: 7}, n: 4}}
+    mistakes:
+      - ["Gọi mọi nốt lạ là chuyển giọng.", "Chờ kết câu ở giọng mới."]
+      - ["Hát nốt bass thay cho chủ âm.", "Nhà là nốt mà bài có thể kết."]
+    quiz:
+      - {q: "Dấu hiệu chắc nhất của chuyển giọng là gì?", o: ["Một nốt thăng", "Đổi cường độ", "Kết câu ở giọng mới"], a: 2, why: "Tai chấp nhận nhà mới sau kết câu."}
+      - {q: "Chuyển sang V thường cho cảm giác gì?", o: ["Mở ra, sáng hơn", "Kết thúc", "Tối hẳn"], a: 0, why: "Thêm một dấu thăng."}
+      - {q: "Phép thử chủ âm làm thế nào?", o: ["Đếm dấu hóa", "Dừng lại và hát nốt nghe như nhà", "Tìm nốt cao nhất"], a: 1, why: "Tai bạn biết trước khi bạn gọi tên được."}
+    test: {say: "Nhận át phụ và hợp âm mượn, 6 câu.", drill: {gen: earProgression, params: {level: 7, pool: ["I–V7/V–V–I", "I–IV–V–I", "I–iv–I", "bVI–bVII–I"]}, n: 6}, pass: 78}
+    sum: ["Nhà còn ở chỗ cũ không?", "Ghé thì đi, chuyển thì ở lại.", "Kết câu là con dấu."]
+PC2:
+  - id: PC2-1
+    title: ["Thị tấu phần đệm", "Sight-reading accompaniments"]
+    min: 15
+    pre: [PC1-3, L5M9-2]
+    comps: [sight, coordination]
+    learn: ["Chuẩn bị một phần đệm trong hai phút", "Vừa đọc vừa theo dòng của người hát"]
+    why: "Người đệm thường nhận bản nhạc ngay trước buổi tập. Kỹ năng này làm bạn được mời nhiều nhất."
+    know: "Bạn cần thị tấu không dừng và đệm được cho người hát."
+    recall: {q: "Khi thị tấu quá tải, giữ gì trước tiên?", o: ["Phách", "Mọi nốt"], a: 0, why: "Còn phách là còn âm nhạc.", from: L5M9-2}
+    idea: |
+      Phiên dịch viên không đợi câu nói hoàn hảo. Họ nghe, nắm **ý chính**, và nói ngay. Người đệm khi đọc bản mới cũng dịch ý chính, không dịch từng dấu phẩy.
+    theory: |
+      **Hai phút chuẩn bị:**
+
+      1. **Giọng, nhịp, tempo.** Hỏi người hát tempo.
+      2. **Khung:** lặp, D.C., đoạn nghỉ, chỗ kết
+      3. **Chỗ khó nhất:** nhìn, không cần chơi
+      4. **Câu vào của người hát** và chỗ họ lấy hơi
+      5. Chơi thầm hai ô đầu
+
+      **Mắt:** ba dòng. Dòng hát ở **trên**, nhìn bằng khóe mắt. Trọng tâm ở **bass**.
+
+      **Ưu tiên:** bass và nhịp, hợp âm, hoa văn.
+
+      Nếu người hát nhảy ô: nghe **lời**, nhảy theo ngay.
+    see: {cap: "Một câu đệm kiểu thánh ca. Nhìn bass trước.", score: {rh: "[E4 C5]:q@1,5 [E4 C5]@1,5 [F4 D5]@2,5 [G4 E5]@1,4 | [A4 C5]:h@2,4 [G4 B4]@1,3 | [F4 A4]:q@2,4 [G4 B4]@2,4 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5", lh: "[C3 G3]:q@5,1 [C3 G3]@5,1 [B2 G3]@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [D3 A3]:q@5,1 [G2 D3]@5,1 [A2 E3]@5,1 [G2 F3]@5,1 | [C3 G3]:w@5,1"}}
+    hear: {cap: "Câu này ở tempo hát.", score: {tempo: 72, rh: "[E4 C5]:q@1,5 [E4 C5]@1,5 [F4 D5]@2,5 [G4 E5]@1,4 | [A4 C5]:h@2,4 [G4 B4]@1,3 | [F4 A4]:q@2,4 [G4 B4]@2,4 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5", lh: "[C3 G3]:q@5,1 [C3 G3]@5,1 [B2 G3]@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [D3 A3]:q@5,1 [G2 D3]@5,1 [A2 E3]@5,1 [G2 F3]@5,1 | [C3 G3]:w@5,1"}}
+    guide:
+      - {say: "Đọc một lần, chỉ bass và giọng trên.", play: {tempo: 60, rh: "C5:q@4 C5 D5@5 E5@5 | C5:h@4 B4@3 | A4:q@2 B4@3 C5@4 B4@3 | C5:w@4", lh: "C3:h@1 B2@2 | F2:h@5 G2@4 | D3:q@1 G2@4 A2@3 G2@4 | C3:w@1"}}
+      - {say: "Đọc bài mới.", drill: {gen: sightReading, params: {level: 6, tempo: 56}, n: 1}}
+    solo:
+      - {say: "Đủ nốt.", play: {tempo: 56, rh: "[E4 C5]:q@1,5 [E4 C5]@1,5 [F4 D5]@2,5 [G4 E5]@1,4 | [A4 C5]:h@2,4 [G4 B4]@1,3 | [F4 A4]:q@2,4 [G4 B4]@2,4 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5", lh: "[C3 G3]:q@5,1 [C3 G3]@5,1 [B2 G3]@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [D3 A3]:q@5,1 [G2 D3]@5,1 [A2 E3]@5,1 [G2 F3]@5,1 | [C3 G3]:w@5,1"}}
+      - {say: "Hai phút rồi chơi.", do: ["Tôi lấy một bài có phần hát mà chưa từng chơi", "Tôi chỉ chuẩn bị hai phút", "Tôi chơi tới cuối trong khi có người hát hoặc tôi tự hát"]}
+    mistakes:
+      - ["Dùng hai phút để chơi dòng đầu.", "Nhìn cả bài trước, chơi sau."]
+      - ["Nhìn xuống tay và mất người hát.", "Giữ mắt trên giấy, tai ở người hát."]
+    quiz:
+      - {q: "Trong hai phút, việc nào quan trọng nhất?", o: ["Hiểu khung và chỗ khó", "Chơi dòng đầu thật đẹp", "Viết ngón"], a: 0, why: "Bất ngờ lớn nhất là cấu trúc."}
+      - {q: "Khi người hát nhảy ô, bạn làm gì?", o: ["Dừng lại", "Nghe lời và nhảy theo", "Chơi tiếp bản của mình"], a: 1, why: "Khán giả nghe người hát."}
+      - {q: "Ưu tiên khi quá tải?", o: ["Hoa văn", "Nốt trong", "Bass và nhịp"], a: 2, why: "Đó là sàn của người hát."}
+    test: {say: "Bài mới, đọc một lần.", drill: {gen: sightReading, params: {level: 6, tempo: 60}, n: 1}, pass: 70, real: true}
+    sum: ["Hai phút cho khung.", "Bass là sàn nhà.", "Tai ở người hát."]
+  - id: PC2-2
+    title: ["Rút gọn phần đệm", "Simplifying on the fly"]
+    min: 14
+    pre: [PC2-1]
+    comps: [coordination, sight, chords]
+    learn: ["Rút một phần đệm dày thành bản chơi được", "Giữ đúng thứ người hát cần"]
+    why: "Bản rút gọn dàn nhạc có khi cần ba tay. Người đệm giỏi biết bỏ gì mà không ai thấy thiếu."
+    know: "Bạn cần ưu tiên được khi đọc bản mới."
+    recall: {q: "Mắt người đệm nên đặt trọng tâm ở đâu?", o: ["Bass", "Nốt cao nhất"], a: 0, why: "Bass cho hòa âm và nhịp.", from: PC2-1}
+    idea: |
+      Chuyển nhà với chiếc xe nhỏ: lấy giường, bếp, tài liệu. Để lại bộ sưu tập chai. Người nhận nhà mới **không biết bạn đã bỏ gì**, miễn là có giường để ngủ.
+    theory: |
+      **Giữ theo thứ tự:**
+
+      1. **Nhịp** và bass ở phách mạnh
+      2. **Hòa âm** đủ 3 và 7
+      3. **Tín hiệu vào:** giai điệu ngay trước khi người hát vào
+      4. **Đối đáp** với người hát
+
+      **Bỏ trước:** nốt gấp đôi quãng tám, nốt trong, tremolo, chạy nhanh giữa hai nốt mốc.
+
+      **Kỹ thuật:**
+
+      - quãng tám thành nốt đơn
+      - móc kép thành móc đơn
+      - hai nốt ngoài thay cho hợp âm đầy
+      - tremolo thành hợp âm ngân
+
+      Quyết định **trước** buổi tập và viết bằng bút chì. Với tác phẩm dự thi, hỏi người hướng dẫn trước khi sửa.
+    see: {cap: "Bản đủ và bản rút của cùng hai ô.", score: {rh: "[E4 C5]:q@1,5 [E4 C5]@1,5 [F4 D5]@2,5 [G4 E5]@1,4 | C5:q@4 C5 D5@5 E5@5", lh: "[C3 G3]:q@5,1 [C3 G3]@5,1 [B2 G3]@5,1 [C3 G3]@5,1 | C3:h@1 B2@2"}}
+    hear: {cap: "Bản đủ, rồi bản rút. Hòa âm vẫn còn.", score: {tempo: 72, rh: "[E4 C5]:q@1,5 [E4 C5]@1,5 [F4 D5]@2,5 [G4 E5]@1,4 | [A4 C5]:h@2,4 [G4 B4]@1,3 | [F4 A4]:q@2,4 [G4 B4]@2,4 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5 | C5:q@4 C5 D5@5 E5@5 | C5:h@4 B4@3 | A4:q@2 B4@3 C5@4 B4@3 | C5:w@4", lh: "[C3 G3]:q@5,1 [C3 G3]@5,1 [B2 G3]@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [D3 A3]:q@5,1 [G2 D3]@5,1 [A2 E3]@5,1 [G2 F3]@5,1 | [C3 G3]:w@5,1 | C3:h@1 B2@2 | F2:h@5 G2@4 | D3:q@1 G2@4 A2@3 G2@4 | C3:w@1"}}
+    guide:
+      - {say: "Bản rút.", play: {tempo: 76, rh: "C5:q@4 C5 D5@5 E5@5 | C5:h@4 B4@3 | A4:q@2 B4@3 C5@4 B4@3 | C5:w@4", lh: "C3:h@1 B2@2 | F2:h@5 G2@4 | D3:q@1 G2@4 A2@3 G2@4 | C3:w@1"}}
+      - {say: "Chuyển từ đủ sang rút mà phách không đổi.", play: {tempo: 58, rh: "[E4 C5]:q@1,5 [E4 C5]@1,5 [F4 D5]@2,5 [G4 E5]@1,4 | [A4 C5]:h@2,4 [G4 B4]@1,3 | [F4 A4]:q@2,4 [G4 B4]@2,4 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5 | C5:q@4 C5 D5@5 E5@5 | C5:h@4 B4@3 | A4:q@2 B4@3 C5@4 B4@3 | C5:w@4", lh: "[C3 G3]:q@5,1 [C3 G3]@5,1 [B2 G3]@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [D3 A3]:q@5,1 [G2 D3]@5,1 [A2 E3]@5,1 [G2 F3]@5,1 | [C3 G3]:w@5,1 | C3:h@1 B2@2 | F2:h@5 G2@4 | D3:q@1 G2@4 A2@3 G2@4 | C3:w@1"}}
+    solo:
+      - {say: "Rút một trang thật.", do: ["Tôi đánh dấu những nốt sẽ bỏ", "Bass và nhịp còn nguyên", "Người hát không thấy thiếu chỗ dựa"]}
+    mistakes:
+      - ["Bỏ tín hiệu vào của người hát.", "Đó là thứ phải giữ bằng mọi giá."]
+      - ["Rút gọn ngay khi đang chơi mà không có kế hoạch.", "Viết bản rút cho ba chỗ khó nhất trước."]
+    quiz:
+      - {q: "Thứ nào nên bỏ đầu tiên?", o: ["Bass phách 1", "Nốt gấp đôi quãng tám", "Nhịp"], a: 1, why: "Nó chỉ làm dày âm."}
+      - {q: "Tremolo có thể thay bằng gì?", o: ["Im lặng", "Giai điệu mới", "Hợp âm ngân"], a: 2, why: "Hòa âm vẫn còn."}
+      - {q: "Điều gì không bao giờ được bỏ?", o: ["Tín hiệu vào của người hát", "Nốt trong"], a: 0, why: "Người hát dựa vào đó để bắt đầu."}
+    test: {say: "Đủ rồi rút ở 69 BPM.", play: {tempo: 69, rh: "[E4 C5]:q@1,5 [E4 C5]@1,5 [F4 D5]@2,5 [G4 E5]@1,4 | [A4 C5]:h@2,4 [G4 B4]@1,3 | [F4 A4]:q@2,4 [G4 B4]@2,4 [E4 C5]@1,5 [D4 B4]@1,4 | [E4 C5]:w@1,5 | C5:q@4 C5 D5@5 E5@5 | C5:h@4 B4@3 | A4:q@2 B4@3 C5@4 B4@3 | C5:w@4", lh: "[C3 G3]:q@5,1 [C3 G3]@5,1 [B2 G3]@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [D3 A3]:q@5,1 [G2 D3]@5,1 [A2 E3]@5,1 [G2 F3]@5,1 | [C3 G3]:w@5,1 | C3:h@1 B2@2 | F2:h@5 G2@4 | D3:q@1 G2@4 A2@3 G2@4 | C3:w@1"}, pass: 79, real: true}
+    sum: ["Giường trước, chai sau.", "Nhịp, bass, hòa âm, tín hiệu.", "Quyết định bằng bút chì."]
+  - id: PC2-3
+    title: ["Dịch giọng tại chỗ", "Transposing at sight"]
+    min: 17
+    pre: [PC2-2, L4M8-3]
+    comps: [sight, theory, chords]
+    learn: ["Dịch phần đệm đơn giản sang giọng khác khi đang đọc", "Nghĩ bằng bậc và hình dạng"]
+    why: "\"Hôm nay mình đau họng, thấp xuống một cung nhé.\" Câu này sẽ tới. Bạn sẽ gật đầu."
+    know: "Bạn cần dịch được hợp âm và rút gọn được phần đệm."
+    recall: {q: "Dịch hợp âm cho ca sĩ dễ nhất bằng cách nào?", o: ["Nghĩ bằng bậc La Mã", "Đếm từng phím"], a: 0, why: "Bậc không đổi khi đổi giọng.", from: L4M8-3}
+    idea: |
+      Nhà bạn có cùng sơ đồ với nhà hàng xóm: bếp bên trái, cầu thang giữa. Mất điện ở nhà họ, bạn vẫn đi được, vì bạn nhớ **sơ đồ**, không nhớ viên gạch.
+    theory: |
+      **Ba cách đọc:**
+
+      1. **Bậc:** nhìn G trong Đô, nghĩ V, chơi V ở giọng mới
+      2. **Hình dạng:** đọc quãng và hướng đi, không đọc tên
+      3. **Lệch dòng:** dịch lên hoặc xuống một bậc thì mọi nốt lệch một vị trí. Đổi hóa biểu trong đầu.
+
+      **Dấu hóa bất thường:** dịch theo **chức năng**. "Nốt dẫn" vẫn là nốt dẫn.
+
+      **Chuẩn bị:** chơi âm giai và I – IV – V – I của giọng mới trước 20 giây.
+
+      **Khi khẩn cấp:** bass và hợp âm theo bậc là đủ.
+
+      Nhiều đàn điện có nút *Transpose*. Dùng nó hoàn toàn được, nhưng nhớ tắt sau đó.
+    see: {cap: "Hai ô ở Đô, rồi ở Mi giáng.", score: {rh: "E4:q@3 E4 G4@5 E4@3 | D4:h.@2 B3:q@1 | G4:q@3 G4 Bb4@5 G4@3 | F4:h.@2 D4:q@1", lh: "[C3 G3]:w@5,1 | [G2 D3]:w@5,1 | [Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1", chords: "C | G | Eb | Bb"}}
+    hear: {cap: "Điệp khúc ở Mi giáng trưởng.", score: {key: Eb, tempo: 84, rh: "G4:q@3 G4 Bb4@5 G4@3 | F4:h.@2 D4:q@1 | Eb4:q@2 Eb4 G4@4 Eb4@2 | C4:w@1 | Ab4:q@4 Ab4 C5@5 Ab4@4 | Bb4:h.@5 G4:q@3 | Ab4:q@4 G4@3 F4@2 D4@1 | Eb4:w@1", lh: "[Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [C3 G3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [Eb3 Bb3]:w@5,1", chords: "Eb | Bb | Cm | Ab | Ab | Eb | Bb7 | Eb"}}
+    guide:
+      - {say: "Bản gốc ở Đô.", play: {tempo: 72, rh: "E4:q@3 E4 G4@5 E4@3 | D4:h.@2 B3:q@1 | C4:q@2 C4 E4@4 C4@2 | A3:w@1 | F4:q@4 F4 A4@5 F4@4 | G4:h.@5 E4:q@3 | F4:q@4 E4@3 D4@2 B3@1 | C4:w@1", lh: "[C3 G3]:w@5,1 | [G2 D3]:w@5,1 | [A2 E3]:w@5,1 | [F2 C3]:w@5,1 | [F2 C3]:w@5,1 | [C3 G3]:w@5,1 | [G2 D3]:w@5,1 | [C3 G3]:w@5,1", chords: "C | G | Am | F | F | C | G7 | C"}}
+      - {say: "Chỉ bass và quãng năm ở Mi giáng.", play: {key: Eb, tempo: 66, lh: "[Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [C3 G3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [Eb3 Bb3]:w@5,1", chords: "Eb | Bb | Cm | Ab | Ab | Eb | Bb7 | Eb"}}
+    solo:
+      - {say: "Cả hai tay ở Mi giáng.", play: {key: Eb, tempo: 60, rh: "G4:q@3 G4 Bb4@5 G4@3 | F4:h.@2 D4:q@1 | Eb4:q@2 Eb4 G4@4 Eb4@2 | C4:w@1 | Ab4:q@4 Ab4 C5@5 Ab4@4 | Bb4:h.@5 G4:q@3 | Ab4:q@4 G4@3 F4@2 D4@1 | Eb4:w@1", lh: "[Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [C3 G3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [Eb3 Bb3]:w@5,1", chords: "Eb | Bb | Cm | Ab | Ab | Eb | Bb7 | Eb"}}
+      - {say: "Dịch câu ngắn.", drill: {gen: transpose, params: {level: 7, pool: [D, Bb, Eb, A]}, n: 4}}
+    mistakes:
+      - ["Dịch từng nốt bằng nửa cung.", "Quá chậm. Nghĩ bậc và hình dạng."]
+      - ["Quên hóa biểu mới giữa chừng.", "Chơi âm giai giọng mới ngay trước khi vào."]
+    quiz:
+      - {q: "Hợp âm Am trong Đô trưởng thành gì ở Mi giáng trưởng?", o: ["Gm", "Cm", "Fm"], a: 1, why: "vi của Mi giáng là Đô thứ."}
+      - {q: "Dịch xuống một cung từ Đô trưởng là giọng nào?", o: ["Si giáng", "Si", "Rê"], a: 0, why: "Hai nửa cung xuống."}
+      - {q: "Dấu hóa bất thường nên dịch theo gì?", o: ["Bỏ qua", "Luôn là dấu thăng", "Chức năng"], a: 2, why: "Nốt dẫn ở đâu cũng dẫn lên."}
+    test: {say: "Điệp khúc ở Mi giáng, 72 BPM.", play: {key: Eb, tempo: 72, rh: "G4:q@3 G4 Bb4@5 G4@3 | F4:h.@2 D4:q@1 | Eb4:q@2 Eb4 G4@4 Eb4@2 | C4:w@1 | Ab4:q@4 Ab4 C5@5 Ab4@4 | Bb4:h.@5 G4:q@3 | Ab4:q@4 G4@3 F4@2 D4@1 | Eb4:w@1", lh: "[Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [C3 G3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Ab2 Eb3]:w@5,1 | [Eb3 Bb3]:w@5,1 | [Bb2 F3]:w@5,1 | [Eb3 Bb3]:w@5,1", chords: "Eb | Bb | Cm | Ab | Ab | Eb | Bb7 | Eb"}, pass: 78, real: true}
+    sum: ["Nhớ sơ đồ, không nhớ viên gạch.", "Bậc, hình dạng, hóa biểu mới.", "Bạn đã xong Level 7."]

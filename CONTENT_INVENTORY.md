@@ -11,15 +11,15 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 4 | Tiền trung cấp | 12/12 | 43 | 0 | Đã soạn đầy đủ |
 | 5 | Trung cấp | 11/11 | 42 | 0 | Đã soạn đầy đủ |
 | 6 | Trung cấp cao | 10/10 | 38 | 0 | Đã soạn đầy đủ |
-| 7 | Nâng cao | 5/12 | 18 | 22 | Đang soạn |
+| 7 | Nâng cao | 12/12 | 40 | 0 | Đã soạn đầy đủ |
 | 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **229**; đã lên khung nhưng chưa soạn: **91**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 1025; câu hỏi lý thuyết: 690.
+- Tổng bài học đã soạn đầy đủ: **251**; đã lên khung nhưng chưa soạn: **69**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 1123; câu hỏi lý thuyết: 756.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 21. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 25. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -379,3 +379,39 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L7M5-1` Loài một đến ba
 - `L7M5-2` Chủ đề và đáp
 - `L7M5-3` Fugue ba bè
+
+### L7M6 Hình thức lớn
+- `L7M6-1` Hình thức sonata
+- `L7M6-2` Rondo và biến tấu
+- `L7M6-3` Lập bản đồ tác phẩm
+
+### L7M7 Học thuộc
+- `L7M7-1` Bốn loại trí nhớ
+- `L7M7-2` Điểm khởi động lại
+- `L7M7-3` Tập không đàn
+
+### L7M8 Chuẩn bị biểu diễn
+- `L7M8-1` Diễn thử
+- `L7M8-2` Hồi hộp và hơi thở
+- `L7M8-3` Phục hồi sau lỗi
+
+### L7M9 Ngẫu hứng qua giọng
+- `L7M9-1` Nốt dẫn đường
+- `L7M9-2` Blues 12 ô
+- `L7M9-3` Phát triển động cơ
+- `L7M9-4` Chép một đoạn solo
+
+### PA2 Cổ điển nâng cao
+- `PA2-1` Chọn ấn bản
+- `PA2-2` Sonata ba chương
+- `PA2-3` Chương trình cân bằng
+
+### PF2 Tai nghe và nhạc lý II
+- `PF2-1` Chép hai bè
+- `PF2-2` Chép vòng hòa âm
+- `PF2-3` Nghe chuyển giọng
+
+### PC2 Đệm nâng cao
+- `PC2-1` Thị tấu phần đệm
+- `PC2-2` Rút gọn phần đệm
+- `PC2-3` Dịch giọng tại chỗ
