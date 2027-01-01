@@ -9,17 +9,17 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
 | 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
 | 4 | Tiền trung cấp | 12/12 | 43 | 0 | Đã soạn đầy đủ |
-| 5 | Trung cấp | 4/11 | 16 | 26 | Đang soạn |
+| 5 | Trung cấp | 11/11 | 42 | 0 | Đã soạn đầy đủ |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
 | 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
 | 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **147**; đã lên khung nhưng chưa soạn: **173**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 672; câu hỏi lý thuyết: 444.
+- Tổng bài học đã soạn đầy đủ: **173**; đã lên khung nhưng chưa soạn: **147**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 785; câu hỏi lý thuyết: 522.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 15. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 18. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -253,3 +253,43 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L5M4-2` Át phụ tới vi và ii
 - `L5M4-3` Hợp âm trục
 - `L5M4-4` Chuyển sang giọng quãng năm
+
+### L5M5 Alberti và nhập môn đối vị
+- `L5M5-1` Alberti bass
+- `L5M5-2` Hỏi đáp giữa hai giọng
+- `L5M5-3` Invention đầu tiên
+- `L5M5-4` Tập từng giọng
+
+### L5M6 Chơi bằng tai
+- `L5M6-1` Tìm chủ âm
+- `L5M6-2` Nghe đường bass
+- `L5M6-3` Đoán hợp âm theo chức năng
+- `L5M6-4` Dựng lại một điệp khúc
+
+### L5M7 Ngẫu hứng cơ bản
+- `L5M7-1` Ba nốt là đủ
+- `L5M7-2` Ngũ cung trên vòng bốn hợp âm
+- `L5M7-3` Lặp và biến đổi
+- `L5M7-4` Nhắm vào nốt hợp âm
+
+### L5M8 Phối lại bài hát
+- `L5M8-1` Mở đầu và kết
+- `L5M8-2` Thay đổi mật độ
+- `L5M8-3` Viết ra lead sheet
+- `L5M8-4` Bản phối đầu tiên
+
+### L5M9 Thị tấu trung cấp
+- `L5M9-1` Nhìn theo hình dạng hợp âm
+- `L5M9-2` Không dừng lại
+- `L5M9-3` Giọng có bốn dấu hóa
+
+### PE1 Sáng tác giai điệu
+- `PE1-1` Động cơ
+- `PE1-2` Hỏi đáp mở rộng
+- `PE1-3` Hòa âm cho giai điệu
+- `PE1-4` Bài hát đầu tiên
+
+### PH1 Dự án tổng hợp
+- `PH1-1` Chọn chương trình
+- `PH1-2` Tập xen kẽ
+- `PH1-3` Buổi diễn tại nhà
