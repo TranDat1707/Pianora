@@ -13,13 +13,13 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 6 | Trung cấp cao | 10/10 | 38 | 0 | Đã soạn đầy đủ |
 | 7 | Nâng cao | 12/12 | 40 | 0 | Đã soạn đầy đủ |
 | 8 | Nhạc công nâng cao | 11/11 | 35 | 0 | Đã soạn đầy đủ |
-| 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
+| 9 | Làm chủ biểu diễn | 7/7 | 21 | 0 | Đã soạn đầy đủ |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **286**; đã lên khung nhưng chưa soạn: **34**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 1269; câu hỏi lý thuyết: 861.
+- Tổng bài học đã soạn đầy đủ: **307**; đã lên khung nhưng chưa soạn: **13**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 1356; câu hỏi lý thuyết: 924.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 28. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 30. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -472,3 +472,38 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `PG2-1` Chọn tác phẩm theo đề cương
 - `PG2-2` Viva và ghi chú chương trình
 - `PG2-3` Ngày thi
+
+### L9M1 Diễn giải cá nhân
+- `L9M1-1` Từ văn bản đến ý tưởng
+- `L9M1-2` Nghe nhiều bản thu
+- `L9M1-3` Bảo vệ quan điểm
+
+### L9M2 Tinh chỉnh kỹ thuật
+- `L9M2-1` Kiểm kê kỹ thuật
+- `L9M2-2` Sức khỏe người chơi đàn
+- `L9M2-3` Chu kỳ tập
+
+### L9M3 Tác phẩm khó
+- `L9M3-1` Phân rã tác phẩm
+- `L9M3-2` Lịch ngược từ ngày diễn
+- `L9M3-3` Nghỉ và quay lại
+
+### L9M4 Ổn định trên sân khấu
+- `L9M4-1` Thói quen trước giờ diễn
+- `L9M4-2` Tập trong điều kiện xấu
+- `L9M4-3` Nhật ký biểu diễn
+
+### L9M5 Piano hòa tấu
+- `L9M5-1` Thở cùng ca sĩ
+- `L9M5-2` Đệm nhạc cụ
+- `L9M5-3` Diễn tập hiệu quả
+
+### L9M6 Phối nâng cao
+- `L9M6-1` Rút gọn tổng phổ
+- `L9M6-2` Ba tay trên hai tay
+- `L9M6-3` Hoàn thiện bản phối
+
+### L9M7 Phương pháp chuyên nghiệp
+- `L9M7-1` Danh mục ba tầng
+- `L9M7-2` Xem lại theo quý
+- `L9M7-3` Làm việc với giáo viên
