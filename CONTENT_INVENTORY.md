@@ -10,14 +10,14 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
 | 4 | Tiền trung cấp | 12/12 | 43 | 0 | Đã soạn đầy đủ |
 | 5 | Trung cấp | 11/11 | 42 | 0 | Đã soạn đầy đủ |
-| 6 | Trung cấp cao | 3/10 | 11 | 27 | Đang soạn |
+| 6 | Trung cấp cao | 6/10 | 23 | 15 | Đang soạn |
 | 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
 | 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **184**; đã lên khung nhưng chưa soạn: **136**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 833; câu hỏi lý thuyết: 555.
+- Tổng bài học đã soạn đầy đủ: **196**; đã lên khung nhưng chưa soạn: **124**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 884; câu hỏi lý thuyết: 591.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
 - Tác phẩm trong thư viện: 18. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
@@ -310,3 +310,21 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L6M3-1` Quãng ba đôi
 - `L6M3-2` Quãng sáu đôi
 - `L6M3-3` Ngón thay thế
+
+### L6M4 Hoa mỹ
+- `L6M4-1` Trill
+- `L6M4-2` Mordent và turn
+- `L6M4-3` Nốt tựa dài và ngắn
+- `L6M4-4` Khác biệt giữa các thời kỳ
+
+### L6M5 Dẫn bè và đa âm
+- `L6M5-1` Bốn nguyên tắc dẫn bè
+- `L6M5-2` Tránh quãng năm song song
+- `L6M5-3` Ba giọng hai tay
+- `L6M5-4` Sinfonia đầu tiên
+
+### L6M6 Rubato và pedal tinh tế
+- `L6M6-1` Phách nền và giai điệu tự do
+- `L6M6-2` Pedal nửa
+- `L6M6-3` Pedal una corda
+- `L6M6-4` Nocturne dễ

@@ -30,6 +30,7 @@ for (const x of ordered) {
   ids.add(x.id); errors.push(...checkLesson(x, (levelOf.get(x.id) ?? 0) >= 6 ? 12 : 9))
 }
 for (const l of levels) for (const [i, e] of l.exam.entries()) errors.push(...checkDrill(`L${l.level}/exam${i + 1}`, e.drill as never), ...checkScore(`L${l.level}/exam${i + 1}`, e.play, 12))
+for (const k of ['id', 'title'] as const) { const seen = new Set<string>(); for (const s of songs) { if (seen.has(s[k])) errors.push(`songs: duplicate ${k} ${s[k]}`); seen.add(s[k]) } }
 for (const s of songs) { errors.push(...checkScore(s.id, s.score, 12)); try { const n = parseScore({ id: s.id, title: '', ...s.score }).measures; for (const x of s.sections) if (x.from > x.to || x.to > n) errors.push(`${s.id}: section ${x.name} outside 1-${n}`) } catch { /* reported above */ } }
 for (const t of topics) errors.push(...checkScore(`theory/${t.id}`, t.hear, 12), ...checkDrill(`theory/${t.id}`, t.drill as never))
 for (const p of paths) { for (const m of p.modules) if (!moduleIds.has(m)) errors.push(`path ${p.id}: unknown module ${m}`); for (const d of p.exercises) errors.push(...checkDrill(`path ${p.id}`, d as never)) }

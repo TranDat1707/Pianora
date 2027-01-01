@@ -717,14 +717,14 @@ L5M5:
     min: 24
     pre: [L5M5-2]
     comps: [repertoire, coordination, reading]
-    learn: ["Chơi Hai giọng trò chuyện, một invention nhỏ bảy ô", "Theo dõi ý nhạc qua hai tay"]
+    learn: ["Chơi Tiếng vọng hai bên, một invention nhỏ bảy ô", "Theo dõi ý nhạc qua hai tay"]
     why: "Invention luyện cho mỗi tay suy nghĩ riêng. Bach viết chúng cho học trò của mình vì lý do đó."
     know: "Bạn cần chơi được mô phỏng hai ô."
     recall: {q: "Khi hai tay có cùng ý nhạc, articulation nên thế nào?", o: ["Khác nhau", "Giống nhau"], a: 1, why: "Để người nghe nhận ra cùng một ý.", from: L5M5-2}
     idea: |
       Cả bài chỉ từ **một câu nói năm chữ**: Đô Rê Mi Fa Sol. Câu này được lặp, chuyển lên Sol, rồi lật ngược đi xuống. Một ý nhỏ đủ để nói chuyện suốt bảy ô.
     theory: |
-      **Hai giọng trò chuyện** do Pianora viết, theo tinh thần Invention hai bè của J. S. Bach.
+      **Tiếng vọng hai bên** do Pianora viết, theo tinh thần Invention hai bè của J. S. Bach.
 
       Bản đồ:
 
@@ -739,7 +739,7 @@ L5M5:
 
       Chưa dùng pedal. Từng giọng phải rõ bằng ngón.
     see: {cap: "Ý gốc và ý lật ngược.", score: {rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 E4@3 | E5:e@5 D5@4 C5@3 B4@2 A4:q@1 C5@3"}}
-    hear: {cap: "Hai giọng trò chuyện.", score: {tempo: 88, rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 E4@3 | E4:q@1 G4@2 B4@4 C5@5 | G4:e@1 A4@2 B4@3 C5@4 D5:q@5 B4@3 | B4:q@1 D5@2 F5@4 D5@2 | E5:e@5 D5@4 C5@3 B4@2 A4:q@1 C5@3 | B4:e@4 A4@3 G4@2 F4@1 E4:q@3 D4@2 | C4:w@1", lh: "r:w | C3:e@5 D3@4 E3@3 F3@2 G3:q@1 E3@3 | E3:q@1 D3@2 B2@3 G2@5 | G2:e@5 A2@4 B2@3 C3@2 D3:q@1 B2@3 | C3:q@5 E3@3 F3@2 A3@1 | G3:q@1 B2@3 C3@2 G2@5 | C3:w@2"}}
+    hear: {cap: "Tiếng vọng hai bên.", score: {tempo: 88, rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 E4@3 | E4:q@1 G4@2 B4@4 C5@5 | G4:e@1 A4@2 B4@3 C5@4 D5:q@5 B4@3 | B4:q@1 D5@2 F5@4 D5@2 | E5:e@5 D5@4 C5@3 B4@2 A4:q@1 C5@3 | B4:e@4 A4@3 G4@2 F4@1 E4:q@3 D4@2 | C4:w@1", lh: "r:w | C3:e@5 D3@4 E3@3 F3@2 G3:q@1 E3@3 | E3:q@1 D3@2 B2@3 G2@5 | G2:e@5 A2@4 B2@3 C3@2 D3:q@1 B2@3 | C3:q@5 E3@3 F3@2 A3@1 | G3:q@1 B2@3 C3@2 G2@5 | C3:w@2"}}
     guide:
       - {say: "Giọng trên, trọn vẹn.", play: {tempo: 66, rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 E4@3 | E4:q@1 G4@2 B4@4 C5@5 | G4:e@1 A4@2 B4@3 C5@4 D5:q@5 B4@3 | B4:q@1 D5@2 F5@4 D5@2 | E5:e@5 D5@4 C5@3 B4@2 A4:q@1 C5@3 | B4:e@4 A4@3 G4@2 F4@1 E4:q@3 D4@2 | C4:w@1"}}
       - {say: "Giọng dưới, trọn vẹn.", play: {tempo: 66, lh: "r:w | C3:e@5 D3@4 E3@3 F3@2 G3:q@1 E3@3 | E3:q@1 D3@2 B2@3 G2@5 | G2:e@5 A2@4 B2@3 C3@2 D3:q@1 B2@3 | C3:q@5 E3@3 F3@2 A3@1 | G3:q@1 B2@3 C3@2 G2@5 | C3:w@2"}}
@@ -753,7 +753,7 @@ L5M5:
       - {q: "Ở ô 4, tay nào có ý nhạc?", o: ["Phải", "Trái"], a: 1, why: "Nó trả lời ô 3, bắt đầu từ Sol."}
       - {q: "Ý ở ô 5 được biến đổi thế nào?", o: ["Lật ngược, đi xuống", "Chậm gấp đôi", "Đổi sang thứ"], a: 0, why: "Hướng lên thành hướng xuống."}
       - {q: "Vì sao không dùng pedal?", o: ["Đàn không có", "Bài quá ngắn", "Để nghe rõ từng giọng"], a: 2, why: "Pedal trộn hai giọng vào nhau."}
-    test: {say: "Hai giọng trò chuyện ở 66 BPM.", play: {tempo: 66, rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 E4@3 | E4:q@1 G4@2 B4@4 C5@5 | G4:e@1 A4@2 B4@3 C5@4 D5:q@5 B4@3 | B4:q@1 D5@2 F5@4 D5@2 | E5:e@5 D5@4 C5@3 B4@2 A4:q@1 C5@3 | B4:e@4 A4@3 G4@2 F4@1 E4:q@3 D4@2 | C4:w@1", lh: "r:w | C3:e@5 D3@4 E3@3 F3@2 G3:q@1 E3@3 | E3:q@1 D3@2 B2@3 G2@5 | G2:e@5 A2@4 B2@3 C3@2 D3:q@1 B2@3 | C3:q@5 E3@3 F3@2 A3@1 | G3:q@1 B2@3 C3@2 G2@5 | C3:w@2"}, pass: 80, real: true}
+    test: {say: "Tiếng vọng hai bên ở 66 BPM.", play: {tempo: 66, rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 E4@3 | E4:q@1 G4@2 B4@4 C5@5 | G4:e@1 A4@2 B4@3 C5@4 D5:q@5 B4@3 | B4:q@1 D5@2 F5@4 D5@2 | E5:e@5 D5@4 C5@3 B4@2 A4:q@1 C5@3 | B4:e@4 A4@3 G4@2 F4@1 E4:q@3 D4@2 | C4:w@1", lh: "r:w | C3:e@5 D3@4 E3@3 F3@2 G3:q@1 E3@3 | E3:q@1 D3@2 B2@3 G2@5 | G2:e@5 A2@4 B2@3 C3@2 D3:q@1 B2@3 | C3:q@5 E3@3 F3@2 A3@1 | G3:q@1 B2@3 C3@2 G2@5 | C3:w@2"}, pass: 80, real: true}
     sum: ["Một ý nhỏ làm nên cả bài.", "Từng giọng trước, ghép sau.", "Không pedal."]
   - id: L5M5-4
     title: ["Tập từng giọng", "Practising voices"]
@@ -763,7 +763,7 @@ L5M5:
     learn: ["Năm cách tập một bài hai bè", "Nghe một giọng trong khi chơi giọng kia"]
     why: "Lặp cả hai tay từ đầu tới cuối là cách chậm nhất để học đối vị."
     know: "Bạn cần đã học một invention nhỏ."
-    recall: {q: "Ý nhạc trong Hai giọng trò chuyện bắt đầu bằng gì?", o: ["Năm nốt đi lên", "Một hợp âm rải"], a: 0, why: "Đô Rê Mi Fa Sol.", from: L5M5-3}
+    recall: {q: "Ý nhạc trong Tiếng vọng hai bên bắt đầu bằng gì?", o: ["Năm nốt đi lên", "Một hợp âm rải"], a: 0, why: "Đô Rê Mi Fa Sol.", from: L5M5-3}
     idea: |
       Học lời thoại cho một vở kịch hai người: bạn đọc vai của mình trong khi **nghe** bạn diễn đọc vai kia. Nếu chỉ thuộc vai mình, bạn sẽ không biết khi nào tới lượt.
     theory: |
