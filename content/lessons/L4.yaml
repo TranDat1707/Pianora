@@ -1,0 +1,495 @@
+L4M1:
+  - id: L4M1-1
+    title: ["Nối hai quãng tám", "Joining octaves"]
+    min: 16
+    pre: [L3M2-4]
+    comps: [scales, technique]
+    learn: ["Chạy âm giai hai quãng tám bằng một tay", "Luồn ngón cái sau ngón 4 mà không khựng"]
+    why: "Tác phẩm Level 4 có những đoạn chạy dài hơn một quãng tám. Chỗ nối là nơi hầu hết người học bị vấp."
+    know: "Bạn cần chạy vững âm giai một quãng tám ở Đô, Sol và Rê trưởng."
+    recall: {q: "Rê trưởng có những dấu thăng nào?", o: ["Fa và Đô", "Fa và Sol", "Chỉ Fa"], a: 0, why: "Thứ tự dấu thăng là Fa, Đô, Sol.", from: L3M2-4}
+    idea: |
+      Một vận động viên tiếp sức không đợi gậy tới tay mới bắt đầu chạy. Ngón cái cũng vậy: nó **lên đường sớm**, khi ngón 2 và 3 còn đang chơi, để tới nơi đúng lúc.
+    theory: |
+      Tay phải, Đô trưởng hai quãng tám: **1 2 3 1 2 3 4 | 1 2 3 1 2 3 4 5**.
+
+      - Trong mỗi quãng tám, ngón 3 luồn một lần, ngón 4 luồn một lần.
+      - Ngón **5** chỉ dùng ở nốt cao nhất. Ở chỗ nối, ngón cái thay vào vị trí đó.
+      - Đi xuống thì ngược lại: ngón 4 vắt qua ở chỗ nối, rồi tới ngón 3.
+
+      Ngón cái trượt sát phím, cổ tay đi ngang theo. Khuỷu tay không hất ra ngoài.
+    see: {cap: "Chỗ nối: Si bằng ngón 4, rồi Đô bằng ngón 1.", score: {rh: "F4:e@1 G4@2 A4@3 B4@4 C5@1 D5@2 E5:q@3 | E5:e@3 D5@2 C5@1 B4@4 A4@3 G4@2 F4:q@1"}}
+    hear: {cap: "Đô trưởng hai quãng tám, đi lên và đi xuống.", score: {tempo: 80, rh: "C4:e D4 E4 F4 G4 A4 B4 C5 | D5:e E5 F5 G5 A5 B5 C6:q | B5:e A5 G5 F5 E5 D5 C5 B4 | A4:e G4 F4 E4 D4:q C4"}}
+    guide:
+      - {say: "Chỉ tập chỗ nối.", play: {tempo: 54, rh: "A4:e@3 B4@4 C5@1 D5@2 C5@1 B4@4 A4:q@3 | A4:e@3 B4@4 C5@1 D5@2 C5@1 B4@4 A4:q@3"}}
+      - {say: "Đô trưởng, tay phải.", drill: {gen: scalePlay, params: {level: 4, key: C, hand: R, octaves: 2, tempo: 54}, n: 1}}
+    solo:
+      - {say: "Đô trưởng, tay trái.", drill: {gen: scalePlay, params: {level: 4, key: C, hand: L, octaves: 2, tempo: 54}, n: 1}}
+      - {say: "Sol trưởng, tay phải.", drill: {gen: scalePlay, params: {level: 4, key: G, hand: R, octaves: 2, tempo: 54}, n: 1}}
+    mistakes:
+      - ["Đập mạnh ngón cái ở chỗ nối.", "Chơi nốt của ngón cái nhẹ hơn các nốt khác trong vài ngày."]
+      - ["Dùng ngón 5 ở nốt Đô giữa.", "Ngón 5 chỉ dành cho nốt cao nhất."]
+    quiz:
+      - {q: "Ở chỗ nối quãng tám, tay phải đi lên dùng ngón nào cho Đô?", o: ["5", "4", "1"], a: 2, why: "Ngón cái mở đầu quãng tám mới."}
+      - {q: "Ngón cái nên di chuyển khi nào?", o: ["Sớm, lúc ngón khác còn chơi", "Ngay khi tới lượt"], a: 0, why: "Đi sớm thì không bị khựng."}
+      - {q: "Trong mỗi quãng tám, ngón cái luồn mấy lần?", o: ["Ba", "Hai", "Một"], a: 1, why: "Một lần sau ngón 3 và một lần sau ngón 4."}
+    test: {say: "Đô trưởng hai quãng tám, tay phải.", drill: {gen: scalePlay, params: {level: 4, key: C, hand: R, octaves: 2, tempo: 66}, n: 1}, pass: 80, real: true}
+    sum: ["Ngón cái thay ngón 5 ở chỗ nối.", "Ngón cái lên đường sớm.", "Tập chỗ nối trước, cả âm giai sau."]
+  - id: L4M1-2
+    title: ["Hai tay song song", "Parallel scales"]
+    min: 18
+    pre: [L4M1-1]
+    comps: [scales, coordination]
+    learn: ["Ghép hai tay âm giai hai quãng tám", "Biết nơi hai tay luồn ngón cùng lúc và lệch nhau"]
+    why: "Chạy hai tay song song luyện cho hai bàn tay độc lập về ngón mà vẫn đều về nhịp."
+    know: "Bạn cần chạy được từng tay hai quãng tám."
+    recall: {q: "Ngón 5 tay phải dùng ở đâu trong Đô trưởng hai quãng tám?", o: ["Mỗi nốt Đô", "Chỉ nốt cao nhất"], a: 1, why: "Ở chỗ nối, ngón cái thay ngón 5.", from: L4M1-1}
+    idea: |
+      Hai người khiêng một cái bàn qua cầu thang. Họ bước khác nhau nhưng cái bàn phải luôn thăng bằng. Trong âm giai, "cái bàn" là nhịp. Hai tay đổi ngón ở chỗ khác nhau, nhịp thì không được nghiêng.
+    theory: |
+      Đô trưởng, ngón từng tay khi đi lên:
+
+      | Nốt | C | D | E | F | G | A | B | C |
+      |---|---|---|---|---|---|---|---|---|
+      | Phải | 1 | 2 | 3 | 1 | 2 | 3 | 4 | 1 |
+      | Trái | 5 | 4 | 3 | 2 | 1 | 3 | 2 | 1 |
+
+      Mốc dễ nhớ: **hai ngón 3 luôn gặp nhau** ở Mi và La. Khi lạc, hãy tìm hai mốc này.
+
+      Tay trái vắt ngón 3 qua ngón cái ở La, và vắt ngón 4 ở Rê của quãng tám thứ hai.
+    see: {cap: "Hai ngón 3 gặp nhau ở Mi và La.", score: {rh: "C4:e@1 D4@2 E4@3 F4@1 G4@2 A4@3 B4@4 C5@1", lh: "C3:e@5 D3@4 E3@3 F3@2 G3@1 A3@3 B3@2 C4@1"}}
+    hear: {cap: "Hai tay cách nhau một quãng tám.", score: {tempo: 72, rh: "C4:e D4 E4 F4 G4 A4 B4 C5 | D5:e C5 B4 A4 G4 F4 E4 D4 | C4:w", lh: "C3:e D3 E3 F3 G3 A3 B3 C4 | D4:e C4 B3 A3 G3 F3 E3 D3 | C3:w"}}
+    guide:
+      - {say: "Dừng ở hai mốc ngón 3.", play: {tempo: 50, rh: "C4:e@1 D4@2 E4:q@3 F4:e@1 G4@2 A4:q@3 | B4:e@4 C5@1 B4@4 A4@3 G4:h@2", lh: "C3:e@5 D3@4 E3:q@3 F3:e@2 G3@1 A3:q@3 | B3:e@2 C4@1 B3@2 A3@3 G3:h@1"}}
+      - {say: "Hai quãng tám, rất chậm.", drill: {gen: scalePlay, params: {level: 4, key: C, hand: B, octaves: 2, tempo: 44}, n: 1}}
+    solo:
+      - {say: "Sol trưởng, hai tay. Ngón giống Đô trưởng.", drill: {gen: scalePlay, params: {level: 4, key: G, hand: B, octaves: 2, tempo: 44}, n: 1}}
+    mistakes:
+      - ["Ghép hai tay khi một tay còn phải nghĩ.", "Mỗi tay cần chạy ba lần không lỗi trước khi ghép."]
+      - ["Một tay lấn tiếng tay kia.", "Chơi tay trái hơi lớn hơn một chút để hai tay nghe cân."]
+    quiz:
+      - {q: "Hai ngón 3 gặp nhau ở những nốt nào của Đô trưởng?", o: ["Mi và La", "Fa và Si", "Rê và Sol"], a: 0, why: "Đây là hai mốc để ghép tay."}
+      - {q: "Tay trái đi lên, sau ngón 1 ở Sol là ngón nào?", o: ["2", "4", "3"], a: 2, why: "Ngón 3 vắt qua ngón cái tới La."}
+      - {q: "Khi bị lạc ngón nên làm gì?", o: ["Chơi nhanh hơn", "Tìm về mốc hai ngón 3"], a: 1, why: "Mốc chung giúp hai tay khớp lại."}
+    test: {say: "Đô trưởng hai tay, hai quãng tám.", drill: {gen: scalePlay, params: {level: 4, key: C, hand: B, octaves: 2, tempo: 54}, n: 1}, pass: 78, real: true}
+    sum: ["Hai ngón 3 gặp nhau ở Mi và La.", "Từng tay vững rồi mới ghép.", "Sol, Rê, La và Mi trưởng cũng dùng bộ ngón này."]
+  - id: L4M1-3
+    title: ["Tập theo nhóm tiết tấu", "Rhythmic grouping"]
+    min: 15
+    pre: [L4M1-2, L3M5-3]
+    comps: [scales, rhythm, technique]
+    learn: ["Dùng tiết tấu chấm dôi để làm đều âm giai", "Đổi chỗ nhấn để tìm ngón yếu"]
+    why: "Lặp y nguyên một chỗ không đều chỉ làm nó không đều một cách chắc chắn hơn. Đổi tiết tấu giúp não chú ý lại."
+    know: "Bạn cần chơi được móc đơn chấm dôi với móc kép."
+    recall: {q: "Móc đơn chấm dôi dài bằng mấy móc kép?", o: ["Hai", "Ba", "Bốn"], a: 1, why: "Cộng với một móc kép là đủ một phách.", from: L3M5-3}
+    idea: |
+      Khi một bức tranh treo lệch, bạn lùi lại và nhìn từ nhiều góc. Mỗi kiểu tiết tấu là một **góc nhìn** khác vào cùng một âm giai. Ngón nào yếu sẽ tự lộ ra ở một trong các góc đó.
+    theory: |
+      Bốn kiểu để luân phiên:
+
+      1. **Dài ngắn:** móc đơn chấm dôi, móc kép
+      2. **Ngắn dài:** móc kép, móc đơn chấm dôi
+      3. **Nhóm bốn:** nhấn nhẹ nốt đầu của mỗi nhóm
+      4. **Nhóm ba:** nhấn nhẹ mỗi ba nốt, chỗ nhấn sẽ rơi vào ngón khác nhau
+
+      Ở nốt dài, **thả lỏng** hoàn toàn. Ở nốt ngắn, chuẩn bị nốt kế. Sau mỗi kiểu, chơi lại bản đều một lần để nghe khác biệt.
+    see: {cap: "Kiểu dài ngắn, rồi kiểu ngắn dài.", score: {rh: "C4:e.@1 D4:s@2 E4:e.@3 F4:s@1 G4:e.@2 A4:s@3 B4:e.@4 C5:s@1 | C4:s@1 D4:e.@2 E4:s@3 F4:e.@1 G4:s@2 A4:e.@3 B4:s@4 C5:e.@5"}}
+    hear: {cap: "Dài ngắn, rồi bản đều.", score: {tempo: 76, rh: "C4:e. D4:s E4:e. F4:s G4:e. A4:s B4:e. C5:s | C4:e D4 E4 F4 G4 A4 B4 C5"}}
+    guide:
+      - {say: "Kiểu dài ngắn.", play: {tempo: 56, rh: "C4:e.@1 D4:s@2 E4:e.@3 F4:s@1 G4:e.@2 A4:s@3 B4:e.@4 C5:s@5 | B4:e.@4 A4:s@3 G4:e.@2 F4:s@1 E4:e.@3 D4:s@2 C4:q@1"}}
+      - {say: "Kiểu ngắn dài.", play: {tempo: 52, rh: "C4:s@1 D4:e.@2 E4:s@3 F4:e.@1 G4:s@2 A4:e.@3 B4:s@4 C5:e.@5 | B4:s@4 A4:e.@3 G4:s@2 F4:e.@1 E4:s@3 D4:e.@2 C4:q@1"}}
+    solo:
+      - {say: "Bản đều, Rê trưởng hai quãng tám.", drill: {gen: scalePlay, params: {level: 4, key: D, hand: R, octaves: 2, tempo: 60}, n: 1}}
+    mistakes:
+      - ["Biến kiểu chấm dôi thành liên ba lười.", "Nốt ngắn phải thật sát nốt dài kế tiếp."]
+      - ["Nhấn bằng cách ghì cánh tay.", "Nhấn bằng ngón nhanh hơn một chút, vai vẫn lỏng."]
+    quiz:
+      - {q: "Tập nhiều tiết tấu để làm gì?", o: ["Để thuộc bài", "Lộ ra và sửa ngón không đều", "Để chơi to"], a: 1, why: "Mỗi kiểu đặt trọng tâm vào ngón khác."}
+      - {q: "Ở nốt dài, bàn tay nên làm gì?", o: ["Ép sâu thêm", "Nhấc cao", "Thả lỏng"], a: 2, why: "Nốt dài là thời gian nghỉ của cơ."}
+      - {q: "Sau mỗi kiểu nên chơi gì?", o: ["Bản đều một lần", "Một bài khác"], a: 0, why: "Để nghe xem đã đều hơn chưa."}
+    test: {say: "Kiểu dài ngắn ở 66 BPM.", play: {tempo: 66, rh: "C4:e.@1 D4:s@2 E4:e.@3 F4:s@1 G4:e.@2 A4:s@3 B4:e.@4 C5:s@5 | B4:e.@4 A4:s@3 G4:e.@2 F4:s@1 E4:e.@3 D4:s@2 C4:q@1"}, pass: 80}
+    sum: ["Đổi tiết tấu thay vì lặp y nguyên.", "Nốt dài để nghỉ, nốt ngắn để chuẩn bị."]
+  - id: L4M1-4
+    title: ["Tăng tốc an toàn", "Building speed safely"]
+    min: 14
+    pre: [L4M1-3]
+    comps: [scales, technique, timing]
+    learn: ["Tăng tempo theo bậc thang có điều kiện", "Nhận ra dấu hiệu phải dừng"]
+    why: "Tốc độ đến từ sự gọn gàng và thả lỏng. Ép tốc độ khi còn căng dễ gây lỗi và gây đau."
+    know: "Bạn cần chơi được âm giai đều ở tempo chậm."
+    recall: {q: "Kiểu dài ngắn gồm những nốt nào?", o: ["Móc đơn chấm dôi và móc kép", "Nốt đen và móc đơn"], a: 0, why: "Ba phần và một phần của một phách.", from: L4M1-3}
+    idea: |
+      Leo núi chuyên nghiệp có quy tắc: lên cao, rồi **xuống thấp để ngủ**. Cơ thể thích nghi khi nghỉ, không phải lúc gắng sức. Mỗi lần thử một tempo cao hơn, hãy kết thúc ở tempo dễ hơn.
+    theory: |
+      **Bậc thang tempo**
+
+      1. Tìm tempo nền: ba lần liên tiếp đều và lỏng.
+      2. Tăng **4 BPM**. Đúng hai lần thì tăng tiếp.
+      3. Sai hai lần liền thì lùi 8 BPM.
+      4. Dừng sau khoảng 8 phút. Kết thúc bằng một lần ở tempo nền.
+
+      **Chơi bùng ngắn:** chơi bốn nốt thật nhanh rồi dừng hẳn ở nốt thứ năm. Nó dạy tay cảm giác nhanh mà không tích căng thẳng.
+
+      **Dừng ngay** nếu thấy đau, tê, hoặc cẳng tay cứng. Mệt nhẹ thì nghỉ, đau thì không chơi tiếp trong ngày. Nếu đau lặp lại, hãy hỏi người có chuyên môn y tế.
+    see: {cap: "Chơi bùng ngắn: bốn móc kép rồi dừng.", score: {rh: "C4:s@1 D4@2 E4@3 F4@1 G4:q@2 r:h | G4:s@1 A4@2 B4@3 C5@4 D5:q@5 r:h"}}
+    hear: {cap: "Hai lần bùng ngắn.", score: {tempo: 80, rh: "C4:s D4 E4 F4 G4:q r:h | G4:s A4 B4 C5 D5:q r:h"}}
+    guide:
+      - {say: "Bùng ngắn. Thả lỏng hẳn trong dấu lặng.", play: {tempo: 60, rh: "C4:s@1 D4@2 E4@3 F4@1 G4:q@2 r:h | G4:s@1 A4@2 B4@3 C5@4 D5:q@5 r:h"}}
+      - {say: "Tempo nền, Sol trưởng.", drill: {gen: scalePlay, params: {level: 4, key: G, hand: R, octaves: 2, tempo: 60}, n: 1}}
+    solo:
+      - {say: "Tăng ba bậc.", drill: {gen: scalePlay, params: {level: 4, key: G, hand: R, octaves: 2, tempo: 72}, n: 1}}
+      - {say: "Ghi lại kết quả.", do: ["Tôi đã ghi tempo nền hôm nay", "Cổ tay và vai lỏng ở tempo cao nhất", "Tôi kết thúc bằng một lần chơi chậm"]}
+    mistakes:
+      - ["Lấy tempo nhanh nhất từng chơi được làm tempo tập.", "Tập chủ yếu ở mức khoảng 70% tempo đó."]
+      - ["Bỏ qua cơn đau vì sắp đạt mục tiêu.", "Dừng. Mục tiêu vẫn còn đó vào ngày mai."]
+    quiz:
+      - {q: "Sai hai lần liền thì làm gì?", o: ["Thử lại nhanh hơn", "Lùi 8 BPM", "Giữ nguyên và lặp"], a: 1, why: "Lùi lại để không tập cho lỗi chắc thêm."}
+      - {q: "Nên kết thúc phần tăng tốc thế nào?", o: ["Ở tempo nền, lỏng và đều", "Ở tempo cao nhất"], a: 0, why: "Cảm giác cuối cùng là thứ tay nhớ."}
+      - {q: "Khi thấy đau ở cẳng tay?", o: ["Chơi nhẹ hơn", "Đổi sang tay kia", "Dừng chơi"], a: 2, why: "Đau là dấu hiệu phải dừng."}
+    test: {say: "Sol trưởng hai quãng tám ở 76 BPM.", drill: {gen: scalePlay, params: {level: 4, key: G, hand: R, octaves: 2, tempo: 76}, n: 1}, pass: 80, real: true}
+    sum: ["Tăng 4, lùi 8.", "Kết thúc ở tempo dễ.", "Đau thì dừng."]
+L4M2:
+  - id: L4M2-1
+    title: ["Bảy át", "Dominant seventh"]
+    min: 15
+    pre: [L3M1-3]
+    comps: [chords, theory, ear]
+    learn: ["Dựng hợp âm bảy át từ nốt bất kỳ", "Giải quyết G7 về C"]
+    why: "Bảy át là hợp âm tạo sức kéo mạnh nhất trong nhạc có giọng. Blues, pop và cổ điển đều dùng nó."
+    know: "Bạn cần dựng được hợp âm ba trưởng và thứ."
+    recall: {q: "Trong La thứ hòa thanh, nốt nào được nâng lên?", o: ["Fa", "Sol", "Rê"], a: 1, why: "Sol thăng là âm dẫn.", from: L3M1-3}
+    idea: |
+      Một chiếc dây cung kéo căng thì chỉ muốn bật về. Trong G7 có hai nốt căng như vậy: **Si** muốn lên Đô, **Fa** muốn xuống Mi. Thả tay ra là bạn có hợp âm C.
+    theory: |
+      **Công thức:** hợp âm trưởng + quãng 7 thứ. Tính từ gốc: 0 – 4 – 7 – 10 nửa cung.
+
+      G7 = Sol – Si – Rê – Fa. C7 = Đô – Mi – Sol – Si giáng.
+
+      Giữa Si và Fa là **quãng ba cung** (6 nửa cung), nghe rất bất ổn. Khi giải quyết:
+
+      - bậc 7 của giọng (Si) lên chủ âm (Đô)
+      - nốt 7 của hợp âm (Fa) xuống bậc 3 (Mi)
+
+      Ký hiệu là **G7**. Số 7 đứng một mình luôn có nghĩa là bảy **thứ**.
+    see: {cap: "G7 rồi C. Fa xuống Mi, Si lên Đô.", keys: [G3, B3, D4, F4], score: {rh: "[B3 D4 F4]:h@1,2,4 [C4 E4]:h@1,3", lh: "G2:h@5 C3:h@2", chords: "G7 C"}}
+    hear: {cap: "G thường, G7, rồi C.", score: {tempo: 60, rh: "[G3 B3 D4]:h [G3 B3 D4 F4]:h | [G3 C4 E4]:w", chords: "G G7 | C"}}
+    guide:
+      - {say: "Nhấn G7: Sol, Si, Rê, Fa.", press: ["G3 B3 D4 F4"]}
+      - {say: "Giải quyết về C.", play: {tempo: 52, rh: "[B3 D4 F4]:h@1,2,4 [C4 E4]:h@1,3 | [B3 D4 F4]:h@1,2,4 [C4 E4]:h@1,3", lh: "G2:h@5 C3:h@2 | G2:h@5 C3:h@2", chords: "G7 C | G7 C"}}
+    solo:
+      - {say: "Dựng bảy át từ nhiều gốc.", drill: {gen: chordBuild, params: {level: 4, pool: ["7"]}, n: 4}}
+    mistakes:
+      - ["Chơi C7 với Si bình.", "C7 có Si giáng. Với Si bình là Cmaj7."]
+      - ["Cho Fa của G7 nhảy lên khi về C.", "Nốt 7 của hợp âm đi xuống một bước."]
+    quiz:
+      - {q: "G7 gồm những nốt nào?", o: ["G B D F", "G B D F♯", "G B♭ D F"], a: 0, why: "Hợp âm Sol trưởng cộng bảy thứ là Fa."}
+      - {q: "Nốt Fa trong G7 giải quyết về đâu?", o: ["Sol", "Đô", "Mi"], a: 2, why: "Nốt 7 đi xuống một nửa cung tới Mi."}
+      - {q: "D7 giải quyết tự nhiên về hợp âm nào?", o: ["A", "G", "C"], a: 1, why: "D là bậc V của Sol trưởng."}
+    test: {say: "Dựng đúng bảy át, 5 câu.", drill: {gen: chordBuild, params: {level: 4, pool: ["7"]}, n: 5}, pass: 80}
+    sum: ["Trưởng + 7 thứ = bảy át.", "Âm dẫn đi lên, nốt 7 đi xuống.", "V7 kéo về I."]
+  - id: L4M2-2
+    title: ["Bảy trưởng", "Major seventh"]
+    min: 13
+    pre: [L4M2-1]
+    comps: [chords, ear]
+    learn: ["Dựng hợp âm bảy trưởng", "Nghe phân biệt bảy trưởng với bảy át"]
+    why: "Bảy trưởng cho màu mơ màng quen thuộc của nhiều bản ballad, bossa nova và R&B."
+    know: "Bạn cần dựng được bảy át."
+    recall: {q: "Khoảng cách từ gốc tới nốt 7 của bảy át là mấy nửa cung?", o: ["11", "9", "10"], a: 2, why: "Đó là quãng 7 thứ.", from: L4M2-1}
+    idea: |
+      Nếu bảy át là dây cung đang căng thì bảy trưởng là ánh nắng cuối ngày hắt qua rèm: có chút gợn, nhưng **không cần đi đâu cả**. Chỉ một nửa cung tạo ra toàn bộ khác biệt đó.
+    theory: |
+      **Công thức:** hợp âm trưởng + quãng 7 trưởng: 0 – 4 – 7 – 11.
+
+      Cmaj7 = Đô – Mi – Sol – Si. Fmaj7 = Fa – La – Đô – Mi.
+
+      Mẹo: nốt 7 trưởng nằm **ngay dưới** quãng tám một nửa cung.
+
+      Cách viết: **Cmaj7**, CM7, CΔ. Trong giọng trưởng, bậc I và bậc IV tự nhiên là bảy trưởng. Bậc V là bảy át.
+    see: {cap: "C7 và Cmaj7 chỉ khác một nửa cung.", keys: [C4, E4, G4, B4], score: {rh: "[C4 E4 G4 Bb4]:h@1,2,3,5 [C4 E4 G4 B4]:h@1,2,3,5", chords: "C7 Cmaj7"}}
+    hear: {cap: "Cmaj7 và Fmaj7 đung đưa.", score: {tempo: 66, rh: "[E4 G4 B4]:h [E4 G4 B4] | [E4 A4 C5]:h [E4 A4 C5] | [E4 G4 B4]:w", lh: "C3:w | F2:w | C3:w", chords: "Cmaj7 | Fmaj7 | Cmaj7"}}
+    guide:
+      - {say: "Nhấn Cmaj7, rồi Fmaj7.", press: ["C4 E4 G4 B4", "F4 A4 C5 E5"]}
+      - {say: "Gốc ở tay trái, ba nốt còn lại ở tay phải.", play: {tempo: 54, rh: "[E4 G4 B4]:w@1,2,4 | [E4 A4 C5]:w@1,3,5 | [E4 G4 B4]:w@1,2,4", lh: "C3:w@2 | F2:w@5 | C3:w@2", chords: "Cmaj7 | Fmaj7 | Cmaj7"}}
+    solo:
+      - {say: "Dựng bảy trưởng.", drill: {gen: chordBuild, params: {level: 4, pool: [maj7]}, n: 4}}
+      - {say: "Nghe phân biệt với bảy át.", drill: {gen: earChord, params: {level: 4, pool: ["7", maj7]}, n: 4}}
+    mistakes:
+      - ["Đọc C7 thành Cmaj7.", "Chỉ có chữ maj mới là bảy trưởng."]
+      - ["Ngón cái đè mạnh làm nốt 7 chói.", "Chơi nốt trên cùng nhẹ vừa, các nốt giữa nhẹ hơn nữa."]
+    quiz:
+      - {q: "Cmaj7 có nốt nào?", o: ["Si giáng", "Si", "La"], a: 1, why: "Si cách Đô trên một nửa cung."}
+      - {q: "Trong Đô trưởng, bậc nào tự nhiên là bảy át?", o: ["V", "I", "IV"], a: 0, why: "G7 dùng toàn nốt của Đô trưởng."}
+      - {q: "Fmaj7 gồm những nốt nào?", o: ["F A C E♭", "F A♭ C E", "F A C E"], a: 2, why: "Mi nằm ngay dưới quãng tám của Fa."}
+    test: {say: "Nghe đúng bảy át hay bảy trưởng, 6 câu.", drill: {gen: earChord, params: {level: 4, pool: ["7", maj7]}, n: 6}, pass: 75}
+    sum: ["Trưởng + 7 trưởng = maj7.", "Nốt 7 nằm ngay dưới quãng tám.", "I và IV là maj7, V là 7."]
+  - id: L4M2-3
+    title: ["Bảy thứ", "Minor seventh"]
+    min: 14
+    pre: [L4M2-2]
+    comps: [chords, ear, theory]
+    learn: ["Dựng hợp âm bảy thứ", "Chơi vòng ii7 – V7 – Imaj7"]
+    why: "Ba loại hợp âm bảy vừa học ghép lại thành ii–V–I, vòng hòa âm nền tảng của jazz."
+    know: "Bạn cần dựng được bảy át và bảy trưởng."
+    recall: {q: "Fmaj7 có nốt 7 là nốt nào?", o: ["Mi", "Mi giáng", "Rê"], a: 0, why: "Mi nằm ngay dưới Fa.", from: L4M2-2}
+    idea: |
+      Ba hợp âm là ba nhịp của một hơi thở. **Dm7** hít vào nhẹ, **G7** nín lại một chút, **Cmaj7** thở ra. Rất nhiều bài jazz chỉ là hơi thở này lặp lại ở các giọng khác nhau.
+    theory: |
+      **Công thức:** hợp âm thứ + quãng 7 thứ: 0 – 3 – 7 – 10.
+
+      Dm7 = Rê – Fa – La – Đô. Am7 = La – Đô – Mi – Sol.
+
+      Ba hợp âm của **ii – V – I** ở Đô trưởng:
+
+      - **Dm7:** D F A C
+      - **G7:** G B D F
+      - **Cmaj7:** C E G B
+
+      Nghe nốt 3 và nốt 7: Fa–Đô → Fa–Si → Mi–Si. Mỗi lần chỉ **một nốt** đi xuống một bước. Đó là lý do vòng này mượt như vậy.
+    see: {cap: "Nốt 3 và 7 ở tay phải: mỗi lần chỉ một nốt di chuyển.", score: {rh: "[F4 C5]:w@1,5 | [F4 B4]:w@1,4 | [E4 B4]:w@1,5", lh: "D3:w@2 | G2:w@5 | C3:w@2", chords: "Dm7 | G7 | Cmaj7"}}
+    hear: {cap: "ii – V – I đủ nốt.", score: {tempo: 66, rh: "[F4 A4 C5]:w | [F4 G4 B4]:w | [E4 G4 B4]:w", lh: "D3:w | G2:w | C3:w", chords: "Dm7 | G7 | Cmaj7"}}
+    guide:
+      - {say: "Nhấn Dm7, rồi Am7.", press: ["D4 F4 A4 C5", "A3 C4 E4 G4"]}
+      - {say: "Chỉ nốt 3 và 7.", play: {tempo: 54, rh: "[F4 C5]:w@1,5 | [F4 B4]:w@1,4 | [E4 B4]:w@1,5", lh: "D3:w@2 | G2:w@5 | C3:w@2", chords: "Dm7 | G7 | Cmaj7"}}
+    solo:
+      - {say: "Đủ nốt, hai lần mỗi ô.", play: {tempo: 54, rh: "[F4 A4 C5]:h@1,3,5 [F4 A4 C5] | [F4 G4 B4]:h@1,2,4 [F4 G4 B4] | [E4 G4 B4]:h@1,2,4 [E4 G4 B4] | [E4 G4 B4]:w", lh: "D3:w@2 | G2:w@5 | C3:w@2 | C3:w", chords: "Dm7 | G7 | Cmaj7 | Cmaj7"}}
+      - {say: "Dựng bảy thứ.", drill: {gen: chordBuild, params: {level: 4, pool: [m7]}, n: 4}}
+    mistakes:
+      - ["Nhảy cả bàn tay giữa các hợp âm.", "Tìm nốt chung và giữ nó lại."]
+      - ["Nhầm Dm7 với D7.", "Dm7 có Fa. D7 có Fa thăng."]
+    quiz:
+      - {q: "Dm7 gồm những nốt nào?", o: ["D F♯ A C", "D F A C♯", "D F A C"], a: 2, why: "Rê thứ cộng bảy thứ là Đô."}
+      - {q: "Từ Dm7 sang G7, nốt nào trong cặp Fa và Đô di chuyển?", o: ["Đô xuống Si", "Fa lên Sol"], a: 0, why: "Fa được giữ lại."}
+      - {q: "ii–V–I ở Đô trưởng bắt đầu bằng hợp âm nào?", o: ["Am7", "Dm7", "Em7"], a: 1, why: "Bậc ii của Đô trưởng là Rê."}
+    test: {say: "ii – V – I ở 66 BPM.", play: {tempo: 66, rh: "[F4 A4 C5]:h@1,3,5 [F4 A4 C5] | [F4 G4 B4]:h@1,2,4 [F4 G4 B4] | [E4 G4 B4]:h@1,2,4 [E4 G4 B4] | [E4 G4 B4]:w", lh: "D3:w@2 | G2:w@5 | C3:w@2 | C3:w", chords: "Dm7 | G7 | Cmaj7 | Cmaj7"}, pass: 80}
+    sum: ["Thứ + 7 thứ = m7.", "ii–V–I: mỗi lần một nốt đi xuống.", "Nốt 3 và 7 cho biết màu hợp âm."]
+  - id: L4M2-4
+    title: ["Nửa giảm", "Half-diminished"]
+    min: 13
+    pre: [L4M2-3]
+    comps: [chords, ear, theory]
+    learn: ["Dựng hợp âm nửa giảm", "Chơi ii – V – i trong giọng thứ"]
+    why: "Nửa giảm là cánh cửa vào hòa âm giọng thứ: u tối, lãng mạn và rất hay gặp trong ballad."
+    know: "Bạn cần chơi được ii – V – I trưởng."
+    recall: {q: "Trong ii–V–I, hợp âm ii ở giọng trưởng là loại nào?", o: ["Bảy trưởng", "Bảy thứ"], a: 1, why: "Ví dụ Dm7 ở Đô trưởng.", from: L4M2-3}
+    idea: |
+      Lấy một hợp âm bảy thứ và hạ nốt 5 xuống một nửa cung. Như kéo rèm xuống thêm một nấc, căn phòng tối đi hẳn. Nó chưa kịch tính như tiếng sét, chỉ là **trời sắp mưa**.
+    theory: |
+      **Công thức:** 0 – 3 – 6 – 10. Viết là **Bm7♭5** hoặc Bø.
+
+      Bm7♭5 = Si – Rê – Fa – La.
+
+      Gọi là "nửa giảm" vì hợp âm ba là giảm nhưng nốt 7 thì không. Nếu hạ thêm nốt 7 (0 – 3 – 6 – 9), bạn có **bảy giảm**, viết dim7 hoặc °7.
+
+      Trong La thứ, vòng **ii – V – i** là **Bm7♭5 – E7 – Am**. E7 có Sol thăng, vay từ La thứ hòa thanh.
+    see: {cap: "Bm7♭5, E7, Am.", keys: [B3, D4, F4, A4], score: {key: Am, rh: "[D4 F4 A4]:w@1,3,5 | [D4 E4 G#4]:w@1,2,4 | [C4 E4 A4]:w@1,2,5", lh: "B2:w@2 | E2:w@5 | A2:w@2", chords: "Bm7b5 | E7 | Am"}}
+    hear: {cap: "Bảy thứ, nửa giảm, rồi bảy giảm trên cùng gốc Si.", score: {tempo: 60, rh: "[B3 D4 F#4 A4]:h [B3 D4 F4 A4]:h | [B3 D4 F4 Ab4]:w", chords: "Bm7 Bm7b5 | Bdim7"}}
+    guide:
+      - {say: "Nhấn Bm7♭5: toàn phím trắng.", press: ["B3 D4 F4 A4"]}
+      - {say: "ii – V – i ở La thứ.", play: {key: Am, tempo: 52, rh: "[D4 F4 A4]:w@1,3,5 | [D4 E4 G#4]:w@1,2,4 | [C4 E4 A4]:w@1,2,5", lh: "B2:w@2 | E2:w@5 | A2:w@2", chords: "Bm7b5 | E7 | Am"}}
+    solo:
+      - {say: "Dựng nửa giảm.", drill: {gen: chordBuild, params: {level: 4, pool: [m7b5]}, n: 4}}
+      - {say: "Nghe phân biệt bảy thứ và nửa giảm.", drill: {gen: earChord, params: {level: 4, pool: [m7, m7b5]}, n: 4}}
+    mistakes:
+      - ["Lẫn nửa giảm với bảy giảm.", "Kiểm tra nốt 7: cách gốc 10 nửa cung là nửa giảm, 9 là bảy giảm."]
+      - ["Quên Sol thăng trong E7.", "E7 luôn có Sol thăng, kể cả ở La thứ."]
+    quiz:
+      - {q: "Nửa giảm khác bảy thứ ở nốt nào?", o: ["Nốt 5", "Nốt 3", "Nốt 7"], a: 0, why: "Nốt 5 hạ nửa cung."}
+      - {q: "Bm7♭5 gồm những nốt nào?", o: ["B D F♯ A", "B D♯ F A", "B D F A"], a: 2, why: "Toàn phím trắng."}
+      - {q: "ii–V–i ở La thứ là gì?", o: ["Dm7 G7 C", "Bm7♭5 E7 Am"], a: 1, why: "Bậc ii của La thứ là Si nửa giảm."}
+    test: {say: "Nghe và phân biệt bảy trưởng, bảy thứ, nửa giảm, 6 câu.", drill: {gen: earChord, params: {level: 4, pool: [maj7, m7, m7b5]}, n: 6}, pass: 70}
+    sum: ["0 – 3 – 6 – 10 là nửa giảm.", "Giọng thứ: iiø – V7 – i.", "Hạ thêm nốt 7 thì thành bảy giảm."]
+  - id: L4M2-5
+    title: ["Đảo hợp âm bảy", "Inverting sevenths"]
+    min: 16
+    pre: [L4M2-4, L3M3-3]
+    comps: [chords, technique]
+    learn: ["Nhận ra ba thể đảo của hợp âm bảy", "Nối các hợp âm bảy với ít chuyển động nhất"]
+    why: "Chơi mọi hợp âm bảy ở thể gốc thì bàn tay phải nhảy liên tục. Đảo hợp âm giúp bạn chơi bài thật ở tempo thật."
+    know: "Bạn cần biết đảo hợp âm ba và dựng được hợp âm bảy."
+    recall: {q: "Nối hợp âm mượt nhất bằng cách nào?", o: ["Giữ nốt chung", "Nhảy về thể gốc"], a: 0, why: "Nốt chung ở yên, các nốt khác đi bước gần.", from: L3M3-3}
+    idea: |
+      Bốn người ngồi trên ghế dài. Người ngoài cùng bên trái đứng dậy, đi vòng sang đầu bên phải. Vẫn bốn người đó, chỉ khác người ngồi đầu. Hợp âm bảy có bốn nốt nên có **bốn thế ngồi**.
+    theory: |
+      C7 ở các thể:
+
+      - **Gốc:** C E G B♭
+      - **Đảo 1:** E G B♭ C
+      - **Đảo 2:** G B♭ C E
+      - **Đảo 3:** B♭ C E G
+
+      Cách nhận ra nhanh: tìm hai nốt **liền kề** (quãng 2). Nốt **trên** của cặp đó là nốt **gốc**.
+
+      Ví dụ G B♭ **C** E: cặp liền kề là B♭–C, vậy gốc là C.
+    see: {cap: "Bốn thể của C7. Tìm cặp nốt dính nhau.", score: {rh: "[C4 E4 G4 Bb4]:h@1,2,3,5 [E4 G4 Bb4 C5]:h@1,2,4,5 | [G4 Bb4 C5 E5]:h@1,2,3,5 [Bb4 C5 E5 G5]:h@1,2,3,5", chords: "C7 C7/E | C7/G C7/Bb"}}
+    hear: {cap: "Dm7 – G7 – Cmaj7 với tay phải gần như đứng yên.", score: {tempo: 66, rh: "[C4 D4 F4 A4]:w | [B3 D4 F4 G4]:w | [B3 C4 E4 G4]:w", lh: "D3:w | G2:w | C3:w", chords: "Dm7 | G7 | Cmaj7"}}
+    guide:
+      - {say: "Nhấn bốn thể của C7.", press: ["C4 E4 G4 Bb4", "E4 G4 Bb4 C5", "G4 Bb4 C5 E5", "Bb4 C5 E5 G5"]}
+      - {say: "ii – V – I, tay phải đủ bốn nốt.", play: {tempo: 48, rh: "[C4 D4 F4 A4]:w@1,2,3,5 | [B3 D4 F4 G4]:w@1,2,4,5 | [B3 C4 E4 G4]:w@1,2,3,5", lh: "D3:w@2 | G2:w@5 | C3:w@2", chords: "Dm7 | G7 | Cmaj7"}}
+    solo:
+      - {say: "Nhận thể đảo trên khuông.", drill: {gen: inversionId, params: {level: 4}, n: 5}}
+    mistakes:
+      - ["Cho nốt trầm nhất luôn là gốc.", "Tìm cặp nốt liền kề. Nốt trên của cặp là gốc."]
+      - ["Cố bấm đủ bốn nốt khi tay căng.", "Bỏ nốt 5, tay trái đã giữ nốt gốc nên màu hợp âm vẫn rõ."]
+    quiz:
+      - {q: "E G B♭ C là thể nào của C7?", o: ["Đảo 2", "Đảo 1", "Gốc"], a: 1, why: "Nốt 3 nằm dưới cùng."}
+      - {q: "Trong D F G B, nốt gốc là nốt nào?", o: ["D", "B", "G"], a: 2, why: "Cặp liền kề là F–G, nốt trên là G."}
+      - {q: "Có thể bỏ nốt nào mà ít mất màu nhất?", o: ["Nốt 5", "Nốt 3", "Nốt 7"], a: 0, why: "Nốt 3 và 7 quyết định loại hợp âm."}
+    test: {say: "Nhận đúng thể đảo, 6 câu.", drill: {gen: inversionId, params: {level: 4}, n: 6}, pass: 75}
+    sum: ["Hợp âm bảy có bốn thể.", "Nốt trên của cặp liền kề là gốc.", "Đảo để tay phải đứng yên."]
+L4M3:
+  - id: L4M3-1
+    title: ["Chủ hạ át", "Tonic subdominant dominant"]
+    min: 13
+    pre: [L4M2-1, L3M6-1]
+    comps: [theory, ear]
+    learn: ["Xếp bảy hợp âm của giọng vào ba nhóm chức năng", "Nghe ra lúc rời nhà, lúc đi xa và lúc muốn về"]
+    why: "Khi biết vai của từng hợp âm, bạn đoán được hợp âm kế tiếp thay vì học thuộc từng cái."
+    know: "Bạn cần biết hợp âm I, IV, V và vi."
+    recall: {q: "Hợp âm vi của Đô trưởng là gì?", o: ["Em", "Dm", "Am"], a: 2, why: "Bậc 6 là La.", from: L3M6-1}
+    idea: |
+      Mọi vòng hòa âm là một chuyến đi. **Chủ** là nhà. **Hạ át** là con đường rời nhà. **Át** là khúc quanh cuối, khi bạn đã thấy mái nhà và chỉ muốn về. Hầu hết bài hát chỉ kể đi kể lại chuyến đi này.
+    theory: |
+      Ba nhóm ở Đô trưởng:
+
+      - **Chủ (T):** I (C), vi (Am), đôi khi iii (Em). Ổn định.
+      - **Hạ át (S):** IV (F), ii (Dm). Chuyển động.
+      - **Át (D):** V (G, G7), vii° (Bdim). Căng, muốn về chủ.
+
+      Đường đi thông thường: **T → S → D → T**.
+
+      Hợp âm cùng nhóm có **hai nốt chung** nên thay cho nhau được: F và Dm, C và Am. Pop đôi khi đi ngược D → S, nghe phóng khoáng hơn.
+    see: {cap: "T – S – D – T.", score: {rh: "[C4 E4 G4]:w@1,3,5 | [C4 F4 A4]:w@1,3,5 | [B3 D4 G4]:w@1,2,5 | [C4 E4 G4]:w@1,3,5", lh: "C3:w | F2:w | G2:w | C3:w", chords: "C | F | G | C"}}
+    hear: {cap: "Cùng chuyến đi, thay F bằng Dm.", score: {tempo: 66, rh: "[C4 E4 G4]:w | [D4 F4 A4]:w | [B3 D4 G4]:w | [C4 E4 G4]:w", lh: "C3:w | D3:w | G2:w | C3:w", chords: "C | Dm | G | C"}}
+    guide:
+      - {say: "T – S – D – T với F.", play: {tempo: 58, rh: "[C4 E4 G4]:w@1,3,5 | [C4 F4 A4]:w@1,3,5 | [B3 D4 G4]:w@1,2,5 | [C4 E4 G4]:w@1,3,5", lh: "C3:w@1 | F2:w@5 | G2:w@4 | C3:w@1", chords: "C | F | G | C"}}
+      - {say: "Thay F bằng Dm, và C đầu bằng Am.", play: {tempo: 58, rh: "[C4 E4 A4]:w@1,2,5 | [D4 F4 A4]:w@1,3,5 | [B3 D4 G4]:w@1,2,5 | [C4 E4 G4]:w@1,3,5", lh: "A2:w@3 | D3:w@1 | G2:w@4 | C3:w@1", chords: "Am | Dm | G | C"}}
+    solo:
+      - {say: "Nghe vòng hòa âm và theo dõi bè trầm.", drill: {gen: earProgression, params: {level: 4}, n: 4}}
+    mistakes:
+      - ["Coi bảy hợp âm là bảy thứ rời rạc.", "Hỏi: nó đang ở nhà, đi xa, hay muốn về?"]
+      - ["Nghĩ T–S–D là luật bắt buộc.", "Đó là thói quen phổ biến. Nhiều bài pop và blues đi khác."]
+    quiz:
+      - {q: "Dm ở Đô trưởng thuộc nhóm nào?", o: ["Chủ", "Hạ át", "Át"], a: 1, why: "Dm có hai nốt chung với F."}
+      - {q: "Nhóm nào căng nhất?", o: ["Át", "Chủ", "Hạ át"], a: 0, why: "Nhóm át chứa âm dẫn."}
+      - {q: "C và Am có mấy nốt chung?", o: ["Một", "Không", "Hai"], a: 2, why: "Đô và Mi."}
+    test: {say: "Nghe đúng vòng hòa âm, 6 câu.", drill: {gen: earProgression, params: {level: 4}, n: 6}, pass: 65}
+    sum: ["T ở nhà, S đi xa, D muốn về.", "Cùng nhóm thì thay cho nhau được.", "Mỗi hợp âm có một vai."]
+  - id: L4M3-2
+    title: ["Chữ số La Mã", "Roman numerals"]
+    min: 14
+    pre: [L4M3-1]
+    comps: [theory, chords]
+    learn: ["Ghi vòng hòa âm bằng chữ số La Mã", "Đọc chữ hoa, chữ thường và ký hiệu °"]
+    why: "Viết bằng số, một vòng hòa âm dùng được cho cả mười hai giọng."
+    know: "Bạn cần biết ba nhóm chức năng."
+    recall: {q: "F và Dm cùng thuộc nhóm nào?", o: ["Hạ át", "Át"], a: 0, why: "Cả hai dẫn đi xa khỏi chủ.", from: L4M3-1}
+    idea: |
+      "Đi thẳng, rẽ trái, nhà thứ hai" dùng được ở mọi thành phố. "Đến số 12 phố Huế" thì chỉ đúng một nơi. Chữ số La Mã là **lời chỉ đường tương đối** của hòa âm.
+    theory: |
+      Giọng trưởng: **I – ii – iii – IV – V – vi – vii°**
+
+      - Chữ hoa: hợp âm trưởng
+      - Chữ thường: hợp âm thứ
+      - Dấu °: hợp âm giảm
+
+      Giọng thứ tự nhiên: **i – ii° – III – iv – v – VI – VII**. Với âm dẫn nâng, v thành **V**.
+
+      | Giọng | I | ii | IV | V | vi |
+      |---|---|---|---|---|---|
+      | C | C | Dm | F | G | Am |
+      | G | G | Am | C | D | Em |
+      | D | D | Em | G | A | Bm |
+      | F | F | Gm | B♭ | C | Dm |
+
+      Số nhỏ đi kèm cho biết nốt thêm: V7, ii7, Imaj7.
+    see: {cap: "I – vi – ii – V ở Sol trưởng.", score: {key: G, rh: "[B3 D4 G4]:w@1,2,5 | [B3 E4 G4]:w@1,3,5 | [C4 E4 A4]:w@1,2,5 | [A3 D4 F#4]:w@1,3,5", lh: "G2:w | E2:w | A2:w | D3:w", chords: "G | Em | Am | D"}}
+    hear: {cap: "Cùng I – vi – ii – V ở Đô trưởng.", score: {tempo: 76, rh: "[C4 E4 G4]:w | [C4 E4 A4]:w | [D4 F4 A4]:w | [B3 D4 G4]:w", lh: "C3:w | A2:w | D3:w | G2:w", chords: "C | Am | Dm | G"}}
+    guide:
+      - {say: "I – vi – ii – V ở Sol trưởng.", play: {key: G, tempo: 56, rh: "[B3 D4 G4]:w@1,2,5 | [B3 E4 G4]:w@1,3,5 | [C4 E4 A4]:w@1,2,5 | [A3 D4 F#4]:w@1,3,5", lh: "G2:w@4 | E2:w@5 | A2:w@3 | D3:w@1", chords: "G | Em | Am | D"}}
+      - {say: "Nhấn IV rồi V của Rê trưởng.", press: ["G3 B3 D4", "A3 C#4 E4"]}
+    solo:
+      - {say: "Nhấn I, IV, V, I của Fa trưởng.", press: ["F3 A3 C4", "Bb3 D4 F4", "C4 E4 G4", "F4 A4 C5"]}
+      - {say: "Lấy một bài bạn thích.", do: ["Tôi biết bài ở giọng nào", "Tôi viết được chữ số La Mã cho bốn hợp âm đầu", "Tôi đánh dấu được hợp âm nào thuộc nhóm át"]}
+    mistakes:
+      - ["Viết VI cho Am ở Đô trưởng.", "Hợp âm thứ dùng chữ thường: vi."]
+      - ["Đếm bậc từ nốt Đô trong mọi giọng.", "Luôn đếm từ chủ âm của giọng đang chơi."]
+    quiz:
+      - {q: "V của Rê trưởng là gì?", o: ["G", "A", "Bm"], a: 1, why: "D E F♯ G A, bậc 5 là A."}
+      - {q: "Chữ thường ii cho biết điều gì?", o: ["Hợp âm trưởng", "Hợp âm giảm", "Hợp âm thứ"], a: 2, why: "Chữ thường là hợp âm thứ."}
+      - {q: "I – V – vi – IV ở Fa trưởng là gì?", o: ["F C Dm B♭", "F B♭ C Dm", "F C Am B♭"], a: 0, why: "Bậc 5 là C, bậc 6 là Dm, bậc 4 là B♭."}
+    test: {say: "Nhấn I – vi – IV – V ở Sol trưởng.", press: ["G3 B3 D4", "E4 G4 B4", "C4 E4 G4", "D4 F#4 A4"], pass: 75}
+    sum: ["Hoa là trưởng, thường là thứ, ° là giảm.", "Số La Mã dùng được ở mọi giọng.", "Đếm từ chủ âm."]
+  - id: L4M3-3
+    title: ["Kết trọn và kết nửa", "Authentic and half cadences"]
+    min: 14
+    pre: [L4M3-2]
+    comps: [theory, ear, chords]
+    learn: ["Nhận ra kết trọn V–I và kết nửa dừng ở V", "Chơi cả hai bằng hai tay"]
+    why: "Kết câu là dấu chấm và dấu phẩy của nhạc. Nghe ra chúng thì bạn biết câu bắt đầu và kết thúc ở đâu."
+    know: "Bạn cần đọc được chữ số La Mã."
+    recall: {q: "ii của Sol trưởng là gì?", o: ["Bm", "C", "Am"], a: 2, why: "Bậc 2 của Sol là La.", from: L4M3-2}
+    idea: |
+      Đọc to hai câu: "Nếu trời mưa," và "Nếu trời mưa, ta ở nhà." Câu đầu làm bạn nghiêng người chờ. Câu sau để bạn yên. Dấu phẩy là **kết nửa**, dấu chấm là **kết trọn**.
+    theory: |
+      **Kết trọn (authentic):** V hoặc V7 → I. Chắc chắn nhất khi:
+
+      - cả hai hợp âm ở thể gốc
+      - giai điệu dừng ở **chủ âm**
+
+      Khi giai điệu dừng ở nốt khác hoặc hợp âm bị đảo, kết trọn yếu hơn.
+
+      **Kết nửa (half):** câu dừng ở **V**. Thường đi từ I, ii hoặc IV.
+
+      Cặp câu 4 + 4 ô rất hay dùng kết nửa ở ô 4 và kết trọn ở ô 8, như trong Minuet Sol trưởng.
+    see: {cap: "Kết nửa, rồi kết trọn.", score: {rh: "[C4 E4 G4]:h@1,3,5 [C4 F4 A4]@1,3,5 | [B3 D4 G4]:w@1,2,5 | [C4 F4 A4]:h@1,3,5 [B3 F4 G4]@1,4,5 | [C4 E4 G4]:w@1,3,5", lh: "C3:h F2 | G2:w | F2:h G2 | C3:w", chords: "C F | G | F G7 | C"}}
+    hear: {cap: "Nghe dấu phẩy rồi dấu chấm.", score: {tempo: 72, rh: "E4:q F4 G4 A4 | G4:h D4 | E4:q F4 D4 B3 | C4:w", lh: "[C3 E3 G3]:w | [B2 D3 G3]:w | [C3 F3 A3]:h [B2 D3 G3] | [C3 E3 G3]:w", chords: "C | G | F G | C"}}
+    guide:
+      - {say: "Kết nửa.", play: {tempo: 58, rh: "[C4 E4 G4]:h@1,3,5 [C4 F4 A4]@1,3,5 | [B3 D4 G4]:w@1,2,5", lh: "C3:h@1 F2@5 | G2:w@4", chords: "C F | G"}}
+      - {say: "Kết trọn.", play: {tempo: 58, rh: "[C4 F4 A4]:h@1,3,5 [B3 F4 G4]@1,4,5 | [C4 E4 G4]:w@1,3,5", lh: "F2:h@5 G2@4 | C3:w@1", chords: "F G7 | C"}}
+    solo:
+      - {say: "Nghe và phân biệt hai kiểu kết.", drill: {gen: earProgression, params: {level: 4, pool: ["I–IV–V", "IV–V–I"]}, n: 4}}
+    mistakes:
+      - ["Dừng hẳn và chậm lại ở kết nửa.", "Giữ năng lượng ở V, câu sau đang chờ."]
+      - ["Nghe V là nghĩ ngay tới kết trọn.", "Xem câu dừng ở đâu. Dừng ở V là kết nửa."]
+    quiz:
+      - {q: "Câu dừng ở hợp âm V gọi là gì?", o: ["Kết nửa", "Kết trọn", "Kết lừa"], a: 0, why: "Nó để ngỏ câu chuyện."}
+      - {q: "Kết trọn mạnh nhất khi giai điệu dừng ở đâu?", o: ["Bậc 5", "Bậc 3", "Chủ âm"], a: 2, why: "Cả hòa âm lẫn giai điệu đều về nhà."}
+      - {q: "Kết trọn ở Rê trưởng là gì?", o: ["G – D", "A7 – D", "D – A"], a: 1, why: "V7 của Rê là A7."}
+    test: {say: "Chơi cả hai kiểu kết liền nhau.", play: {tempo: 66, rh: "[C4 E4 G4]:h@1,3,5 [C4 F4 A4]@1,3,5 | [B3 D4 G4]:w@1,2,5 | [C4 F4 A4]:h@1,3,5 [B3 F4 G4]@1,4,5 | [C4 E4 G4]:w@1,3,5", lh: "C3:h@1 F2@5 | G2:w@4 | F2:h@5 G2@4 | C3:w@1", chords: "C F | G | F G7 | C"}, pass: 80}
+    sum: ["V → I là dấu chấm.", "Dừng ở V là dấu phẩy.", "Cặp câu hay dùng nửa rồi trọn."]
+  - id: L4M3-4
+    title: ["Kết biến cách và kết lừa", "Plagal and deceptive cadences"]
+    min: 14
+    pre: [L4M3-3]
+    comps: [theory, ear, chords]
+    learn: ["Chơi kết IV–I và kết V–vi", "Nghe phân biệt ba kiểu kết"]
+    why: "Hai kiểu kết này tạo ra khoảnh khắc bình yên và khoảnh khắc bất ngờ mà bạn đã nghe trong rất nhiều bài."
+    know: "Bạn cần nhận ra kết trọn và kết nửa."
+    recall: {q: "Kết nửa dừng ở hợp âm nào?", o: ["I", "V"], a: 1, why: "Câu để ngỏ ở V.", from: L4M3-3}
+    idea: |
+      **Kết lừa:** bạn mở cửa nhà, nhưng bên trong là phòng khác. Mọi thứ báo rằng sẽ về C, và rồi Am xuất hiện. **Kết biến cách:** bạn đã ở nhà, chỉ khép cửa lại nhẹ nhàng, như tiếng "Amen" cuối bài thánh ca.
+    theory: |
+      **Biến cách (plagal):** IV → I. Không có âm dẫn nên mềm. Ở Đô trưởng: F → C. Giữ nốt Đô chung giữa hai hợp âm.
+
+      **Lừa (deceptive):** V → vi. Ở Đô trưởng: G → Am. Âm dẫn Si vẫn lên Đô, nhưng bè trầm đi **lên một bước** thay vì về Đô.
+
+      Kết lừa thường để **kéo dài** câu: sau vi, nhạc đi tiếp và kết trọn thật sự ở lần sau.
+
+      Mẹo nghe bè trầm: V→I nhảy quãng 4 hoặc 5, IV→I nhảy quãng 4 xuống, V→vi bước lên một bậc.
+    see: {cap: "Kết lừa G – Am, rồi kết biến cách F – C.", score: {rh: "[B3 D4 G4]:h@1,2,5 [C4 E4 A4]@1,2,5 | [C4 F4 A4]:h@1,3,5 [C4 E4 G4]@1,3,5", lh: "G2:h A2 | F2:h C3", chords: "G Am | F C"}}
+    hear: {cap: "Câu suýt kết, rồi kết thật.", score: {tempo: 66, rh: "[C4 F4 A4]:h [B3 D4 G4] | [C4 E4 A4]:w | [C4 F4 A4]:h [B3 F4 G4] | [C4 E4 G4]:w", lh: "F2:h G2 | A2:w | F2:h G2 | C3:w", chords: "F G | Am | F G7 | C"}}
+    guide:
+      - {say: "Kết lừa.", play: {tempo: 56, rh: "[C4 F4 A4]:h@1,3,5 [B3 D4 G4]@1,2,5 | [C4 E4 A4]:w@1,2,5", lh: "F2:h@5 G2@4 | A2:w@3", chords: "F G | Am"}}
+      - {say: "Kết biến cách. Giữ Đô chung.", play: {tempo: 56, rh: "[C4 F4 A4]:w@1,3,5 | [C4 E4 G4]:w@1,3,5", lh: "F2:w@5 | C3:w@1", chords: "F | C"}}
+    solo:
+      - {say: "Nghe và phân biệt ba kiểu.", drill: {gen: earProgression, params: {level: 4, pool: ["I–V–I", "I–IV–I", "I–V–vi"]}, n: 5}}
+    mistakes:
+      - ["Chỉ nghe nốt trên cùng khi đoán kết.", "Nghe bè trầm trước. Nó phân biệt ba kiểu rõ nhất."]
+      - ["Chơi kết lừa to như kết trọn.", "Nhẹ đi một chút ở vi để người nghe cảm được bất ngờ."]
+    quiz:
+      - {q: "V → vi là kiểu kết nào?", o: ["Biến cách", "Trọn", "Lừa"], a: 2, why: "Nhạc rẽ sang vi thay vì về I."}
+      - {q: "Kết \"Amen\" là gì?", o: ["IV → I", "V → I", "ii → V"], a: 0, why: "Đó là kết biến cách."}
+      - {q: "Ở Sol trưởng, kết lừa là gì?", o: ["D → G", "D → Em", "C → G"], a: 1, why: "V là D, vi là Em."}
+    test: {say: "Nghe đúng kiểu kết, 6 câu.", drill: {gen: earProgression, params: {level: 4, pool: ["I–V–I", "I–IV–I", "I–V–vi"]}, n: 6}, pass: 70}
+    sum: ["IV–I mềm, V–vi bất ngờ.", "Nghe bè trầm để phân biệt.", "Kết lừa giúp kéo dài câu."]

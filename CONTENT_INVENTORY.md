@@ -8,7 +8,7 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 1 | Nhập môn | 6/6 | 17 | 0 | Đã soạn đầy đủ |
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
 | 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
-| 4 | Tiền trung cấp | 0/12 | 0 | 43 | Mới có khung, chưa soạn bài |
+| 4 | Tiền trung cấp | 3/12 | 13 | 30 | Đang soạn |
 | 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
 | 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
@@ -16,8 +16,8 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **88**; đã lên khung nhưng chưa soạn: **232**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 418; câu hỏi lý thuyết: 267.
+- Tổng bài học đã soạn đầy đủ: **101**; đã lên khung nhưng chưa soạn: **219**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 476; câu hỏi lý thuyết: 306.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
 - Tác phẩm trong thư viện: 14. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
@@ -162,3 +162,22 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `PB1-1` Cấu trúc bài hát
 - `PB1-2` Verse nhẹ chorus đầy
 - `PB1-3` Ballad đầu tiên
+
+### L4M1 Âm giai hai quãng tám
+- `L4M1-1` Nối hai quãng tám
+- `L4M1-2` Hai tay song song
+- `L4M1-3` Tập theo nhóm tiết tấu
+- `L4M1-4` Tăng tốc an toàn
+
+### L4M2 Hợp âm bảy
+- `L4M2-1` Bảy át
+- `L4M2-2` Bảy trưởng
+- `L4M2-3` Bảy thứ
+- `L4M2-4` Nửa giảm
+- `L4M2-5` Đảo hợp âm bảy
+
+### L4M3 Hòa âm chức năng
+- `L4M3-1` Chủ hạ át
+- `L4M3-2` Chữ số La Mã
+- `L4M3-3` Kết trọn và kết nửa
+- `L4M3-4` Kết biến cách và kết lừa
