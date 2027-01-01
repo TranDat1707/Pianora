@@ -140,6 +140,7 @@ export function parseMusicXml(xml: string, id: string, fallbackTitle: string): I
       barStart += m.getAttribute('implicit') === 'yes' ? max : measureLength(time)
     }
   })
+  if (doc.querySelector('repeat')) warnings.push('Dấu lặp không được chơi lại; bài chạy một lượt từ đầu đến cuối. / Repeats are not played again.')
   if (grace) warnings.push('Nốt hoa mỹ đã được bỏ qua. / Grace notes were skipped.')
   if (multi) warnings.push('Bài đổi số chỉ nhịp; ứng dụng dùng loại nhịp đầu tiên. / Only the first time signature is used.')
   if (triplet) warnings.push('Liên ba được làm tròn về lưới gần nhất. / Triplets were rounded to the nearest grid.')

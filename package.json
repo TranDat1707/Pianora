@@ -12,7 +12,7 @@
     "dev": "npm run content && vite --host",
     "build": "npm run content && tsc --noEmit && vite build",
     "preview": "vite preview --host",
-    "serve": "node server/serve.mjs",
+    "serve": "node --env-file-if-exists=.env server/serve.mjs",
     "typecheck": "tsc --noEmit",
     "test": "npm run content && vitest run",
     "e2e": "playwright test"
