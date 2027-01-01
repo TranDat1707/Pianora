@@ -10,10 +10,10 @@
 | 6. Nhạc lý, tai, bài hát, công cụ | Xong; thư viện còn nhỏ |
 | 7. Gia sư, phân tích, dấu mốc | Xong; AI chờ thử với khóa thật |
 | 8. Kiểm thử, ngoại tuyến, tài liệu | Xong vòng đầu |
-| 9. Nội dung Level 9 đến 10 | **Chưa soạn bài** |
+| 9. Nội dung Level 10 | **Chưa soạn bài** |
 
 ## Thứ tự tiếp theo
 1. Thử đàn thật, micro và iPhone theo TESTING.md, rồi sửa.
-2. Soạn Level 9, sau đó Level 10. Mỗi đợt kèm tác phẩm đúng trình độ.
+2. Soạn Level 10. Mỗi đợt kèm tác phẩm đúng trình độ.
 3. Mở rộng thư viện nhạc phạm vi công cộng.
-4. Hướng chuyên sâu, rồi Level 9 đến 10. Nên có giáo viên duyệt từ Level 5.
+4. Hướng chuyên sâu, rồi Level 10. Nên có giáo viên duyệt từ Level 5.
