@@ -11,6 +11,7 @@
 - Soạn đủ 43 bài Level 4, gồm nhập môn hướng C, F, G. Thêm tác phẩm Andante trong vườn.
 - Soạn đủ 42 bài Level 5, gồm nhập môn hướng E và H. Thêm 3 tác phẩm gốc: Tiếng vọng hai bên, Ngày trở lại, Đường về nhà.
 - Soạn đủ 38 bài Level 6, gồm nhập môn hướng D và phần hai hướng B. Thêm 3 tác phẩm gốc: Sinfonia nhỏ, Bên cửa sổ, Quán nhỏ góc phố. Bộ kiểm nội dung giờ chặn mã và tên tác phẩm trùng nhau.
+- Sửa lỗi mất tiếng phím: âm thanh bị trình duyệt tạm dừng, đóng hoặc đứng đồng hồ giờ tự bật lại khi bấm phím, chạm hoặc quay lại trang. Có bài kiểm thử e2e.
 
 ## Làm tiếp từ đâu
 1. Đọc KNOWN_LIMITATIONS.md và IMPLEMENTATION_PLAN.md.

@@ -90,3 +90,16 @@ test('local tutor answers from knowledge and is honest about missing data', asyn
   await onboard(page); await go(page, '/tutor'); await page.getByRole('button', { name: 'Hợp âm Cmaj7 gồm nốt nào?' }).click(); await expect(page.getByText(/C, E, G, B/)).toBeVisible()
   await page.getByLabel('Câu hỏi').fill('Điểm yếu của tôi là gì?'); await page.getByRole('button', { name: 'Gửi' }).click(); await expect(page.getByText('Chưa có dữ liệu đo để trả lời câu này')).toBeVisible(); await expect(page.getByText('Trả lời theo quy tắc').first()).toBeVisible()
 })
+
+test('keys sound again after the browser pauses or closes audio', async ({ page }) => {
+  await page.addInitScript(() => {
+    const C = window.AudioContext, made: AudioContext[] = [], taps = new Map<BaseAudioContext, AnalyserNode>(), connect = AudioNode.prototype.connect as (this: AudioNode, ...a: unknown[]) => unknown
+    window.AudioContext = class extends C { constructor(o?: AudioContextOptions) { super(o); made.push(this); taps.set(this, this.createAnalyser()) } }
+    AudioNode.prototype.connect = function (this: AudioNode, ...a: unknown[]) { if (a[0] === this.context.destination) connect.call(this, taps.get(this.context)!); return connect.apply(this, a) } as typeof AudioNode.prototype.connect
+    Object.assign(window, { audioNow: () => made.at(-1), loud: () => { const x = new Float32Array(2048); taps.get(made.at(-1)!)!.getFloatTimeDomainData(x); return Math.max(...x.map(Math.abs)) } })
+  })
+  await onboard(page); await go(page, '/piano')
+  const heard = async () => { await page.keyboard.down('a'); await expect.poll(() => page.evaluate(() => (window as unknown as { loud: () => number }).loud())).toBeGreaterThan(0.01); await page.keyboard.up('a'); await page.waitForTimeout(900) }
+  await heard()
+  for (const how of ['suspend', 'close'] as const) { await page.evaluate((h) => (window as unknown as { audioNow: () => AudioContext }).audioNow()[h](), how); await heard() }
+})

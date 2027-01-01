@@ -25,25 +25,54 @@ class PianoEngine {
   private scheduled = new Set<Voice>()
   private volume = 0.8
   private listeners = new Set<() => void>()
+  private waiting = new Map<number, { vel: number; at: number; up?: boolean }>()
+  private watching = false
+  private rebuilt = 0
   recordTap: MediaStreamAudioDestinationNode | null = null
 
   subscribe = (f: () => void) => { this.listeners.add(f); return () => { this.listeners.delete(f) } }
-  snapshot = () => `${this.state}:${this.progress}`
+  snapshot = () => `${this.state}:${this.progress}:${this.silent}:${this.pedal}`
+  /** The browser has paused, closed or never allowed our sound. */
+  get silent() { return !!this.ctx && this.ctx.state !== 'running' }
   private emit() { this.listeners.forEach((f) => f()) }
 
-  /** Must be called from a user gesture at least once (browser autoplay policy). */
+  private build() {
+    const old = this.ctx, ctx = new AudioContext({ latencyHint: 'interactive' })
+    this.ctx = ctx
+    const comp = ctx.createDynamicsCompressor()
+    comp.threshold.value = -14; comp.ratio.value = 4
+    this.master = ctx.createGain(); this.master.gain.value = this.volume
+    this.click = ctx.createGain(); this.click.gain.value = 0.6
+    this.master.connect(comp); comp.connect(ctx.destination); this.click.connect(ctx.destination)
+    this.held.clear(); this.sustained.clear(); this.scheduled.clear(); this.recordTap = null
+    ctx.onstatechange = () => { if (this.ctx === ctx) this.emit() }
+    if (old && old.state !== 'closed') void old.close().catch(() => {})
+  }
+  /**
+   * Makes sure sound can come out. Browsers pause or close audio after sleep, an interruption or a change of
+   * speakers, so every key press, click and return to the page comes through here, not only the first one.
+   */
   async start(): Promise<AudioContext> {
-    if (!this.ctx) {
-      this.ctx = new AudioContext({ latencyHint: 'interactive' })
-      const comp = this.ctx.createDynamicsCompressor()
-      comp.threshold.value = -14; comp.ratio.value = 4
-      this.master = this.ctx.createGain(); this.master.gain.value = this.volume
-      this.click = this.ctx.createGain(); this.click.gain.value = 0.6
-      this.master.connect(comp); comp.connect(this.ctx.destination); this.click.connect(this.ctx.destination)
-    }
-    if (this.ctx.state !== 'running') await this.ctx.resume().catch(() => {})
+    if (!this.ctx || (this.ctx.state as string) === 'closed') this.build()
+    const ctx = this.ctx!
     if (this.state === 'idle' || this.state === 'error') void this.load()
-    return this.ctx
+    if (ctx.state !== 'running') {
+      // without a user gesture resume() may stay pending for ever, so never wait long for it
+      await Promise.race([ctx.resume().catch(() => {}), new Promise((ok) => setTimeout(ok, 600))])
+    }
+    return this.ctx!
+  }
+  /** Wake existing audio from any gesture. Does nothing before sound was first used. */
+  wake = () => { if (this.silent) void this.start() }
+  /** Some systems report "running" while the clock stands still, for example after the output device vanished. */
+  private watchClock() {
+    const ctx = this.ctx!, t = ctx.currentTime
+    if (this.watching) return
+    this.watching = true
+    setTimeout(() => {
+      this.watching = false
+      if (this.ctx === ctx && ctx.state === 'running' && ctx.currentTime === t && Date.now() - this.rebuilt > 5000) { this.rebuilt = Date.now(); const on = [...this.held.keys()]; this.build(); on.forEach((m) => this.noteOn(m)); this.emit() }
+    }, 400)
   }
   get now() { return this.ctx?.currentTime ?? 0 }
   get outputLatency() { return this.ctx ? (this.ctx.outputLatency || this.ctx.baseLatency || 0) : 0 }
@@ -88,13 +117,30 @@ class PianoEngine {
     try { v.src.stop(t + 0.7) } catch { /* already stopped */ }
   }
   noteOn(midi: number, vel = 80) {
-    if (!this.ctx) void this.start() // creates the context at once, so the very first key already sounds
+    const first = !this.ctx
+    if (first || this.silent) {
+      const woke = this.start() // creates the context at once, so the very first key already sounds
+      if (!first) { // paused: play the key as soon as sound is back, but drop keys that are long gone
+        this.waiting.set(midi, { vel, at: Date.now() })
+        void woke.then(() => {
+          const w = this.waiting.get(midi)
+          this.waiting.delete(midi)
+          if (!w || this.silent || Date.now() - w.at > 700) return
+          this.noteOn(midi, w.vel)
+          if (w.up) setTimeout(() => this.noteOff(midi), 200)
+        })
+        return
+      }
+    }
+    this.watchClock()
     this.sustained.delete(midi)
     this.held.get(midi)?.forEach((v) => this.release(v, this.now))
     this.held.set(midi, [this.voice(midi, vel, this.now)])
   }
   noteOff(midi: number) {
     if (!this.ctx) return
+    const w = this.waiting.get(midi)
+    if (w) { w.up = true; return }
     if (this.pedal) { this.sustained.add(midi); return }
     this.held.get(midi)?.forEach((v) => this.release(v, this.now)); this.held.delete(midi)
   }
@@ -131,3 +177,7 @@ class PianoEngine {
   tapStream(): MediaStream { this.recordTap ??= this.ctx!.createMediaStreamDestination(); this.master.connect(this.recordTap); return this.recordTap.stream }
 }
 export const engine = new PianoEngine()
+if (typeof document !== 'undefined') {
+  for (const e of ['pointerdown', 'pointerup', 'keydown'] as const) addEventListener(e, engine.wake, { passive: true, capture: true })
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) engine.wake() })
+}

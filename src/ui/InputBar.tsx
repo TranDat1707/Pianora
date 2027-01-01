@@ -19,6 +19,8 @@ export function InputBar() {
       <span className="hidden items-center gap-1.5 md:inline-flex"><Keyboard size={15} />{t('Chuột và phím máy tính luôn bật', 'Mouse and computer keys always on')}</span>
       {engine.state === 'loading' && <span role="status">{t('Đang tải âm thanh', 'Loading sound')} {engine.progress}%</span>}
       {engine.state === 'error' && <button className="text-bad" onClick={() => void engine.start()}>{t('Không tải được âm thanh đàn, thử lại', 'Piano sound failed, retry')}</button>}
+      {engine.silent && <button className="text-bad underline" onClick={() => void engine.start()}>{t('Trình duyệt đang tạm dừng âm thanh, bấm để bật lại', 'The browser paused the sound, tap to turn it on')}</button>}
+      {settings.volume === 0 && <Link className="text-bad underline" to="/settings">{t('Âm lượng đàn đang ở mức 0', 'Piano volume is at 0')}</Link>}
       {(mic.state === 'denied' || m.state === 'denied') && <Link className="text-accent underline" to="/devices">{t('Cách cấp quyền', 'How to allow')}</Link>}
     </div>
   )
