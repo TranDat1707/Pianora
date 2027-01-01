@@ -1,0 +1,83 @@
+import { expect, test } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+import { fakeMidi, go, onboard, playAfterCountIn, ROUTES } from './helpers.ts'
+
+test('every screen opens without errors or sideways scrolling @phone', async ({ page }) => {
+  const errs: string[] = []; page.on('pageerror', (e) => errs.push(e.message)); await onboard(page)
+  for (const r of ROUTES) { await go(page, r); await expect(page.locator('#main h1').first()).toBeVisible(); await expect(page.getByText('Màn hình này gặp lỗi')).toHaveCount(0); expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), r).toBeLessThanOrEqual(0) }
+  expect(errs).toEqual([])
+})
+test('English switch and dark theme persist after reload', async ({ page }) => {
+  await onboard(page); await go(page, '/settings'); await page.getByRole('radio', { name: 'English' }).click(); await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
+  await page.getByRole('radio', { name: 'Dark' }).click(); await page.reload(); await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible(); await expect(page.locator('html')).toHaveClass(/dark/)
+})
+test('guided mode follows the computer keyboard and records a result', async ({ page }) => {
+  await onboard(page); await go(page, '/songs/three-steps'); await page.getByRole('button', { name: 'Bắt đầu chơi' }).click(); await expect(page.getByText('Bước 1/13')).toBeVisible()
+  const K: Record<string, string> = { C: 'a', D: 's', E: 'd' }
+  for (const n of 'EDCEDCCCDDEDC') await page.keyboard.press(K[n]!, { delay: 25 })
+  await expect(page.getByLabel('Điểm tổng')).toContainText('100'); await expect(page.getByText('Các lần gần đây')).toBeVisible()
+  await page.reload(); await expect(page.getByText('Các lần gần đây')).toBeVisible(); await expect(page.getByLabel('Trạng thái')).toHaveValue('learning')
+})
+test('performance with simulated MIDI is scored, and mistakes are located', async ({ page }) => {
+  await fakeMidi(page); await onboard(page); await go(page, '/devices'); await page.getByRole('button', { name: 'Kết nối' }).click(); await expect(page.getByText('Đang nhận: Simulated MIDI')).toBeVisible()
+  await go(page, '/songs/three-steps'); await page.getByRole('button', { name: '80 BPM' }).click(); await page.getByRole('radio', { name: 'Biểu diễn' }).click()
+  const q = 0.75, mel: [number, number, number][] = [[64, 0, 1], [62, 1, 1], [60, 2, 2], [64, 4, 1], [62, 5, 1], [60, 6, 2], [60, 8, 1], [60, 9, 1], [62, 10, 1], [62, 11, 1], [64, 12, 1], [62, 13, 1], [60, 14, 2]], sec = mel.map(([m, s, d]) => [m, s * q, d * q] as [number, number, number])
+  await page.getByRole('button', { name: 'Bắt đầu chơi' }).click(); await playAfterCountIn(page, sec); const total = page.getByLabel('Điểm tổng'); await expect(total).toBeVisible({ timeout: 20000 })
+  expect(parseInt(await total.innerText())).toBeGreaterThanOrEqual(88)
+  await page.getByRole('button', { name: 'Chơi lại' }).click(); await playAfterCountIn(page, sec.map((n, i) => (i === 7 ? [65, n[1], n[2]] : n))); await expect(total).toBeVisible({ timeout: 20000 })
+  await page.getByRole('button', { name: /^Ô 3:/ }).click(); await expect(page.getByText(/Đã nhấn F4 thay cho nốt cần chơi/)).toBeVisible()
+})
+test('a lesson can be finished, unlocks the next, and survives reload', async ({ page }) => {
+  await onboard(page); await go(page, '/module/L0M1'); await expect(page.getByText('Cần học bài trước').first()).toBeVisible(); await go(page, '/lesson/L0M1-1')
+  const main = page.locator('#main'), next = page.getByRole('button', { name: /^(Tiếp tục|Hoàn thành)$/ })
+  for (let g = 0; g < 200; g++) {
+    if (await page.getByText('Hoàn thành bài học').count()) break
+    const drillNext = page.getByRole('button', { name: /^(Câu tiếp|Xong|Tiếp)$/ }); if (await drillNext.count()) { await drillNext.first().click(); continue }
+    if (await page.getByRole('button', { name: 'Làm lại' }).count()) { await page.getByRole('button', { name: 'Làm lại' }).click(); continue }
+    const h = await main.locator('section h2').first().innerText(), quiz = h === 'Kiểm tra hiểu bài' || h === 'Nhớ lại' || h === 'Thử thách'
+    if (!quiz && await next.isEnabled()) { await next.click(); continue }
+    if (await next.isEnabled()) { await next.click(); continue }
+    const box = main.getByRole('checkbox'); if (await box.count()) { for (const b of await box.all()) if (!(await b.isChecked())) await b.check(); continue }
+    const show = page.getByRole('button', { name: 'Cho tôi xem phím' })
+    if (await show.count()) { const n = await main.locator('[data-midi]').evaluateAll((ks) => ks.length); if (n) { await show.click(); const k = await main.locator('[data-midi]').evaluateAll((ks) => Number((ks as HTMLElement[]).find((x) => x.style.background.includes('--gold'))?.dataset.midi)); const b = (await main.locator(`[data-midi="${k}"]`).boundingBox())!; await page.mouse.click(b.x + b.width / 2, b.y + b.height - 8); continue } }
+    // choose an option; the quiz tells which one was right, and a failed quiz can be retried
+    const opts = main.locator('section .grid button'); if (await opts.count()) { await opts.nth(g % (await opts.count())).click(); continue }
+    await page.waitForTimeout(100)
+  }
+  await expect(page.getByText('Hoàn thành bài học')).toBeVisible(); await page.reload(); await go(page, '/module/L0M1'); await expect(page.getByText('Đã xong').first()).toBeVisible(); await expect(page.getByText('Sẵn sàng').first()).toBeVisible()
+})
+test('daily session: start, pause, skip, finish; state survives reload', async ({ page }) => {
+  await onboard(page); await page.getByRole('button', { name: 'Tôi chỉ có 10 phút' }).click(); await page.getByRole('button', { name: 'Bắt đầu' }).click(); await expect(page.getByText(/1\/\d/).first()).toBeVisible()
+  await page.getByRole('button', { name: 'Tạm dừng' }).click(); await expect(page.getByText('Đang tạm dừng')).toBeVisible(); await page.getByRole('button', { name: 'Bỏ qua' }).click(); await page.reload(); await expect(page.getByText(/2\/\d/).first()).toBeVisible()
+  await page.getByRole('button', { name: 'Dừng buổi tập tại đây' }).click(); await expect(page.getByRole('heading', { name: 'Xong buổi tập' })).toBeVisible(); await expect(page.getByText('Ngày mai')).toBeVisible()
+})
+test('placement: declining everything ends at Level 0', async ({ page }) => {
+  await onboard(page); await go(page, '/placement'); await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click()
+  for (let i = 0; i < 12 && !(await page.getByText('Điểm bắt đầu của bạn').count()); i++) { await page.getByRole('button', { name: 'Tôi chưa học phần này' }).click({ timeout: 3000 }).catch(() => {}); await page.waitForTimeout(150) }
+  await expect(page.getByText('Điểm bắt đầu của bạn: Level 0')).toBeVisible()
+})
+test('backup, delete, restore; a damaged file changes nothing', async ({ page }) => {
+  await onboard(page, 'Lan'); await go(page, '/data'); const dl = page.waitForEvent('download'); await page.getByRole('button', { name: 'Tải tệp sao lưu' }).click(); const f = await (await dl).path(); expect(JSON.parse(readFileSync(f, 'utf8')).tables.profile[0].name).toBe('Lan')
+  await page.locator('input[type=file]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"a":1}') }); await expect(page.getByRole('alert')).toContainText('không phải bản sao lưu')
+  await page.getByRole('button', { name: 'Xóa mọi dữ liệu' }).click(); await page.getByLabel('Xác nhận').fill('XOA'); await page.getByRole('button', { name: 'Xóa', exact: true }).click(); await expect(page.getByText('Chào mừng đến với Pianora')).toBeVisible()
+  await onboard(page, 'Khác'); await go(page, '/data'); await page.locator('input[type=file]').setInputFiles({ name: 'b.json', mimeType: 'application/json', buffer: readFileSync(f) }); await page.getByRole('button', { name: 'Khôi phục' }).click(); await expect(page.getByText(/Đã khôi phục/)).toBeVisible(); await go(page, '/'); await expect(page.getByText(', Lan')).toBeVisible()
+})
+test('works offline after the first visit', async ({ page, context }) => {
+  await onboard(page); await page.evaluate(async () => { await navigator.serviceWorker.ready }); await page.reload(); await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+  await context.setOffline(true); await page.reload(); await expect(page.getByText(', Thử')).toBeVisible(); await go(page, '/lesson/L0M1-1'); await expect(page.getByText('Mục tiêu')).toBeVisible(); await go(page, '/piano'); await page.locator('[data-midi="60"]').click({ position: { x: 5, y: 150 } }); await expect(page.getByText(/Không tải được âm thanh/)).toHaveCount(0)
+})
+test('microphone denial is explained', async ({ browser }) => {
+  const c = await browser.newContext({ permissions: [], locale: 'vi-VN', baseURL: 'http://localhost:4173/' }), page = await c.newPage(); await page.addInitScript(() => { navigator.mediaDevices.getUserMedia = async () => { throw new DOMException('no', 'NotAllowedError') } })
+  await onboard(page); await go(page, '/devices'); await page.getByRole('button', { name: 'Bật micro' }).click(); await expect(page.getByText('Micro bị từ chối.')).toBeVisible(); await c.close()
+})
+test('browsers without MIDI get an explanation', async ({ page }) => {
+  await page.addInitScript(() => { delete (Navigator.prototype as never as Record<string, unknown>).requestMIDIAccess }); await onboard(page); await go(page, '/devices'); await expect(page.getByText(/không hỗ trợ Web MIDI/)).toBeVisible()
+})
+test('import errors are shown, and a written piece becomes playable', async ({ page }) => {
+  await onboard(page); await go(page, '/songs'); await page.locator('input[type=file]').setInputFiles({ name: 'bad.mid', mimeType: 'audio/midi', buffer: Buffer.from('nope') }); await expect(page.getByRole('alert')).toContainText('Không đọc được tệp')
+  await go(page, '/content'); await page.getByLabel('Tay phải').fill('C4:x'); await expect(page.getByRole('alert')).toBeVisible(); await page.getByLabel('Tay phải').fill('C4:q D4 E4 C4'); await page.getByLabel('Tên bài').fill('Của tôi'); await page.getByRole('button', { name: 'Lưu vào thư viện' }).click(); await expect(page.getByRole('heading', { name: 'Của tôi' })).toBeVisible(); await expect(page.getByRole('button', { name: 'Bắt đầu chơi' })).toBeVisible()
+})
+test('local tutor answers from knowledge and is honest about missing data', async ({ page }) => {
+  await onboard(page); await go(page, '/tutor'); await page.getByRole('button', { name: 'Hợp âm Cmaj7 gồm nốt nào?' }).click(); await expect(page.getByText(/C, E, G, B/)).toBeVisible()
+  await page.getByLabel('Câu hỏi').fill('Điểm yếu của tôi là gì?'); await page.getByRole('button', { name: 'Gửi' }).click(); await expect(page.getByText('Chưa có dữ liệu đo để trả lời câu này')).toBeVisible(); await expect(page.getByText('Trả lời theo quy tắc').first()).toBeVisible()
+})

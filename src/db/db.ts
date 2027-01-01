@@ -14,7 +14,7 @@ export interface Settings {
   id: 'settings'; lang: 'vi' | 'en'; theme: 'system' | 'light' | 'dark'; naming: 'intl' | 'vi'; labels: 'all' | 'c' | 'none'; volume: number; reducedMotion: boolean; threshold: number
   latTouch: number; latKeyboard: number; latMidi: number; latMic: number; echoMidi: boolean; a4: number; noise: number; lo: number; hi: number; view: 'sheet' | 'falling' | 'both'; fingers: boolean; metronome: boolean
 }
-export interface Attempt { id?: number; at: number; day: string; source: 'lesson' | 'drill' | 'song' | 'ear' | 'placement' | 'theory'; refId: string; title: string; gen?: string; spec?: GenSpec; seed?: number; comps: CompetencyId[]; score: number; difficulty: number; assist: number; mode?: string; tempo?: number; report?: Report; confusion?: [string, string] }
+export interface Attempt { id?: number; at: number; day: string; source: 'lesson' | 'drill' | 'song' | 'ear' | 'placement' | 'theory'; refId: string; title: string; gen?: string; spec?: GenSpec; seed?: number; comps: CompetencyId[]; score: number; difficulty: number; assist: number; mode?: string; tempo?: number; report?: Report; confusion?: [string, string]; def?: ScoreDef }
 export interface LessonProgress { lessonId: string; step: number; startedAt: number; updatedAt: number; completedAt: number | null; quiz: number | null; challenge: number | null; self: number | null; needsInstrument: boolean }
 export interface TimeLog { id?: number; day: string; kind: string; seconds: number }
 export interface SessionRow { id?: number; at: number; day: string; planned: number; seconds: number; size: string; done: number; total: number; note: string }
@@ -25,7 +25,7 @@ export interface SongState { songId: string; status: 'wish' | 'learning' | 'mast
 export interface Journal { id?: number; at: number; day: string; text: string; mood: number; hard: string }
 export interface TutorMsg { id?: number; at: number; role: 'user' | 'tutor'; text: string; origin: 'user' | 'local' | 'ai'; links?: { to: string; label: string }[] }
 export interface Achievement { id: string; at: number }
-export interface CustomContent { id: string; at: number; kind: 'lesson' | 'song'; data: unknown }
+export interface CustomContent { id: string; at: number; kind: 'lesson' | 'song' | 'exam'; data: unknown }
 
 export const SCHEMA = 1
 class PianoraDB extends Dexie {

@@ -18,6 +18,7 @@
     "e2e": "playwright test"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "@audio-samples/piano-mp3-velocity8": "^1.0.5",
     "@fontsource/be-vietnam-pro": "^6.0.2",
     "dexie": "^4.4.7",
