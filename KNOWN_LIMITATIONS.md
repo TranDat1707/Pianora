@@ -1,9 +1,9 @@
 # Giới hạn đã biết
 
 **Nội dung**
-- Level 4 đến 10 chưa có bài học chi tiết (232 bài). Ứng dụng hiện rõ điều này.
+- Level 5 đến 10 chưa có bài học chi tiết (189 bài). Ứng dụng hiện rõ điều này.
 - Bài học chỉ có tiếng Việt.
-- Thư viện có 14 tác phẩm ngắn. Bản soạn chưa được giáo viên piano duyệt hay đối chiếu với ấn bản.
+- Thư viện có 15 tác phẩm ngắn. Bản soạn chưa được giáo viên piano duyệt hay đối chiếu với ấn bản.
 
 **Nhận diện**
 - Micro chỉ nhận một nốt mỗi lúc; kết quả phụ thuộc phòng, đàn và thiết bị.

@@ -7,7 +7,9 @@
 
 ## 2027-01-02, phiên 1 (tiếp)
 - Soạn đủ 41 bài Level 3, gồm nhập môn hướng A và B. Thêm 4 tác phẩm: Minuet sân nhà, Minuet Sol trưởng của Petzold (giản lược), Trăng cuối sông, Thành phố lên đèn.
+- GitHub Pages đã chạy: https://trandat1707.github.io/Pianora/.
+- Soạn đủ 43 bài Level 4, gồm nhập môn hướng C, F, G. Thêm tác phẩm Andante trong vườn.
 
 ## Làm tiếp từ đâu
 1. Đọc KNOWN_LIMITATIONS.md và IMPLEMENTATION_PLAN.md.
-2. Việc lớn nhất: soạn Level 4 trong `content/lessons/L4.yaml`, theo tên bài ở mục `planned` của `content/curriculum.yaml`.
+2. Việc lớn nhất: soạn Level 5 trong `content/lessons/L5.yaml`, theo tên bài ở mục `planned` của `content/curriculum.yaml`.

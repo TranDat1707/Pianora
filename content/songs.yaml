@@ -293,3 +293,24 @@
     rh: "E4:q@3 E4 D4@2 C4@1 | C4:h@1 E4@3 | F4:q@4 F4 E4@3 D4@2 | D4:h.@2 r:q | G4:h@1 E5:q@5 D5@4 | D5:h.@4 B4:q@2 | C5:h@3 E5:q@5 C5@3 | A4:w@1 | C5:w@3"
     lh: "C3:w@1 | A2:w@3 | F2:w@5 | G2:w@4 | C3:q@5 G3@2 C4@1 G3@2 | G2@5 D3@2 G3@1 D3@2 | A2@5 E3@2 A3@1 E3@2 | F2@5 C3@2 F3@1 C3@2 | C3:w@5"
     chords: "C | Am | F | G | C | G | Am | F | C"
+- id: garden-andante
+  title: Andante trong vườn
+  composer: Pianora
+  genre: Cổ điển
+  period: Phỏng Cổ điển
+  difficulty: 4
+  need: {coordination: 36, expression: 34, reading: 34, chords: 32}
+  techniques: [Bass Alberti, Cantabile, Cân bằng hai tay]
+  goals: [Giữ nền Alberti thật nhẹ, Phân biệt kết nửa và kết trọn]
+  why: Ít nốt khó, nên bạn có thể dồn chú ý vào tiếng đàn và hơi thở của câu.
+  strategy: ["Tập tay trái một phút thật nhỏ trước khi ghép.", "Hát giai điệu và đánh dấu chỗ lấy hơi.", "Ghép từng hai ô, ưu tiên ô 6 và 7."]
+  hard: Ô 6, giai điệu lên Đô cao trong khi tay trái giữ đều.
+  sections: [{name: Câu hỏi, from: 1, to: 4}, {name: Câu đáp, from: 5, to: 8}]
+  tempos: [50, 58, 66, 76]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score:
+    tempo: 76
+    rh: "G4:q.@4 A4:e@5 G4:q@4 E4@2 | A4:h@5 F4@3 | E4:q@2 G4@4 F4@3 E4@2 | D4:h.@1 r:q | G4:q.@2 A4:e@3 G4:q@2 E4@1 | A4:q@2 B4@3 C5:h@4 | D5:q@5 C5@4 B4@3 D5@5 | C5:w@4"
+    lh: "C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 F3@2 A3@1 C3@5 A3@1 F3@2 A3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3@5 G3@1 E3@3 G3@1 | C3:e@5 A3@1 F3@2 A3@1 C3@5 A3@1 F3@2 A3@1 | B2:e@5 G3@1 D3@3 G3@1 B2@5 G3@1 D3@3 G3@1 | C3:e@5 G3@1 E3@3 G3@1 C3:h@5"
+    chords: "C | F/C | C | G/B | C | F/C | G/B | C"

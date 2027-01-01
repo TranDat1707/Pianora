@@ -8,7 +8,7 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 1 | Nhập môn | 6/6 | 17 | 0 | Đã soạn đầy đủ |
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
 | 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
-| 4 | Tiền trung cấp | 6/12 | 23 | 20 | Đang soạn |
+| 4 | Tiền trung cấp | 12/12 | 43 | 0 | Đã soạn đầy đủ |
 | 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
 | 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
@@ -16,10 +16,10 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **111**; đã lên khung nhưng chưa soạn: **209**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 517; câu hỏi lý thuyết: 336.
+- Tổng bài học đã soạn đầy đủ: **131**; đã lên khung nhưng chưa soạn: **189**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 602; câu hỏi lý thuyết: 396.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 14. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 15. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -197,3 +197,35 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L4M6-1` Pedal nhịp
 - `L4M6-2` Pedal trễ nâng cao
 - `L4M6-3` Nghe và làm sạch
+
+### L4M7 Đệm pop
+- `L4M7-1` Quãng năm và quãng tám tay trái
+- `L4M7-2` Mẫu ballad tám móc đơn
+- `L4M7-3` Mẫu pop đảo phách
+- `L4M7-4` Thêm nốt sus và add9
+
+### L4M8 Dịch giọng
+- `L4M8-1` Nghĩ bằng bậc
+- `L4M8-2` Dịch giai điệu
+- `L4M8-3` Dịch hợp âm cho ca sĩ
+
+### L4M9 Diễn giải đầu tiên
+- `L4M9-1` Đọc dấu hiệu của tác giả
+- `L4M9-2` Sonatina chương chậm
+- `L4M9-3` So sánh hai bản diễn
+
+### PC1 Đệm hát
+- `PC1-1` Chọn giọng cho người hát
+- `PC1-2` Dạo đầu bốn ô
+- `PC1-3` Theo nhịp thở
+- `PC1-4` Kết bài
+
+### PF1 Tai nghe và nhạc lý I
+- `PF1-1` Hát theo bậc
+- `PF1-2` Chép nhịp
+- `PF1-3` Nghe kết câu
+
+### PG1 Chuẩn bị thi I
+- `PG1-1` Đọc đề cương chính thức
+- `PG1-2` Lịch 12 tuần
+- `PG1-3` Thi thử
