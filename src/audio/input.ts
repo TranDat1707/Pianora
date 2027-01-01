@@ -92,7 +92,7 @@ export async function startMic(): Promise<boolean> {
   let stream: MediaStream
   try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }) } catch { micStatus.state = 'denied'; changed(); return false }
   const ctx = await engine.start(), src = ctx.createMediaStreamSource(stream), an = ctx.createAnalyser()
-  an.fftSize = 4096; src.connect(an)
+  an.fftSize = 4096; src.connect(an); engine.pinned = true
   const buf = new Float32Array(an.fftSize)
   let track = createTracker({ noiseFloor: micStatus.noise }), floor = micStatus.noise, last: number | null = null, n = 0
   const timer = setInterval(() => {
@@ -109,7 +109,7 @@ export async function startMic(): Promise<boolean> {
     } else if (last !== null && rms < floor * 2) { lift(last, 'mic', false); last = null }
     if (++n % 3 === 0) changed()
   }, 25)
-  micStop = () => { clearInterval(timer); src.disconnect(); stream.getTracks().forEach((t) => t.stop()); if (last !== null) lift(last, 'mic', false); micStop = null; micStatus.state = 'idle'; micStatus.level = 0; micStatus.note = null; changed() }
+  micStop = () => { engine.pinned = false; clearInterval(timer); src.disconnect(); stream.getTracks().forEach((t) => t.stop()); if (last !== null) lift(last, 'mic', false); micStop = null; micStatus.state = 'idle'; micStatus.level = 0; micStatus.note = null; changed() }
   micStatus.state = 'on'; changed()
   return true
 }

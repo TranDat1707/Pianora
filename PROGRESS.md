@@ -12,7 +12,7 @@
 - Soạn đủ 42 bài Level 5, gồm nhập môn hướng E và H. Thêm 3 tác phẩm gốc: Tiếng vọng hai bên, Ngày trở lại, Đường về nhà.
 - Soạn đủ 38 bài Level 6, gồm nhập môn hướng D và phần hai hướng B. Thêm 3 tác phẩm gốc: Sinfonia nhỏ, Bên cửa sổ, Quán nhỏ góc phố. Bộ kiểm nội dung giờ chặn mã và tên tác phẩm trùng nhau.
 - Sửa lỗi mất tiếng phím: âm thanh bị trình duyệt tạm dừng, đóng hoặc đứng đồng hồ giờ tự bật lại khi bấm phím, chạm hoặc quay lại trang. Có bài kiểm thử e2e.
-- Mất tiếng trên Safari: thêm cách phát dự phòng (`src/audio/backup.ts`), nút "Không nghe thấy tiếng?" và bản mới tự thay bản cũ ở lần tải lại. Chờ người dùng xác nhận.
+- Mất tiếng trên Safari: thêm cách phát dự phòng (`src/audio/backup.ts`), nút "Không nghe thấy tiếng?" và bản mới tự thay bản cũ ở lần tải lại. Nguyên nhân theo lời người dùng: sang ứng dụng khác rồi quay lại thì Safari im. Giờ trên WebKit, lần bấm đầu tiên sau khi quay lại mở AudioContext mới (`tired` trong `engine.ts`). Chờ người dùng xác nhận.
 
 ## Làm tiếp từ đâu
 1. Đọc KNOWN_LIMITATIONS.md và IMPLEMENTATION_PLAN.md.

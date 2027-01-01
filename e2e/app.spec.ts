@@ -111,3 +111,24 @@ test('sound check can switch to audio elements, and the choice is kept', async (
   await page.getByRole('button', { name: 'Xong' }).click(); await page.reload(); await page.locator('[data-midi="64"]').waitFor()
   await page.keyboard.down('a'); await expect.poll(sounding).toBe(true); await page.keyboard.up('a'); await expect.poll(sounding).toBe(false)
 })
+
+test.describe('Safari', () => {
+  test.use({ userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' })
+  test('keys and demos sound after a visit to another app, even if the old context stays silent', async ({ page }) => {
+    await page.addInitScript(() => {
+      const C = window.AudioContext, made: AudioContext[] = [], taps = new Map<BaseAudioContext, AnalyserNode>(), dead = new Set<BaseAudioContext>(), connect = AudioNode.prototype.connect as (this: AudioNode, ...a: unknown[]) => unknown
+      window.AudioContext = class extends C { constructor(o?: AudioContextOptions) { super(o); made.push(this); taps.set(this, this.createAnalyser()) } }
+      AudioNode.prototype.connect = function (this: AudioNode, ...a: unknown[]) { if (a[0] === this.context.destination) connect.call(this, taps.get(this.context)!); return connect.apply(this, a) } as typeof AudioNode.prototype.connect
+      // what Safari does: still "running", but nothing reaches the speakers
+      Object.assign(window, { otherApp: () => { made.forEach((c) => dead.add(c)); dispatchEvent(new Event('blur')); dispatchEvent(new Event('focus')) }, loud: () => { const c = made.at(-1)!, x = new Float32Array(2048); if (dead.has(c)) return 0; taps.get(c)!.getFloatTimeDomainData(x); return Math.max(...x.map(Math.abs)) } })
+    })
+    await onboard(page); await go(page, '/piano')
+    const loud = () => page.evaluate(() => (window as unknown as { loud: () => number }).loud()), otherApp = () => page.evaluate(() => (window as unknown as { otherApp: () => void }).otherApp())
+    const key = async () => { await page.keyboard.down('a'); await expect.poll(loud, { timeout: 1500 }).toBeGreaterThan(0.01); await page.keyboard.up('a'); await page.waitForTimeout(900) }
+    await key(); await otherApp(); await key(); await otherApp()
+    await page.locator('[data-midi="64"]').hover(); await page.mouse.down(); await expect.poll(loud, { timeout: 1500 }).toBeGreaterThan(0.01); await page.mouse.up(); await page.waitForTimeout(900)
+    await go(page, '/songs/three-steps'); await page.getByRole('button', { name: /^Nghe/ }).first().click(); await expect.poll(loud).toBeGreaterThan(0.01)
+    await otherApp(); await key(); // also while a demo is still running
+    await go(page, '/piano'); await key()
+  })
+})

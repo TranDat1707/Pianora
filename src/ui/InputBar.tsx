@@ -20,7 +20,7 @@ function SoundCheck() {
       <div className="mt-4 flex flex-wrap gap-2">{(['web', 'backup'] as const).map((r) => <button key={r} className={engine.route === r ? 'btn-main' : 'btn-line'} aria-pressed={engine.route === r} onClick={() => test(r)}><Volume2 size={16} />{name[r]}</button>)}</div>
       {last && <p className="mt-3" role="status">{t('Đang dùng', 'Using')}: {name[engine.route]}. {engine.route === 'backup' && t('Tiếng có thể trễ hơn một chút, và chưa ghi âm được tiếng đàn của ứng dụng.', 'Sound may lag slightly, and the app piano cannot be recorded as audio.')}</p>}
       <p className="mt-3 text-sm text-mute">{t('Nếu cả hai cách đều im: bấm chuột phải vào thẻ trang này xem có bị tắt tiếng không, kiểm tra Âm lượng đàn trong Cài đặt, rồi thoát hẳn trình duyệt và mở lại.', 'If both are silent: right-click this tab to see whether it is muted, check Piano volume in Settings, then quit the browser fully and reopen it.')}</p>
-      <p className="mt-3 select-text text-xs text-mute">{browser()} · {__BUILD__} · {engine.route} · {engine.ctx?.state ?? t('chưa bật', 'not started')} · {engine.ctx?.sampleRate ?? 0} Hz · {t('mẫu', 'samples')} {engine.progress}% · {t('âm lượng', 'volume')} {Math.round(settings.volume * 100)}%</p>
+      <p className="mt-3 select-text text-xs text-mute">{browser()} · {__BUILD__} · {engine.route} · {engine.ctx?.state ?? t('chưa bật', 'not started')} · {engine.ctx?.sampleRate ?? 0} Hz · {t('mẫu', 'samples')} {engine.progress}% · {t('âm lượng', 'volume')} {Math.round(settings.volume * 100)}%<br />{engine.trail.join(' · ')}</p>
       <div className="mt-5 flex justify-end"><button className="btn-line" onClick={() => setOpen(false)}>{t('Xong', 'Done')}</button></div>
     </Dialog>
   </>
