@@ -1,0 +1,337 @@
+L3M1:
+  - id: L3M1-1
+    title: ["Giọng thứ song song", "Relative minor"]
+    min: 14
+    pre: [L2M3-4, L2M4-3]
+    comps: [theory, scales]
+    learn: ["Tìm giọng thứ dùng chung hóa biểu với một giọng trưởng", "Nghe ra nốt nào đang là nhà"]
+    why: "Biết cặp trưởng thứ là bạn học một hóa biểu mà dùng được hai giọng."
+    know: "Bạn cần biết âm giai Đô, Sol, Fa trưởng và hợp âm thứ."
+    recall: {q: "Hợp âm La thứ gồm những nốt nào?", o: ["La Đô Mi", "La Rê Fa", "La Đô thăng Mi"], a: 0, why: "Từ La lên 3 nửa cung là Đô, thêm 4 nửa cung là Mi.", from: L2M4-3}
+    idea: |
+      Hai gia đình sống chung một căn nhà, dùng chung đồ đạc, nhưng mỗi gia đình có một người chủ khác nhau. Đô trưởng và La thứ cũng vậy: cùng bảy phím trắng, nhưng một bên coi **Đô** là nhà, bên kia coi **La** là nhà.
+    theory: |
+      Mỗi giọng trưởng có một **giọng thứ song song** dùng cùng hóa biểu. Cách tìm: từ chủ âm trưởng, đi xuống **3 nửa cung**. Đó cũng là bậc 6 của âm giai trưởng.
+
+      - Đô trưởng ↔ La thứ (không dấu hóa)
+      - Sol trưởng ↔ Mi thứ (một dấu thăng)
+      - Fa trưởng ↔ Rê thứ (một dấu giáng)
+
+      Muốn biết bài đang ở giọng nào, hãy nhìn **nốt trầm cuối cùng** và nghe nốt nào cho cảm giác đã về nhà.
+    see: {cap: "Từ Đô đi xuống ba nửa cung là La.", keys: [A3, C4], score: {rh: "C4:q B3 A3:h"}}
+    hear: {cap: "Cùng các phím trắng: lần đầu về Đô, lần sau về La.", score: {tempo: 76, rh: "E4:q@3 D4@2 C4@1 D4@2 | E4@3 G4@5 C4:h@1 | E4:q@5 D4@4 C4@3 B3@2 | C4@3 B3@2 A3:h@1", lh: "C3:w@5 | C3:w | A2:w@5 | A2:w"}}
+    guide:
+      - {say: "Từ chủ âm trưởng, tìm chủ âm thứ: Đô rồi La, Sol rồi Mi, Fa rồi Rê.", press: ["C4", "A3", "G4", "E4", "F4", "D4"], any: true}
+      - {say: "Câu nhạc về La. Ngón 1 đặt ở La dưới Đô giữa.", play: {tempo: 58, rh: "E4:q@5 D4@4 C4@3 B3@2 | C4@3 B3@2 A3:h@1"}}
+    solo:
+      - {say: "Chơi cả hai câu và nghe hai ngôi nhà khác nhau. Giữa bài, dời ngón 1 từ Đô xuống La.", play: {tempo: 63, rh: "E4:q@3 D4@2 C4@1 D4@2 | E4@3 G4@5 C4:h@1 | E4:q@5 D4@4 C4@3 B3@2 | C4@3 B3@2 A3:h@1"}}
+    mistakes:
+      - ["Thấy không có dấu hóa là kết luận Đô trưởng.", "Xem thêm nốt trầm cuối bài. Nếu là La, rất có thể bài ở La thứ."]
+      - ["Nhầm La thứ với Đô thứ.", "La thứ dùng chung hóa biểu với Đô trưởng. Đô thứ dùng chung chủ âm nhưng có ba dấu giáng."]
+    quiz:
+      - {q: "Giọng thứ song song của Sol trưởng là gì?", o: ["Sol thứ", "Mi thứ", "La thứ"], a: 1, why: "Từ Sol xuống 3 nửa cung là Mi."}
+      - {q: "Hai giọng song song có điểm gì chung?", o: ["Hóa biểu", "Chủ âm", "Tempo"], a: 0, why: "Chúng dùng chung bảy nốt nhưng khác chủ âm."}
+      - {q: "Bài có một dấu giáng và kết ở Rê thì thường ở giọng nào?", o: ["Fa trưởng", "Rê trưởng", "Rê thứ"], a: 2, why: "Một dấu giáng là Fa trưởng hoặc Rê thứ. Kết ở Rê nên là Rê thứ."}
+    test: {say: "Tìm chủ âm thứ song song của Đô, Sol, Fa, rồi của Rê trưởng.", press: ["A3", "E4", "D4", "B3"], any: true, pass: 75}
+    sum: ["Chủ âm thứ nằm dưới chủ âm trưởng 3 nửa cung.", "Cùng hóa biểu, khác ngôi nhà.", "Nốt trầm cuối bài là manh mối tốt nhất."]
+  - id: L3M1-2
+    title: ["Thứ tự nhiên", "Natural minor"]
+    min: 15
+    pre: [L3M1-1]
+    comps: [scales, technique]
+    learn: ["Chơi La thứ tự nhiên từng tay", "Nhớ công thức cung của âm giai thứ"]
+    why: "Đây là dạng gốc. Hai dạng thứ còn lại chỉ sửa một hoặc hai nốt của nó."
+    know: "Bạn cần luồn ngón cái được trong Đô trưởng."
+    recall: {q: "La thứ dùng chung hóa biểu với giọng nào?", o: ["La trưởng", "Đô trưởng"], a: 1, why: "Cả hai đều không có dấu hóa.", from: L3M1-1}
+    idea: |
+      Bắt đầu đi từ La tới La, chỉ dùng phím trắng. Bạn vừa chơi một âm giai thứ. Cùng những bậc thang đó, nhưng đổi chỗ đứng đầu tiên thì cả khung cảnh đổi màu.
+    theory: |
+      Công thức **thứ tự nhiên**: 1 – ½ – 1 – 1 – ½ – 1 – 1.
+
+      So với âm giai trưởng cùng chủ âm, bậc **3, 6 và 7** thấp hơn nửa cung.
+
+      Ngón của La thứ giống Đô trưởng:
+
+      - Tay phải đi lên: 1-2-3-**1**-2-3-4-5
+      - Tay trái đi lên: 5-4-3-2-1-**3**-2-1
+    see: {cap: "La thứ tự nhiên. Ngón 1 luồn vào Rê.", score: {key: Am, rh: "A3:q@1 B3@2 C4@3 D4@1 | E4@2 F4@3 G4@4 A4@5"}}
+    hear: {cap: "Đi lên rồi đi xuống.", score: {key: Am, tempo: 92, rh: "A3:q@1 B3@2 C4@3 D4@1 | E4@2 F4@3 G4@4 A4@5 | G4@4 F4@3 E4@2 D4@1 | C4@3 B3@2 A3:h@1"}}
+    guide:
+      - {say: "Dựng âm giai La thứ từng phím.", drill: {gen: scaleBuild, params: {level: 3, key: Am, scale: minor}, n: 1}}
+      - {say: "Tay phải, luồn ngón cái vào Rê.", play: {key: Am, tempo: 56, rh: "A3:q@1 B3@2 C4@3 D4@1 | E4@2 F4@3 G4@4 A4@5"}}
+      - {say: "Tay trái, ngón 3 vắt sang Fa.", play: {key: Am, tempo: 56, lh: "A2:q@5 B2@4 C3@3 D3@2 | E3@1 F3@3 G3@2 A3@1"}}
+    solo:
+      - {say: "Tay phải lên và xuống.", drill: {gen: scalePlay, params: {level: 3, key: A, scale: minor, hand: R, octaves: 1, tempo: 66, pattern: q}, n: 1}}
+      - {say: "Tay trái lên và xuống.", drill: {gen: scalePlay, params: {level: 3, key: A, scale: minor, hand: L, octaves: 1, tempo: 60, pattern: q}, n: 1}}
+    mistakes:
+      - ["Tự động thêm Sol thăng vì nghe quen tai.", "Đó là dạng hòa thanh, học ở bài sau. Hôm nay giữ Sol trắng."]
+      - ["Khựng lại ở chỗ luồn ngón.", "Tập riêng Đô – Rê – Mi với ngón 3-1-2, lặp năm lần."]
+    quiz:
+      - {q: "So với La trưởng, bậc nào của La thứ tự nhiên thấp hơn?", o: ["Bậc 3, 6, 7", "Bậc 2, 4, 5", "Chỉ bậc 3"], a: 0, why: "Đô, Fa và Sol đều thấp hơn nửa cung."}
+      - {q: "Tay phải luồn ngón cái vào nốt nào?", o: ["Đô", "Mi", "Rê"], a: 2, why: "Sau La Si Đô với ngón 1 2 3, ngón cái tới Rê."}
+      - {q: "Giữa bậc 2 và bậc 3 của âm giai thứ là bao nhiêu?", o: ["Một cung", "Nửa cung"], a: 1, why: "Si tới Đô là hai phím sát nhau."}
+    test: {say: "La thứ tự nhiên tay phải ở 72 BPM, không khựng.", drill: {gen: scalePlay, params: {level: 3, key: A, scale: minor, hand: R, octaves: 1, tempo: 72, pattern: q}, n: 1}, pass: 80, real: true}
+    sum: ["Công thức: 1, ½, 1, 1, ½, 1, 1.", "La thứ dùng ngón như Đô trưởng."]
+  - id: L3M1-3
+    title: ["Thứ hòa thanh", "Harmonic minor"]
+    min: 15
+    pre: [L3M1-2]
+    comps: [scales, theory]
+    learn: ["Nâng bậc 7 để tạo lực kéo về chủ âm", "Chơi La thứ hòa thanh tay phải"]
+    why: "Phần lớn hợp âm trong nhạc giọng thứ dùng bậc 7 nâng, nên bạn sẽ gặp nó ở hầu hết các bài."
+    know: "Bạn cần chơi được La thứ tự nhiên."
+    recall: {q: "Bậc 7 của La thứ tự nhiên là nốt nào?", o: ["Sol", "Sol thăng", "Fa"], a: 0, why: "Dạng tự nhiên chỉ dùng phím trắng.", from: L3M1-2}
+    idea: |
+      Chơi Sol rồi La: nhẹ nhàng, không vội. Giờ chơi Sol thăng rồi La: như có một sợi dây kéo mạnh về nhà. Người ta gọi nốt chỉ cách chủ âm nửa cung là **âm dẫn**. Thứ hòa thanh mượn âm dẫn này từ giọng trưởng.
+    theory: |
+      **Thứ hòa thanh** = thứ tự nhiên với **bậc 7 nâng nửa cung**.
+
+      La thứ hòa thanh: La Si Đô Rê Mi Fa **Sol♯** La.
+
+      Dấu thăng này **không ghi ở hóa biểu**, mà viết ngay trước nốt. Nhờ nó, hợp âm bậc V trở thành trưởng: Mi – Sol♯ – Si, kéo về La thứ rất rõ.
+
+      Giữa Fa và Sol♯ có 3 nửa cung. Khoảng rộng này tạo màu sắc đặc trưng.
+    see: {cap: "Chỉ một nốt khác: Sol thăng.", score: {key: Am, rh: "A3:q@1 B3@2 C4@3 D4@1 | E4@2 F4@3 G#4@4 A4@5"}}
+    hear: {cap: "Tự nhiên trước, hòa thanh sau.", score: {key: Am, tempo: 92, rh: "E4:q@2 F4@3 G4@4 A4@5 | A4:w | E4:q@2 F4@3 G#4@4 A4@5 | A4:w"}}
+    guide:
+      - {say: "Nghe và nhấn âm dẫn rồi chủ âm.", press: ["G#4", "A4", "G#4", "A4"]}
+      - {say: "Nửa trên của âm giai. Với tay tới Sol thăng, đừng xoạc cứng bàn tay.", play: {key: Am, tempo: 54, rh: "E4:q@2 F4@3 G#4@4 A4@5 | A4@5 G#4@4 F4@3 E4@2"}}
+      - {say: "Hợp âm i và V: La thứ, Mi trưởng, La thứ.", play: {key: Am, tempo: 54, rh: "[A3 C4 E4]:h@1,3,5 [G#3 B3 E4]:h@1,2,5 | [A3 C4 E4]:w@1,3,5", chords: "Am E | Am"}}
+    solo:
+      - {say: "Cả âm giai lên và xuống.", drill: {gen: scalePlay, params: {level: 3, key: A, scale: harmonic, hand: R, octaves: 1, tempo: 63, pattern: q}, n: 1}}
+      - {say: "Tay trái cũng vậy.", drill: {gen: scalePlay, params: {level: 3, key: A, scale: harmonic, hand: L, octaves: 1, tempo: 58, pattern: q}, n: 1}}
+    mistakes:
+      - ["Quên Sol thăng khi đi xuống.", "Dạng hòa thanh giữ Sol thăng ở cả hai chiều."]
+      - ["Nâng luôn cả Fa.", "Chỉ bậc 7 thay đổi. Nâng cả bậc 6 là dạng giai điệu."]
+    quiz:
+      - {q: "Thứ hòa thanh khác thứ tự nhiên ở đâu?", o: ["Bậc 3 nâng", "Bậc 6 hạ", "Bậc 7 nâng"], a: 2, why: "Bậc 7 nâng nửa cung để thành âm dẫn."}
+      - {q: "Âm dẫn của Mi thứ là nốt nào?", o: ["Rê", "Rê thăng", "Fa thăng"], a: 1, why: "Âm dẫn nằm ngay dưới chủ âm nửa cung."}
+      - {q: "Dấu thăng của âm dẫn được viết ở đâu?", o: ["Trước từng nốt", "Ở hóa biểu"], a: 0, why: "Hóa biểu của giọng thứ không đổi."}
+    test: {say: "La thứ hòa thanh tay phải ở 69 BPM.", drill: {gen: scalePlay, params: {level: 3, key: A, scale: harmonic, hand: R, octaves: 1, tempo: 69, pattern: q}, n: 1}, pass: 80, real: true}
+    sum: ["Hòa thanh: nâng bậc 7.", "Âm dẫn kéo về chủ âm.", "Hợp âm V trong giọng thứ thường là trưởng."]
+  - id: L3M1-4
+    title: ["Thứ giai điệu", "Melodic minor"]
+    min: 15
+    pre: [L3M1-3]
+    comps: [scales, theory, ear]
+    learn: ["Chơi dạng thứ thay đổi theo chiều đi", "So sánh ba dạng thứ bằng tai"]
+    why: "Dạng này giải thích vì sao giai điệu giọng thứ thường có nốt khác nhau khi lên và khi xuống."
+    know: "Bạn cần chơi được hai dạng thứ trước."
+    recall: {q: "Khoảng cách giữa Fa và Sol thăng là mấy nửa cung?", o: ["1", "2", "3"], a: 2, why: "Fa, Fa thăng, Sol, Sol thăng.", from: L3M1-3}
+    idea: |
+      Bước từ Fa lên Sol thăng rộng như nhảy qua một bậc thang bị thiếu. Ca sĩ thấy khó hát. Giải pháp: kê thêm Fa lên thành Fa thăng khi **đi lên**. Khi **đi xuống** thì không cần lực kéo về nhà nữa, nên mọi thứ trở lại bình thường.
+    theory: |
+      **Thứ giai điệu**, cách dùng phổ biến trong nhạc cổ điển:
+
+      - **Đi lên:** nâng bậc 6 và bậc 7. La Si Đô Rê Mi **Fa♯ Sol♯** La.
+      - **Đi xuống:** trở về thứ tự nhiên. La **Sol Fa** Mi Rê Đô Si La.
+
+      Trong jazz, người ta thường giữ dạng đi lên cho cả hai chiều.
+
+      Nhớ gọn: tự nhiên không đổi gì, hòa thanh nâng 7, giai điệu nâng 6 và 7 khi lên.
+    see: {cap: "Lên có hai dấu thăng, xuống không còn.", score: {key: Am, rh: "E4:q@2 F#4@3 G#4@4 A4@5 | G4@4 F4@3 E4@2 D4@1"}}
+    hear: {cap: "Thứ giai điệu trọn vẹn.", score: {key: Am, tempo: 92, rh: "A3:q@1 B3@2 C4@3 D4@1 | E4@2 F#4@3 G#4@4 A4@5 | G4@4 F4@3 E4@2 D4@1 | C4@3 B3@2 A3:h@1"}}
+    guide:
+      - {say: "Nửa trên: lên có thăng, xuống thì không.", play: {key: Am, tempo: 52, rh: "E4:q@2 F#4@3 G#4@4 A4@5 | G4@4 F4@3 E4:h@2"}}
+      - {say: "Nghe và chọn: trưởng, thứ tự nhiên hay thứ hòa thanh.", drill: {gen: earScale, params: {level: 3, pool: [major, minor, harmonic]}, n: 4}}
+    solo:
+      - {say: "Cả âm giai thứ giai điệu.", play: {key: Am, tempo: 60, rh: "A3:q@1 B3@2 C4@3 D4@1 | E4@2 F#4@3 G#4@4 A4@5 | G4@4 F4@3 E4@2 D4@1 | C4@3 B3@2 A3:h@1"}}
+    mistakes:
+      - ["Giữ nguyên dấu thăng khi đi xuống.", "Ở nốt cao nhất, tự nhủ: xóa dấu. Rồi mới đi xuống."]
+      - ["Cố nhớ ba dạng như ba âm giai riêng.", "Chỉ học một dạng gốc và ghi nhớ nốt nào thay đổi."]
+    quiz:
+      - {q: "Thứ giai điệu đi lên nâng những bậc nào?", o: ["3 và 7", "6 và 7", "Chỉ 7"], a: 1, why: "Nâng bậc 6 để bước lên bậc 7 mượt hơn."}
+      - {q: "Khi đi xuống theo cách cổ điển, ta chơi dạng nào?", o: ["Thứ tự nhiên", "Thứ hòa thanh", "Trưởng"], a: 0, why: "Bậc 6 và 7 trở về như hóa biểu."}
+      - {q: "Dạng nào có khoảng ba nửa cung giữa bậc 6 và 7?", o: ["Tự nhiên", "Giai điệu", "Hòa thanh"], a: 2, why: "Chỉ bậc 7 được nâng nên khoảng cách giãn ra."}
+    test: {say: "Thứ giai điệu lên và xuống ở 66 BPM.", play: {key: Am, tempo: 66, rh: "A3:q@1 B3@2 C4@3 D4@1 | E4@2 F#4@3 G#4@4 A4@5 | G4@4 F4@3 E4@2 D4@1 | C4@3 B3@2 A3:h@1"}, pass: 80, real: true}
+    sum: ["Giai điệu: nâng 6 và 7 khi lên, trả lại khi xuống.", "Một dạng gốc, hai cách biến đổi."]
+  - id: L3M1-5
+    title: ["Giai điệu trong La thứ", "A tune in A minor"]
+    min: 20
+    pre: [L3M1-4, L2M5-1]
+    comps: [repertoire, coordination, expression]
+    learn: ["Chơi trọn một bài tám ô ở La thứ", "Nhận ra âm dẫn trong giai điệu thật"]
+    why: "Âm giai chỉ có ích khi bạn gặp lại nó trong âm nhạc."
+    know: "Bạn cần chơi hai tay với nốt trầm ngân dài."
+    recall: {q: "Đi xuống trong thứ giai điệu, bậc 7 là Sol hay Sol thăng?", o: ["Sol thăng", "Sol"], a: 1, why: "Chiều xuống trở về thứ tự nhiên.", from: L3M1-4}
+    idea: |
+      Bài **Chiều cuối thu** kể một câu chuyện hai câu. Câu đầu hỏi và dừng ở Mi. Câu sau trả lời, đi qua Sol thăng rồi về La. Hãy để ý khoảnh khắc Sol thăng xuất hiện: nó báo trước rằng bạn sắp về tới nhà.
+    theory: |
+      Bài dùng ba hợp âm của La thứ:
+
+      - **i** = La thứ, là nhà
+      - **iv** = Rê thứ, đi ra xa
+      - **V** = Mi trưởng, có Sol♯, kéo về
+
+      Số La Mã viết thường chỉ hợp âm thứ, viết hoa chỉ hợp âm trưởng. Tay trái hôm nay chỉ chơi nốt gốc của từng hợp âm.
+    see: {cap: "Ô 7 có Sol thăng, ngay trước khi về La.", score: {key: Am, rh: "B3:q@2 A3@1 G#3@2 B3@3 | A3:w@1", lh: "E2:w@5 | A2:w@1", chords: "E | Am"}}
+    hear: {cap: "Chiều cuối thu, cả bài.", score: {key: Am, tempo: 80, rh: "A3:q@1 C4@3 E4:h@5 | D4:q@4 C4@3 B3@2 A3@1 | D4:q@4 E4@5 D4@4 C4@3 | B3:w@2 | A3:q@1 C4@3 E4:h@5 | D4:q@4 C4@3 D4:h@4 | B3:q@2 A3@1 G#3@2 B3@3 | A3:w@1", lh: "A2:w@1 | A2:w | D2:w@5 | E2:w@4 | A2:w@1 | D2:w@5 | E2:w@4 | A2:w@1", chords: "Am | Am | Dm | E | Am | Dm | E | Am"}}
+    guide:
+      - {say: "Câu hỏi, tay phải.", play: {key: Am, tempo: 58, rh: "A3:q@1 C4@3 E4:h@5 | D4:q@4 C4@3 B3@2 A3@1 | D4:q@4 E4@5 D4@4 C4@3 | B3:w@2"}}
+      - {say: "Hai ô cuối. Ngón 2 vắt qua ngón 1 để lấy Sol thăng.", play: {key: Am, tempo: 50, rh: "B3:q@2 A3@1 G#3@2 B3@3 | A3:w@1", lh: "E2:w@4 | A2:w@1"}}
+      - {say: "Nốt trầm tay trái.", play: {key: Am, tempo: 63, lh: "A2:w@1 | A2:w | D2:w@5 | E2:w@4"}}
+    solo:
+      - {say: "Cả bài, hai tay.", play: {key: Am, tempo: 60, rh: "A3:q@1 C4@3 E4:h@5 | D4:q@4 C4@3 B3@2 A3@1 | D4:q@4 E4@5 D4@4 C4@3 | B3:w@2 | A3:q@1 C4@3 E4:h@5 | D4:q@4 C4@3 D4:h@4 | B3:q@2 A3@1 G#3@2 B3@3 | A3:w@1", lh: "A2:w@1 | A2:w | D2:w@5 | E2:w@4 | A2:w@1 | D2:w@5 | E2:w@4 | A2:w@1", chords: "Am | Am | Dm | E | Am | Dm | E | Am"}}
+    mistakes:
+      - ["Chơi Sol thường ở ô 7.", "Khoanh tròn dấu thăng. Đó là nốt quan trọng nhất của câu kết."]
+      - ["Hai câu nghe giống hệt nhau.", "Câu đầu để lửng ở Si. Câu sau nhẹ dần và dừng hẳn ở La."]
+    quiz:
+      - {q: "Hợp âm nào trong bài chứa Sol thăng?", o: ["La thứ", "Rê thứ", "Mi trưởng"], a: 2, why: "Mi trưởng gồm Mi, Sol thăng, Si."}
+      - {q: "Số La Mã viết thường như iv chỉ loại hợp âm nào?", o: ["Thứ", "Trưởng"], a: 0, why: "Viết thường là thứ, viết hoa là trưởng."}
+      - {q: "Câu hỏi của bài dừng ở hợp âm nào?", o: ["i", "V", "iv"], a: 1, why: "Dừng ở V nghe bỏ lửng, chờ câu trả lời."}
+    test: {say: "Cả bài ở 72 BPM.", play: {key: Am, tempo: 72, rh: "A3:q@1 C4@3 E4:h@5 | D4:q@4 C4@3 B3@2 A3@1 | D4:q@4 E4@5 D4@4 C4@3 | B3:w@2 | A3:q@1 C4@3 E4:h@5 | D4:q@4 C4@3 D4:h@4 | B3:q@2 A3@1 G#3@2 B3@3 | A3:w@1", lh: "A2:w@1 | A2:w | D2:w@5 | E2:w@4 | A2:w@1 | D2:w@5 | E2:w@4 | A2:w@1", chords: "Am | Am | Dm | E | Am | Dm | E | Am"}, pass: 80, real: true}
+    sum: ["i, iv, V là ba trụ của giọng thứ.", "Sol thăng báo hiệu sắp về nhà.", "Dừng ở V là câu hỏi, dừng ở i là câu trả lời."]
+L3M2:
+  - id: L3M2-1
+    title: ["Thứ tự dấu thăng", "Order of sharps"]
+    min: 12
+    pre: [L3M1-1]
+    comps: [theory, reading]
+    learn: ["Nhớ thứ tự Fa Đô Sol Rê La Mi Si", "Gọi tên giọng trưởng từ hóa biểu có dấu thăng"]
+    why: "Dấu thăng luôn xuất hiện theo một thứ tự cố định, nên bạn không cần đếm từng dấu."
+    know: "Bạn cần biết hóa biểu của Sol trưởng."
+    recall: {q: "Giọng thứ song song của Sol trưởng?", o: ["Mi thứ", "Sol thứ"], a: 0, why: "Xuống 3 nửa cung từ Sol.", from: L3M1-1}
+    idea: |
+      Hãy nghĩ tới một hàng người luôn vào phòng theo đúng thứ tự. Nếu có ba người trong phòng, bạn biết ngay đó là ba người đầu hàng. Dấu thăng cũng vậy: thấy **ba dấu thăng** thì chắc chắn là Fa, Đô, Sol.
+    theory: |
+      Thứ tự dấu thăng: **Fa – Đô – Sol – Rê – La – Mi – Si**. Mỗi dấu sau cách dấu trước một quãng 5 đi lên.
+
+      **Cách tìm giọng trưởng:** lấy **dấu thăng cuối cùng**, lên **nửa cung**.
+
+      - Dấu cuối là Fa♯ → Sol trưởng
+      - Dấu cuối là Đô♯ → Rê trưởng
+      - Dấu cuối là Sol♯ → La trưởng
+
+      Lý do: dấu thăng cuối chính là âm dẫn của giọng đó.
+    see: {cap: "Hai dấu thăng: Fa và Đô. Lên nửa cung từ Đô thăng là Rê.", score: {key: D, rh: "C#5:h D5:h"}}
+    hear: {cap: "Âm dẫn rồi chủ âm của Sol, Rê và La trưởng.", score: {tempo: 72, rh: "F#4:h G4:h | C#5:h D5:h | G#4:h A4:h"}}
+    guide:
+      - {say: "Nhấn bốn dấu thăng đầu theo thứ tự.", press: ["F#4", "C#4", "G#4", "D#4"], any: true}
+      - {say: "Từ dấu thăng cuối, tìm chủ âm: Fa thăng tới Sol, Đô thăng tới Rê, Sol thăng tới La.", press: ["F#4", "G4", "C#4", "D4", "G#4", "A4"], any: true}
+    solo:
+      - {say: "Đọc hóa biểu có dấu thăng.", drill: {gen: keySigId, params: {level: 3, pool: [C, G, D, A, E]}, n: 6}}
+    mistakes:
+      - ["Lấy dấu thăng đầu tiên làm mốc.", "Luôn nhìn dấu ngoài cùng bên phải."]
+      - ["Quên các dấu thăng khi bài chạy lên quãng tám khác.", "Hóa biểu có hiệu lực với mọi nốt cùng tên trên cả bàn phím."]
+    quiz:
+      - {q: "Ba dấu thăng là những nốt nào?", o: ["Đô Sol Rê", "Fa Đô Sol", "Fa Sol La"], a: 1, why: "Luôn lấy ba tên đầu trong thứ tự."}
+      - {q: "Dấu thăng cuối là Đô thăng. Giọng trưởng là gì?", o: ["Đô", "La", "Rê"], a: 2, why: "Lên nửa cung từ Đô thăng là Rê."}
+      - {q: "Dấu thăng cuối cùng là bậc mấy của giọng trưởng?", o: ["Bậc 7", "Bậc 5", "Bậc 1"], a: 0, why: "Nó là âm dẫn."}
+    test: {say: "Đọc 8 hóa biểu dấu thăng.", drill: {gen: keySigId, params: {level: 3, pool: [C, G, D, A, E]}, n: 8}, pass: 80}
+    sum: ["Fa Đô Sol Rê La Mi Si.", "Dấu thăng cuối, lên nửa cung, là chủ âm trưởng."]
+  - id: L3M2-2
+    title: ["Thứ tự dấu giáng", "Order of flats"]
+    min: 12
+    pre: [L3M2-1, L2M3-4]
+    comps: [theory, reading]
+    learn: ["Nhớ thứ tự Si Mi La Rê Sol Đô Fa", "Gọi tên giọng trưởng từ hóa biểu có dấu giáng"]
+    why: "Rất nhiều bài pop và nhạc cho giọng hát viết ở các giọng có dấu giáng."
+    know: "Bạn cần nhớ thứ tự dấu thăng."
+    recall: {q: "Dấu thăng thứ ba là nốt nào?", o: ["Sol", "Rê", "Đô"], a: 0, why: "Fa, Đô, Sol.", from: L3M2-1}
+    idea: |
+      Đọc ngược hàng người của dấu thăng, bạn có hàng người của dấu giáng. Chỉ cần nhớ một chuỗi tên duy nhất: đọc xuôi cho dấu thăng, đọc ngược cho dấu giáng.
+    theory: |
+      Thứ tự dấu giáng: **Si – Mi – La – Rê – Sol – Đô – Fa**, đúng là thứ tự dấu thăng đọc ngược.
+
+      **Cách tìm giọng trưởng:** nhìn **dấu giáng áp chót**. Tên của nó chính là tên giọng.
+
+      - Si♭ Mi♭ → áp chót là Si♭ → Si giáng trưởng
+      - Si♭ Mi♭ La♭ → áp chót là Mi♭ → Mi giáng trưởng
+
+      Chỉ có một dấu giáng thì không có áp chót, hãy nhớ riêng: **Fa trưởng**.
+    see: {cap: "Ba dấu giáng. Áp chót là Mi giáng, nên đây là Mi giáng trưởng.", score: {key: Eb, rh: "Eb4:q G4 Bb4 Eb5"}}
+    hear: {cap: "Hợp âm chủ của Fa, Si giáng và Mi giáng trưởng.", score: {tempo: 66, rh: "[F4 A4 C5]:w | [Bb3 D4 F4]:w | [Eb4 G4 Bb4]:w"}}
+    guide:
+      - {say: "Nhấn bốn dấu giáng đầu theo thứ tự.", press: ["Bb4", "Eb4", "Ab4", "Db4"], any: true}
+      - {say: "Hợp âm chủ của Fa, Si giáng, Mi giáng trưởng.", press: ["[F4 A4 C5]", "[Bb3 D4 F4]", "[Eb4 G4 Bb4]"], any: true}
+    solo:
+      - {say: "Đọc hóa biểu có dấu giáng.", drill: {gen: keySigId, params: {level: 3, pool: [C, F, Bb, Eb, Ab]}, n: 6}}
+    mistakes:
+      - ["Áp dụng cách của dấu thăng cho dấu giáng.", "Thăng: dấu cuối rồi lên nửa cung. Giáng: đọc tên dấu áp chót."]
+      - ["Gọi tên giọng là Si thay vì Si giáng.", "Áp chót có dấu giáng thì tên giọng cũng có dấu giáng."]
+    quiz:
+      - {q: "Hai dấu giáng đầu là gì?", o: ["Si và Mi", "Fa và Đô", "Mi và La"], a: 0, why: "Thứ tự bắt đầu Si, Mi, La."}
+      - {q: "Bốn dấu giáng Si Mi La Rê là giọng trưởng nào?", o: ["Rê giáng", "Mi giáng", "La giáng"], a: 2, why: "Dấu áp chót là La giáng."}
+      - {q: "Một dấu giáng là giọng trưởng nào?", o: ["Si giáng", "Fa"], a: 1, why: "Đây là trường hợp cần nhớ riêng."}
+    test: {say: "Đọc 8 hóa biểu dấu giáng.", drill: {gen: keySigId, params: {level: 3, pool: [C, F, Bb, Eb, Ab]}, n: 8}, pass: 80}
+    sum: ["Si Mi La Rê Sol Đô Fa: dấu thăng đọc ngược.", "Dấu giáng áp chót là tên giọng.", "Một dấu giáng: Fa trưởng."]
+  - id: L3M2-3
+    title: ["Vòng quãng năm", "Circle of fifths"]
+    min: 14
+    pre: [L3M2-2]
+    comps: [theory, chords]
+    learn: ["Dùng vòng quãng năm như một tấm bản đồ", "Tìm ba hợp âm chính của một giọng từ vòng này"]
+    why: "Một hình vẽ duy nhất trả lời được hóa biểu, giọng song song và hợp âm của mọi giọng."
+    know: "Bạn cần đọc được hóa biểu thăng và giáng."
+    recall: {q: "Hai dấu giáng là giọng trưởng nào?", o: ["Fa", "Mi giáng", "Si giáng"], a: 2, why: "Áp chót là Si giáng.", from: L3M2-2}
+    idea: |
+      Tưởng tượng một mặt đồng hồ với Đô ở 12 giờ. Mỗi giờ đi theo chiều kim đồng hồ là lên một quãng 5 và thêm một dấu thăng. Đi ngược lại là thêm một dấu giáng. Hàng xóm trên vòng tròn nghe rất hợp nhau.
+    theory: |
+      Theo chiều kim đồng hồ: Đô, Sol, Rê, La, Mi, Si... Ngược chiều: Đô, Fa, Si♭, Mi♭, La♭...
+
+      **Ba hợp âm chính** của một giọng nằm ngay cạnh nhau:
+
+      - Ở giữa: bậc **I**
+      - Bên phải: bậc **V**
+      - Bên trái: bậc **IV**
+
+      Ví dụ Sol trưởng: bên trái là Đô (IV), bên phải là Rê (V).
+
+      Vòng trong của hình ghi giọng thứ song song. Mở **Công cụ → Vòng quãng năm** để xem hình đầy đủ.
+    see: {cap: "Đi lên từng quãng năm: Đô, Sol, Rê, La.", score: {rh: "r:w | r:h D4:h | A4:w", lh: "C3:h G3:h | r:w | r:w"}}
+    hear: {cap: "I, IV, V, I ở giọng Sol.", score: {key: G, tempo: 66, lh: "[G2 B2 D3]:w | [G2 C3 E3]:w | [F#2 A2 D3]:w | [G2 B2 D3]:w", chords: "G | C | D | G"}}
+    guide:
+      - {say: "Đi theo chiều kim đồng hồ từ Đô: Đô, Sol, Rê, La, Mi.", press: ["C4", "G4", "D4", "A4", "E4"], any: true}
+      - {say: "Đi ngược chiều: Đô, Fa, Si giáng, Mi giáng.", press: ["C4", "F4", "Bb4", "Eb4"], any: true}
+      - {say: "Hàng xóm của Sol: IV là Đô trưởng, V là Rê trưởng.", press: ["[G3 B3 D4]", "[C4 E4 G4]", "[D4 F#4 A4]"], any: true}
+    solo:
+      - {say: "Đọc hóa biểu trộn cả hai loại.", drill: {gen: keySigId, params: {level: 3}, n: 6}}
+    mistakes:
+      - ["Học thuộc hình mà không biết dùng.", "Mỗi khi mở bài mới, tìm giọng trên vòng và đọc to I, IV, V."]
+      - ["Nhầm chiều thêm dấu thăng và dấu giáng.", "Sang phải là thăng, sang trái là giáng."]
+    quiz:
+      - {q: "Trên vòng, bậc V nằm ở đâu so với bậc I?", o: ["Ngay bên trái", "Ngay bên phải", "Đối diện"], a: 1, why: "Chiều kim đồng hồ là lên quãng 5."}
+      - {q: "IV và V của Fa trưởng là gì?", o: ["Si giáng và Đô", "Đô và Sol", "Si và Đô"], a: 0, why: "Hai hàng xóm của Fa là Si giáng và Đô."}
+      - {q: "Rê trưởng có mấy dấu thăng?", o: ["1", "3", "2"], a: 2, why: "Cách Đô hai bước theo chiều kim đồng hồ."}
+    test: {say: "Nhấn hợp âm I, IV, V của Fa trưởng rồi của Rê trưởng.", press: ["[F4 A4 C5]", "[Bb3 D4 F4]", "[C4 E4 G4]", "[D4 F#4 A4]", "[G3 B3 D4]", "[A3 C#4 E4]"], any: true, pass: 80}
+    sum: ["Sang phải thêm thăng, sang trái thêm giáng.", "IV bên trái, V bên phải.", "Giọng cạnh nhau chỉ khác nhau một nốt."]
+  - id: L3M2-4
+    title: ["Rê trưởng và Si giáng trưởng", "D and B flat major"]
+    min: 18
+    pre: [L3M2-3, L2M3-3]
+    comps: [scales, technique, reading]
+    learn: ["Chơi Rê trưởng và Si giáng trưởng đúng ngón", "Đọc giai điệu có hai dấu hóa"]
+    why: "Hai giọng này rất phổ biến trong nhạc cổ điển, dân ca và bài hát."
+    know: "Bạn cần chơi Sol trưởng và Fa trưởng."
+    recall: {q: "Hai dấu thăng của Rê trưởng là gì?", o: ["Fa và Đô", "Đô và Sol"], a: 0, why: "Hai tên đầu trong thứ tự dấu thăng.", from: L3M2-3}
+    idea: |
+      Rê trưởng dùng lại đúng bộ ngón của Đô trưởng. Si giáng trưởng thì khác: nếu ngón cái bắt đầu ở phím đen, bàn tay sẽ bị đẩy sâu vào đàn. Vì thế ta để ngón dài đi trước và giữ **ngón cái cho phím trắng**.
+    theory: |
+      **Rê trưởng:** Rê Mi Fa♯ Sol La Si Đô♯ Rê
+
+      - Phải: 1-2-3-1-2-3-4-5. Trái: 5-4-3-2-1-3-2-1
+
+      **Si giáng trưởng:** Si♭ Đô Rê Mi♭ Fa Sol La Si♭
+
+      - Phải: 2-**1**-2-3-**1**-2-3-4
+      - Trái: 3-2-**1**-4-3-2-**1**-3
+
+      Quy tắc chung: tránh đặt ngón cái lên phím đen trong âm giai.
+    see: {cap: "Si giáng trưởng tay phải: ngón cái ở Đô và Fa.", score: {key: Bb, rh: "Bb3:q@2 C4@1 D4@2 Eb4@3 | F4@1 G4@2 A4@3 Bb4@4"}}
+    hear: {cap: "Rê trưởng rồi Si giáng trưởng.", score: {key: D, tempo: 96, rh: "D4:q@1 E4@2 F#4@3 G4@1 | A4@2 B4@3 C#5@4 D5@5 | Bb3@2 C4@1 D4@2 Eb4@3 | F4@1 G4@2 A4@3 Bb4@4"}}
+    guide:
+      - {say: "Rê trưởng tay phải.", play: {key: D, tempo: 60, rh: "D4:q@1 E4@2 F#4@3 G4@1 | A4@2 B4@3 C#5@4 D5@5"}}
+      - {say: "Si giáng trưởng tay phải, chậm. Ngón 2 bắt đầu.", play: {key: Bb, tempo: 48, rh: "Bb3:q@2 C4@1 D4@2 Eb4@3 | F4@1 G4@2 A4@3 Bb4@4"}}
+      - {say: "Si giáng trưởng tay trái. Ngón 4 vắt tới Mi giáng.", play: {key: Bb, tempo: 46, lh: "Bb2:q@3 C3@2 D3@1 Eb3@4 | F3@3 G3@2 A3@1 Bb3@3"}}
+    solo:
+      - {say: "Giai điệu ở Rê trưởng. Ngón 3 luôn rơi vào Fa thăng.", play: {key: D, tempo: 66, rh: "D4:q@1 F#4@3 A4@5 F#4@3 | G4@4 F#4@3 E4:h@2 | D4:q@1 F#4@3 A4@5 F#4@3 | E4@2 F#4@3 D4:h@1"}}
+      - {say: "Rê trưởng lên và xuống.", drill: {gen: scalePlay, params: {level: 3, key: D, hand: R, octaves: 1, tempo: 66, pattern: q}, n: 1}}
+    mistakes:
+      - ["Dùng ngón cái cho Si giáng.", "Bắt đầu bằng ngón 2, để ngón cái đón Đô."]
+      - ["Quên Đô thăng ở cuối Rê trưởng.", "Đô thăng là âm dẫn. Hãy nghe lực kéo về Rê."]
+    quiz:
+      - {q: "Ngón cái tay phải chơi những nốt nào trong Si giáng trưởng một quãng tám?", o: ["Si giáng và Mi giáng", "Đô và Fa", "Rê và Sol"], a: 1, why: "Ngón cái rơi vào phím trắng sau phím đen."}
+      - {q: "Rê trưởng có bộ ngón giống giọng nào?", o: ["Đô trưởng", "Fa trưởng"], a: 0, why: "Cả hai tay đều giống Đô trưởng."}
+      - {q: "Vì sao tránh ngón cái ở phím đen trong âm giai?", o: ["Vì tiếng bị nhỏ", "Vì luật thi", "Vì tay bị đẩy sâu và khó luồn"], a: 2, why: "Ngón cái ngắn nên kéo cả bàn tay vào trong."}
+    test: {say: "Rê trưởng tay phải lên và xuống ở 72 BPM.", drill: {gen: scalePlay, params: {level: 3, key: D, hand: R, octaves: 1, tempo: 72, pattern: q}, n: 1}, pass: 80, real: true}
+    sum: ["Rê trưởng: ngón như Đô trưởng.", "Si giáng trưởng: phải bắt đầu bằng ngón 2, trái bằng ngón 3.", "Ngón cái dành cho phím trắng."]

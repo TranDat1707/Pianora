@@ -291,7 +291,7 @@ L0M3:
     min: 12
     pre: [L0M3-1]
     comps: [rhythm, timing]
-    learn: [Giữ nốt đúng 1 phách, 2 phách và 4 phách, Gõ được tiết tấu kết hợp]
+    learn: ["Giữ nốt đúng 1 phách, 2 phách và 4 phách", Gõ được tiết tấu kết hợp]
     why: Giai điệu không chỉ là cao thấp. "Mừng sinh nhật" mà mọi nốt dài bằng nhau thì sẽ không ai nhận ra.
     know: Bạn cần gõ được phách đều.
     recall: {q: "Tempo đo bằng đơn vị nào?", o: [BPM, Quãng tám], a: 0, why: "BPM là số phách mỗi phút.", from: L0M3-1}

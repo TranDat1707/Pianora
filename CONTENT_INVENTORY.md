@@ -7,7 +7,7 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 0 | Làm quen với piano | 3/3 | 11 | 0 | Đã soạn đầy đủ |
 | 1 | Nhập môn | 6/6 | 17 | 0 | Đã soạn đầy đủ |
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
-| 3 | Cơ bản nâng cao | 0/11 | 0 | 41 | Mới có khung, chưa soạn bài |
+| 3 | Cơ bản nâng cao | 2/11 | 9 | 32 | Đang soạn |
 | 4 | Tiền trung cấp | 0/12 | 0 | 43 | Mới có khung, chưa soạn bài |
 | 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
@@ -16,8 +16,8 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **47**; đã lên khung nhưng chưa soạn: **273**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 235; câu hỏi lý thuyết: 144.
+- Tổng bài học đã soạn đầy đủ: **56**; đã lên khung nhưng chưa soạn: **264**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 279; câu hỏi lý thuyết: 171.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
 - Tác phẩm trong thư viện: 10. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
@@ -99,3 +99,16 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L2M6-1` Cường độ – to và nhỏ
 - `L2M6-2` Câu nhạc và hơi thở
 - `L2M6-3` Làm quen pedal vang
+
+### L3M1 Giọng thứ
+- `L3M1-1` Giọng thứ song song
+- `L3M1-2` Thứ tự nhiên
+- `L3M1-3` Thứ hòa thanh
+- `L3M1-4` Thứ giai điệu
+- `L3M1-5` Giai điệu trong La thứ
+
+### L3M2 Hóa biểu và vòng quãng năm
+- `L3M2-1` Thứ tự dấu thăng
+- `L3M2-2` Thứ tự dấu giáng
+- `L3M2-3` Vòng quãng năm
+- `L3M2-4` Rê trưởng và Si giáng trưởng
