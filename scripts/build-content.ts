@@ -22,10 +22,12 @@ const lessons = Object.values(byModule).flat(), ids = new Set<string>(), moduleI
 for (const m of Object.keys(byModule)) if (!moduleIds.has(m)) errors.push(`lessons for unknown module ${m}`)
 // order within the curriculum: prerequisites must come earlier, which also rules out cycles
 const ordered = levels.flatMap((l) => l.modules.flatMap((m) => byModule[m.id] ?? []))
+// octaves are taught from Level 6; before that a hand never has to reach past a major sixth
+const levelOf = new Map(levels.flatMap((l) => l.modules.flatMap((m) => (byModule[m.id] ?? []).map((x) => [x.id, l.level] as const))))
 for (const x of ordered) {
   if (ids.has(x.id)) errors.push(`duplicate lesson id ${x.id}`)
   for (const p of [...x.pre, ...(x.recall ? [x.recall.from] : [])]) if (!ids.has(p)) errors.push(`${x.id}: prerequisite/recall ${p} must be an earlier lesson`)
-  ids.add(x.id); errors.push(...checkLesson(x))
+  ids.add(x.id); errors.push(...checkLesson(x, (levelOf.get(x.id) ?? 0) >= 6 ? 12 : 9))
 }
 for (const l of levels) for (const [i, e] of l.exam.entries()) errors.push(...checkDrill(`L${l.level}/exam${i + 1}`, e.drill as never), ...checkScore(`L${l.level}/exam${i + 1}`, e.play, 12))
 for (const s of songs) { errors.push(...checkScore(s.id, s.score, 12)); try { const n = parseScore({ id: s.id, title: '', ...s.score }).measures; for (const x of s.sections) if (x.from > x.to || x.to > n) errors.push(`${s.id}: section ${x.name} outside 1-${n}`) } catch { /* reported above */ } }

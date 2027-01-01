@@ -1,0 +1,425 @@
+L6M1:
+  - id: L6M1-1
+    title: ["Ngón của âm giai nửa cung", "Chromatic fingering"]
+    min: 14
+    pre: [L5M1-1, L5M1-3]
+    comps: [scales, fingers, technique]
+    learn: ["Chơi âm giai nửa cung một quãng tám bằng bộ ngón 1-3", "Biết hai chỗ duy nhất cần ngón 2"]
+    why: "Chạy nửa cung có trong Mozart, Chopin, jazz và nhạc phim. Một bộ ngón dùng được từ mọi nốt."
+    know: "Bạn cần luồn ngón cái gọn ở các giọng nhiều phím đen."
+    recall: {q: "Ngón cái thường rơi vào loại phím nào trong âm giai?", o: ["Phím đen", "Phím trắng"], a: 1, why: "Ngón cái ngắn, hợp với phím trắng.", from: L5M1-1}
+    idea: |
+      Đi cầu thang mà mỗi bậc chỉ cao nửa bước: chân bạn không cần với, chỉ cần **nhỏ và đều**. Âm giai nửa cung là cầu thang đó. Tay gần như không mở ra.
+    theory: |
+      **Luật ba dòng:**
+
+      1. Mọi phím **đen**: ngón **3**
+      2. Mọi phím **trắng** nằm giữa hai phím đen: ngón **1**
+      3. Chỗ **hai phím trắng liền nhau** (Mi–Fa, Si–Đô): dùng **1 và 2**
+
+      Tay phải: **Fa và Đô là ngón 2**. Tay trái: **Mi và Si là ngón 2**.
+
+      Cổ tay giữ hơi cao, các ngón gom lại gần phím đen. Ngón cái chơi ở **sát** phím đen, không ở mép ngoài.
+    see: {cap: "Tay phải, chiều đi lên.", score: {rh: "C4:e@1 C#4@3 D4@1 D#4@3 E4@1 F4@2 F#4@3 G4@1 | G#4@3 A4@1 A#4@3 B4@1 C5:h@2"}}
+    hear: {cap: "Lên và xuống, từng nốt bằng nhau.", score: {tempo: 92, rh: "C4:e@2 C#4:e@3 D4:e@1 D#4:e@3 E4:e@1 F4:e@2 F#4:e@3 G4:e@1 | G#4:e@3 A4:e@1 A#4:e@3 B4:e@1 C5:e@2 B4:e@1 A#4:e@3 A4:e@1 | G#4:e@3 G4:e@1 F#4:e@3 F4:e@2 E4:e@1 D#4:e@3 D4:e@1 C#4:e@3 | C4:w@2"}}
+    guide:
+      - {say: "Từ Đô tới Fa. Chú ý 1 rồi 2 ở Mi–Fa.", play: {tempo: 58, rh: "C4:e@1 C#4@3 D4@1 D#4@3 E4@1 F4@2 E4@1 D#4@3 | D4@1 C#4@3 C4:q.@1 r:q r:e"}}
+      - {say: "Tay trái cùng đoạn. Ở đây Mi là ngón 2, Fa là ngón 1.", play: {tempo: 54, lh: "C3:e@1 C#3@3 D3@1 D#3@3 E3@2 F3@1 E3@2 D#3@3 | D3@1 C#3@3 C3:q.@1 r:q r:e"}}
+    solo:
+      - {say: "Tay phải trọn một quãng tám.", play: {tempo: 58, rh: "C4:e@2 C#4:e@3 D4:e@1 D#4:e@3 E4:e@1 F4:e@2 F#4:e@3 G4:e@1 | G#4:e@3 A4:e@1 A#4:e@3 B4:e@1 C5:e@2 B4:e@1 A#4:e@3 A4:e@1 | G#4:e@3 G4:e@1 F#4:e@3 F4:e@2 E4:e@1 D#4:e@3 D4:e@1 C#4:e@3 | C4:w@2"}}
+      - {say: "Tay trái trọn một quãng tám.", play: {tempo: 54, lh: "C3:e@1 C#3:e@3 D3:e@1 D#3:e@3 E3:e@2 F3:e@1 F#3:e@3 G3:e@1 | G#3:e@3 A3:e@1 A#3:e@3 B3:e@2 C4:e@1 B3:e@2 A#3:e@3 A3:e@1 | G#3:e@3 G3:e@1 F#3:e@3 F3:e@1 E3:e@2 D#3:e@3 D3:e@1 C#3:e@3 | C3:w@1"}}
+    mistakes:
+      - ["Ngón cái chơi ở mép ngoài phím.", "Đưa cả bàn tay vào gần phím đen hơn."]
+      - ["Dùng nhầm 1-3 ở Si–Đô.", "Hai phím trắng liền nhau luôn dùng 1 và 2."]
+    quiz:
+      - {q: "Phím đen dùng ngón nào?", o: ["3", "1", "5"], a: 0, why: "Mọi phím đen đều dùng ngón 3."}
+      - {q: "Tay phải, nốt nào dùng ngón 2?", o: ["Mi và Si", "Rê và Sol", "Fa và Đô"], a: 2, why: "Chúng đi ngay sau một phím trắng khác."}
+      - {q: "Một quãng tám nửa cung có mấy nốt khác nhau?", o: ["7", "12", "8"], a: 1, why: "Mười hai nốt, rồi lặp lại."}
+    test: {say: "Tay phải lên và xuống ở 72 BPM.", play: {tempo: 72, rh: "C4:e@2 C#4:e@3 D4:e@1 D#4:e@3 E4:e@1 F4:e@2 F#4:e@3 G4:e@1 | G#4:e@3 A4:e@1 A#4:e@3 B4:e@1 C5:e@2 B4:e@1 A#4:e@3 A4:e@1 | G#4:e@3 G4:e@1 F#4:e@3 F4:e@2 E4:e@1 D#4:e@3 D4:e@1 C#4:e@3 | C4:w@2"}, pass: 82, real: true}
+    sum: ["Đen 3, trắng 1.", "Mi–Fa và Si–Đô dùng 1 và 2.", "Chơi sát phím đen."]
+  - id: L6M1-2
+    title: ["Rải hợp âm bảy", "Seventh-chord arpeggios"]
+    min: 15
+    pre: [L6M1-1, L4M2-2]
+    comps: [arpeggios, chords]
+    learn: ["Rải hợp âm bảy hai quãng tám với ngón 1 2 3 4", "Nghe ba màu: bảy trưởng, bảy át, bảy thứ"]
+    why: "Hợp âm bảy rải là xương sống của nhạc jazz, pop và phần phát triển trong sonata."
+    know: "Bạn cần biết các loại hợp âm bảy và hợp âm rải ba nốt."
+    recall: {q: "Cmaj7 gồm những nốt nào?", o: ["C E G B", "C E G Bb", "C Eb G Bb"], a: 0, why: "Bảy trưởng cách gốc nửa cung ở phía dưới quãng tám.", from: L4M2-2}
+    idea: |
+      Hợp âm ba rải có khoảng trống lớn để ngón cái luồn qua. Hợp âm bảy lấp thêm một nốt vào khoảng trống đó. Như cầu có **thêm một trụ**: mỗi nhịp ngắn hơn, bước qua dễ hơn.
+    theory: |
+      **Bộ ngón cho hợp âm bảy trên phím trắng:**
+
+      - Tay phải lên: **1 2 3 4 | 1 2 3 4 | 5**
+      - Tay trái lên: **5 4 3 2 | 1 4 3 2 | 1**
+
+      Ngón cái của tay phải luôn rơi vào nốt **gốc**.
+
+      Từ nốt 7 lên nốt gốc chỉ là một **bước**, không phải một khoảng nhảy. Vì vậy chỗ luồn ngón ở đây dễ hơn so với hợp âm ba.
+
+      Cẳng tay trượt ngang liên tục. Đừng xoay cùi chỏ để với.
+    see: {cap: "Cmaj7, tay phải, hai quãng tám.", score: {rh: "C4:e@1 E4@2 G4@3 B4@4 C5@1 E5@2 G5@3 B5@4 | C6:w@5"}}
+    hear: {cap: "Cmaj7, C7, Cm7.", score: {tempo: 84, rh: "C4:e E4 G4 B4 C5:h | C4:e E4 G4 Bb4 C5:h | C4:e Eb4 G4 Bb4 C5:h", chords: "Cmaj7 | C7 | Cm7"}}
+    guide:
+      - {say: "Chỉ chỗ luồn: Sol Si Đô Mi.", play: {tempo: 58, rh: "G4:q@3 B4@4 C5@1 E5@2 | C5:q@1 B4@4 G4:h@3"}}
+      - {say: "Hai quãng tám, tay phải.", play: {tempo: 54, rh: "C4:e@1 E4:e@2 G4:e@3 B4:e@4 C5:e@1 E5:e@2 G5:e@3 B5:e@4 | C6:e@5 B5:e@4 G5:e@3 E5:e@2 C5:e@1 B4:e@4 G4:e@3 E4:e@2 | C4:w@1"}}
+    solo:
+      - {say: "Tay trái.", play: {tempo: 52, lh: "C2:e@5 E2:e@4 G2:e@3 B2:e@2 C3:e@1 E3:e@4 G3:e@3 B3:e@2 | C4:e@1 B3:e@2 G3:e@3 E3:e@4 C3:e@1 B2:e@2 G2:e@3 E2:e@4 | C2:w@5"}}
+      - {say: "G7, tay phải.", play: {tempo: 54, rh: "G3:e@1 B3:e@2 D4:e@3 F4:e@4 G4:e@1 B4:e@2 D5:e@3 F5:e@4 | G5:e@5 F5:e@4 D5:e@3 B4:e@2 G4:e@1 F4:e@4 D4:e@3 B3:e@2 | G3:w@1"}}
+    mistakes:
+      - ["Nhấn mạnh mỗi lần ngón cái rơi.", "Ngón cái rơi nhẹ hơn các ngón khác một chút."]
+      - ["Cùi chỏ bật ra khi luồn.", "Cho cẳng tay trượt trước, ngón cái theo sau."]
+    quiz:
+      - {q: "Ngón cái tay phải rơi vào nốt nào của hợp âm?", o: ["Nốt 7", "Nốt gốc", "Nốt 3"], a: 1, why: "Mẫu 1 2 3 4 lặp lại từ gốc."}
+      - {q: "Vì sao luồn ở hợp âm bảy dễ hơn hợp âm ba?", o: ["Ít nốt hơn", "Chơi chậm hơn", "Từ nốt 7 lên gốc chỉ là một bước"], a: 2, why: "Khoảng di chuyển của ngón cái ngắn hơn."}
+      - {q: "C7 khác Cmaj7 ở nốt nào?", o: ["Si giáng thay cho Si", "Mi giáng thay cho Mi"], a: 0, why: "Nốt 7 hạ nửa cung."}
+    test: {say: "Cmaj7 hai quãng tám ở 66 BPM.", play: {tempo: 66, rh: "C4:e@1 E4:e@2 G4:e@3 B4:e@4 C5:e@1 E5:e@2 G5:e@3 B5:e@4 | C6:e@5 B5:e@4 G5:e@3 E5:e@2 C5:e@1 B4:e@4 G4:e@3 E4:e@2 | C4:w@1"}, pass: 80, real: true}
+    sum: ["1 2 3 4, rồi lặp.", "Ngón cái ở nốt gốc.", "Cẳng tay trượt ngang."]
+  - id: L6M1-3
+    title: ["Bốn quãng tám", "Four octaves"]
+    min: 15
+    pre: [L6M1-2, L5M1-3]
+    comps: [scales, coordination]
+    learn: ["Chạy âm giai bốn quãng tám, hai tay", "Di chuyển thân người theo đường chạy"]
+    why: "Bốn quãng tám là dạng thường gặp trong đề thi bậc cao và trong đoạn chạy của các bản concerto."
+    know: "Bạn cần chạy chắc hai quãng tám ở nhiều giọng."
+    recall: {q: "Ở Đô trưởng, tay phải chia ngón mỗi quãng tám thế nào?", o: ["4 rồi 4", "3 rồi 4", "5 rồi 3"], a: 1, why: "1 2 3, 1 2 3 4.", from: L5M1-3}
+    idea: |
+      Chạy bốn vòng sân không khó hơn một vòng về kỹ thuật. Nó khó ở chỗ **giữ sức và giữ đường**. Người chạy giỏi không tăng tốc ở vòng đầu.
+    theory: |
+      Bộ ngón không đổi. Ba thứ mới:
+
+      1. **Thân người:** ngồi ở giữa đàn, chân chống chắc. Khi tay đi xa, nghiêng từ **hông**, không với bằng vai.
+      2. **Cường độ:** lên thì lớn dần nhẹ, xuống thì nhỏ dần.
+      3. **Nhóm:** nghĩ theo nhóm bốn nốt móc kép. Bốn quãng tám là **bảy nhóm** rồi tới đỉnh.
+
+      Đếm quãng tám bằng nốt chủ: "một, hai, ba, bốn". Nhiều người bị lạc ở quãng tám thứ ba.
+    see: {cap: "Nốt chủ của mỗi quãng tám, tay phải.", score: {rh: "C4:q@1 C5@1 C6@1 C7@5"}}
+    hear: {cap: "Sol trưởng hai quãng tám, lên và xuống một hơi.", score: {key: G, tempo: 100, rh: "G4:e A4 B4 C5 D5 E5 F#5 G5 | A5 B5 C6 D6 E6 F#6 G6 F#6 | E6 D6 C6 B5 A5 G5 F#5 E5 | D5 C5 B4 A4 G4:h"}}
+    guide:
+      - {say: "Ba quãng tám trước, tay phải.", drill: {gen: scalePlay, params: {level: 6, key: C, hand: R, octaves: 3, tempo: 66}, n: 1}}
+      - {say: "Bốn quãng tám, tay trái.", drill: {gen: scalePlay, params: {level: 6, key: C, hand: L, octaves: 4, tempo: 60}, n: 1}}
+    solo:
+      - {say: "Bốn quãng tám, hai tay.", drill: {gen: scalePlay, params: {level: 6, key: C, hand: B, octaves: 4, tempo: 58}, n: 1}}
+    mistakes:
+      - ["Nhanh dần khi xuống.", "Chiều xuống dễ trôi. Nhấn nhẹ nốt đầu mỗi nhóm bốn."]
+      - ["Nhích mông trên ghế theo tay.", "Ngồi yên, nghiêng thân từ hông."]
+    quiz:
+      - {q: "Khi tay đi xa nên nghiêng từ đâu?", o: ["Hông", "Cổ", "Cổ tay"], a: 0, why: "Giữ vai và tay thoải mái."}
+      - {q: "Cách đếm để không lạc quãng tám?", o: ["Đếm từng nốt", "Đếm số phút", "Đếm nốt chủ"], a: 2, why: "Mỗi nốt chủ là một mốc."}
+      - {q: "Cường độ tự nhiên của âm giai dài là gì?", o: ["Lớn dần khi xuống", "Lớn dần khi lên, nhỏ dần khi xuống", "Bằng nhau tuyệt đối mọi lúc"], a: 1, why: "Đó là đường nét quen thuộc, trừ khi bản nhạc yêu cầu khác."}
+    test: {say: "Sol trưởng bốn quãng tám, hai tay.", drill: {gen: scalePlay, params: {level: 6, key: G, hand: B, octaves: 4, tempo: 62}, n: 1}, pass: 80, real: true}
+    sum: ["Ngón cũ, đường dài hơn.", "Nghiêng từ hông.", "Đếm nốt chủ."]
+  - id: L6M1-4
+    title: ["Tốc độ và độ nhẹ", "Speed and lightness"]
+    min: 15
+    pre: [L6M1-3, L4M1-4]
+    comps: [scales, technique, fingers]
+    learn: ["Chơi nhanh bằng cách giảm lực và độ cao ngón", "Tập theo cụm ngắn rồi nối cụm"]
+    why: "Ở tốc độ cao, sức mạnh trở thành vật cản. Học nhẹ đi là bước để nhanh hơn mà không đau."
+    know: "Bạn cần chạy đều bốn quãng tám ở tempo vừa."
+    recall: {q: "Khi nào nên tăng tempo?", o: ["Khi thấy chán", "Khi chơi đều và thả lỏng vài lần liền"], a: 1, why: "Độ chắc đi trước tốc độ.", from: L4M1-4}
+    idea: |
+      Viên đá ném thia lia chỉ **chạm** mặt nước. Nếu nó lún xuống, nó dừng lại. Ngón tay ở tốc độ cao cũng chỉ chạm đủ để phím xuống, rồi đi tiếp.
+    theory: |
+      **Ba thứ cần giảm:**
+
+      - độ cao nhấc ngón
+      - lực sau khi phím đã chạm đáy
+      - số lần "ra lệnh": một cử chỉ cho cả nhóm
+
+      **Tập theo cụm:**
+
+      1. Chơi 4 nốt nhanh, dừng ở nốt thứ 5. Thả lỏng hoàn toàn.
+      2. Nhóm kế. Rồi 8 nốt + 1.
+      3. Nối các nhóm.
+
+      Tập cụm mỗi ngày **vài phút**, xen với chơi chậm.
+
+      Nếu cẳng tay nóng lên hoặc mỏi, **dừng**. Nếu đau nhói hay tê, nghỉ hẳn và hỏi người có chuyên môn.
+    see: {cap: "Cụm bốn nốt rồi nghỉ trên nốt dài.", score: {rh: "C4:s@1 D4@2 E4@3 F4@1 G4:q.@2 r:e r:q | G4:s@2 A4@3 B4@4 C5@5 B4:q.@4 r:e r:q"}}
+    hear: {cap: "Từng cụm, rồi nối liền.", score: {tempo: 84, rh: "C4:s D4 E4 F4 G4:q. r:e r:q | C4:s D4 E4 F4 G4 A4 B4 C5 B4 A4 G4 F4 E4 D4 C4 r"}}
+    guide:
+      - {say: "Cụm bốn nốt. Thả lỏng trên nốt dài.", play: {tempo: 60, rh: "C4:s@1 D4@2 E4@3 F4@1 G4:q.@2 r:e r:q | G4:s@2 F4@1 E4@3 D4@2 C4:q.@1 r:e r:q"}}
+      - {say: "Tám nốt.", play: {tempo: 58, rh: "C4:s@1 D4@2 E4@3 F4@1 G4@2 A4@3 B4@4 C5@5 r:h | C5:s@5 B4@4 A4@3 G4@2 F4@1 E4@3 D4@2 C4@1 r:h"}}
+    solo:
+      - {say: "Nối lên và xuống.", play: {tempo: 60, rh: "C4:s@1 D4@2 E4@3 F4@1 G4@2 A4@3 B4@4 C5@5 B4@4 A4@3 G4@2 F4@1 E4@3 D4@2 C4:e@1"}}
+    mistakes:
+      - ["Chỉ tập nhanh.", "Xen một lần chậm sau mỗi hai lần nhanh."]
+      - ["Nín thở khi chạy.", "Thở ra suốt đoạn chạy."]
+    quiz:
+      - {q: "Để nhanh hơn, ngón nên thế nào?", o: ["Nhấc cao hơn", "Ấn sâu hơn", "Gần phím hơn"], a: 2, why: "Đường đi ngắn hơn thì nhanh hơn."}
+      - {q: "Nốt dài sau mỗi cụm dùng để làm gì?", o: ["Thả lỏng", "Chơi to hơn"], a: 0, why: "Cơ cần học buông ngay sau khi chạy."}
+      - {q: "Khi thấy đau nhói nên làm gì?", o: ["Tập tiếp cho quen", "Nghỉ và hỏi người có chuyên môn", "Chơi to hơn"], a: 1, why: "Đau không phải là dấu hiệu tiến bộ."}
+    test: {say: "Một quãng tám móc kép ở 72 BPM.", play: {tempo: 72, rh: "C4:s@1 D4@2 E4@3 F4@1 G4@2 A4@3 B4@4 C5@5 B4@4 A4@3 G4@2 F4@1 E4@3 D4@2 C4:e@1"}, pass: 82, real: true}
+    sum: ["Chạm rồi đi.", "Cụm ngắn, thả lỏng, nối lại.", "Đau thì dừng."]
+L6M2:
+  - id: L6M2-1
+    title: ["Dáng tay và khung tay", "Hand frame"]
+    min: 14
+    pre: [L5M2-4, L4M7-1]
+    comps: [technique]
+    learn: ["Giữ khung quãng tám mà không siết tay", "Biết cách tập quãng tám trong thời gian ngắn"]
+    why: "Quãng tám cho âm thanh đầy và vang. Đây cũng là kỹ thuật dễ gây mỏi nhất nếu học sai."
+    know: "Bạn cần nhận ra dấu hiệu quá tải và chơi được nền quãng tám rời."
+    recall: {q: "Dấu hiệu nào cho biết phải dừng tập ngay?", o: ["Hơi mỏi sau một giờ", "Đau nhói hoặc tê"], a: 1, why: "Hai dấu hiệu này cần nghỉ và xem lại.", from: L5M2-4}
+    idea: |
+      Cầm một quả bóng nhẹ bằng cả bàn tay. Bạn có một **khung** đủ để giữ bóng mà không bóp. Quãng tám cũng vậy: khung có hình, nhưng bên trong mềm.
+    theory: |
+      **Khung tay:**
+
+      - Ngón 1 và 5 chạm phím, vòm bàn tay vẫn còn.
+      - Ngón 2, 3, 4 thả hơi cong, **không** duỗi cứng lên trời.
+      - Lực đến từ cẳng tay rơi xuống, không từ ngón bấu.
+
+      **Mở rồi buông:** tay mở ra ngay trước khi chơi, và **khép nhẹ lại** ngay sau đó. Không giữ tay căng giữa các quãng tám.
+
+      **Giới hạn:** mỗi lần tập quãng tám 1 tới 2 phút, rồi làm việc khác.
+
+      Nếu tay bạn chưa với tới quãng tám thoải mái, chơi phiên bản **rời** ở phần tự làm. Bài 4 của học phần nói kỹ hơn.
+    see: {cap: "Ngón 1 và 5 cách nhau một quãng tám.", score: {rh: "[C4 C5]:h@1,5 r | [D4 D5]:h@1,5 r", lh: "r:w | r:w"}}
+    hear: {cap: "Từng quãng tám, có khoảng nghỉ để buông.", score: {tempo: 72, rh: "[C4 C5]:h r | [D4 D5]:h r | [E4 E5]:h r | [C4 C5]:w"}}
+    guide:
+      - {say: "Chơi, rồi khép nhẹ tay trong khoảng nghỉ.", play: {tempo: 60, rh: "[C4 C5]:q@1,5 r:q r:h | [D4 D5]:q@1,5 r:q r:h | [E4 E5]:q@1,5 r:q r:h"}}
+      - {say: "Tay trái.", play: {tempo: 60, lh: "[C2 C3]:q@5,1 r:q r:h | [D2 D3]:q@5,1 r:q r:h | [E2 E3]:q@5,1 r:q r:h"}}
+    solo:
+      - {say: "Phiên bản rời, an toàn cho mọi cỡ tay.", play: {tempo: 58, rh: "C4:e@1 C5@5 D4@1 D5@5 E4@1 E5@5 D4@1 D5@5 | C4@1 C5@5 B3@1 B4@5 C4:h@1"}}
+      - {say: "Kiểm tra độ thả lỏng.", do: ["Cổ tay vẫn lắc nhẹ được khi tay đang ở trên quãng tám", "Ngón 2, 3, 4 không duỗi cứng", "Tôi dừng sau hai phút"]}
+    mistakes:
+      - ["Giữ bàn tay mở căng giữa các nốt.", "Khép tay lại mỗi khi rời phím."]
+      - ["Ngón 5 bị gãy khớp.", "Giảm lực, dồn hướng rơi về phía ngón 5."]
+    quiz:
+      - {q: "Lực của quãng tám nên đến từ đâu?", o: ["Cẳng tay rơi xuống", "Ngón cái bấu", "Vai gồng"], a: 0, why: "Trọng lượng cho tiếng đầy mà ít căng."}
+      - {q: "Giữa hai quãng tám nên làm gì?", o: ["Giữ tay thật căng", "Nhấc vai", "Khép nhẹ tay lại"], a: 2, why: "Cơ cần được nghỉ giữa mỗi lần mở."}
+      - {q: "Nên tập quãng tám liên tục bao lâu mỗi lần?", o: ["30 phút", "1 tới 2 phút", "Một giờ"], a: 1, why: "Nhiều lần ngắn an toàn hơn."}
+    test: {say: "Phiên bản rời ở 69 BPM.", play: {tempo: 69, rh: "C4:e@1 C5@5 D4@1 D5@5 E4@1 E5@5 D4@1 D5@5 | C4@1 C5@5 B3@1 B4@5 C4:h@1"}, pass: 80, real: true}
+    sum: ["Khung có hình, bên trong mềm.", "Mở rồi buông.", "Tập từng đợt ngắn."]
+  - id: L6M2-2
+    title: ["Cổ tay đàn hồi", "Elastic wrist"]
+    min: 14
+    pre: [L6M2-1]
+    comps: [technique, timing]
+    learn: ["Chơi quãng tám lặp và đi bậc bằng cổ tay nảy", "Gom nhiều quãng tám vào một cử chỉ"]
+    why: "Nếu mỗi quãng tám là một cú đập riêng, bạn mệt sau bốn ô. Một cử chỉ cho bốn nốt thì nhẹ hơn nhiều."
+    know: "Bạn cần giữ được khung tay mềm."
+    recall: {q: "Ngón 2, 3, 4 nên thế nào khi chơi quãng tám?", o: ["Duỗi cứng", "Cong và thả lỏng"], a: 1, why: "Duỗi cứng làm cả bàn tay siết lại.", from: L6M2-1}
+    idea: |
+      Đập bóng rổ: bạn đẩy xuống **một lần**, quả bóng tự nảy lên. Bạn không kéo bóng lên. Cổ tay chơi quãng tám lặp cũng nhận độ nảy từ chính phím đàn.
+    theory: |
+      **Nảy theo nhóm:** nốt đầu là cú rơi của cẳng tay. Ba nốt sau là các cú nảy **nhỏ dần** của cổ tay.
+
+      Cổ tay hơi thấp ở nốt đầu, đi lên dần qua nhóm, rồi rơi lại.
+
+      **Đi bậc:** di chuyển sát phím. Với phím đen, đưa tay vào trong một chút thay vì nhấc cao. Ngón **4** có thể thay ngón 5 trên phím đen nếu tay bạn đủ rộng.
+
+      Bắt đầu ở **mp**. Tiếng to sẽ tới sau từ trọng lượng, không từ tốc độ đập.
+    see: {cap: "Một cú rơi cho bốn nốt.", score: {rh: "[C4 C5]:q@1,5 [C4 C5]@1,5 [C4 C5]@1,5 [C4 C5]@1,5"}}
+    hear: {cap: "Lặp, rồi đi bậc.", score: {tempo: 92, rh: "[C4 C5]:q [C4 C5] [C4 C5] [C4 C5] | [C4 C5]:q@1,5 [D4 D5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [B3 B4]@1,5 [C4 C5]:h@1,5"}}
+    guide:
+      - {say: "Bốn lần nảy, rồi nghỉ.", play: {tempo: 66, rh: "[C4 C5]:q@1,5 [C4 C5]@1,5 [C4 C5]@1,5 [C4 C5]@1,5 | [C4 C5]:q@1,5 r r:h"}}
+      - {say: "Đi bậc, tay phải.", play: {tempo: 58, rh: "[C4 C5]:q@1,5 [D4 D5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [B3 B4]@1,5 [C4 C5]:h@1,5"}}
+    solo:
+      - {say: "Đi bậc, tay trái.", play: {tempo: 58, lh: "[C2 C3]:q@5,1 [D2 D3]@5,1 [E2 E3]@5,1 [D2 D3]@5,1 | [C2 C3]@5,1 [B1 B2]@5,1 [C2 C3]:h@5,1"}}
+    mistakes:
+      - ["Mỗi quãng tám một cú đập từ vai.", "Nghĩ: rơi, nảy, nảy, nảy."]
+      - ["Nhấc tay cao giữa các nốt đi bậc.", "Trượt ngang, sát mặt phím."]
+    quiz:
+      - {q: "Trong nhóm bốn, nốt nào nhận cú rơi chính?", o: ["Nốt đầu", "Nốt thứ ba", "Nốt cuối"], a: 0, why: "Các nốt sau đi theo độ nảy."}
+      - {q: "Khi gặp phím đen nên làm gì?", o: ["Nhấc tay cao", "Xoay vai", "Đưa tay vào trong một chút"], a: 2, why: "Ngón 5 và 1 tới phím đen dễ hơn."}
+      - {q: "Nên bắt đầu tập ở cường độ nào?", o: ["ff", "mp", "fff"], a: 1, why: "Nhẹ trước để cổ tay học nảy."}
+    test: {say: "Đi bậc ở 72 BPM.", play: {tempo: 72, rh: "[C4 C5]:q@1,5 [D4 D5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [B3 B4]@1,5 [C4 C5]:h@1,5"}, pass: 80, real: true}
+    sum: ["Rơi một lần, nảy ba lần.", "Đi sát phím.", "Nhẹ trước, to sau."]
+  - id: L6M2-3
+    title: ["Quãng tám legato", "Legato octaves"]
+    min: 15
+    pre: [L6M2-2, L4M6-2]
+    comps: [technique, expression]
+    learn: ["Tạo cảm giác nối liền khi chơi giai điệu quãng tám", "Dùng pedal và ngón 4-5 đúng chỗ"]
+    why: "Điệp khúc ballad và giai điệu lãng mạn thường ở dạng quãng tám. Nếu từng nốt rời nhau, giai điệu mất hơi thở."
+    know: "Bạn cần đi bậc bằng quãng tám và đổi pedal trễ."
+    recall: {q: "Pedal trễ đổi vào lúc nào?", o: ["Ngay sau khi nốt mới vang", "Trước nốt mới"], a: 0, why: "Nhờ vậy không có khoảng trống.", from: L4M6-2}
+    idea: |
+      Một dàn hợp xướng dài hơi không thở cùng lúc: người này thở thì người kia giữ. Giai điệu quãng tám cũng chia việc: **ngón ngoài nối**, ngón cái nhẹ nhàng nhảy theo, và pedal lo phần còn lại.
+    theory: |
+      **Ba lớp của legato quãng tám:**
+
+      1. **Giọng trên** nối nhiều nhất có thể. Tay rộng dùng **5-4-5** hoặc **4-5**. Tay vừa cứ dùng 5.
+      2. **Ngón cái** nhẹ hơn và rời phím sớm hơn một chút.
+      3. **Pedal** đổi theo hòa âm, che các khe hở.
+
+      Cử chỉ ngang, liền, như vẽ một đường. Nghe **nốt trên** và hát theo nó.
+
+      Cân bằng: nốt trên khoảng **mf**, nốt dưới **mp**.
+    see: {cap: "Giai điệu quãng tám.", score: {rh: "[E4 E5]:q@1,5 [E4 E5]@1,5 [F4 F5]@1,5 [G4 G5]@1,5 | [G4 G5]@1,5 [F4 F5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [C4 C5]@1,5 [D4 D5]@1,5 [E4 E5]@1,5 | [D4 D5]:h@1,5 [D4 D5]@1,5"}}
+    hear: {cap: "Giai điệu quãng tám với nền thưa.", score: {tempo: 80, rh: "[E4 E5]:q@1,5 [E4 E5]@1,5 [F4 F5]@1,5 [G4 G5]@1,5 | [G4 G5]@1,5 [F4 F5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [C4 C5]@1,5 [D4 D5]@1,5 [E4 E5]@1,5 | [D4 D5]:h@1,5 [D4 D5]@1,5", lh: "C3:h@5 G3@1 | G2:h@5 B2@3 | C3:h@5 G3@1 | G2:w@5"}}
+    guide:
+      - {say: "Chỉ giọng trên, ngón 5 và 4, thật liền.", play: {tempo: 66, rh: "E5:q@4 E5@5 F5@4 G5@5 | G5@5 F5@4 E5@5 D5@4 | C5@5 C5@4 D5@5 E5@4 | D5:h@5 D5@4"}}
+      - {say: "Thêm ngón cái, vẫn nghe giọng trên.", play: {tempo: 58, rh: "[E4 E5]:q@1,5 [E4 E5]@1,5 [F4 F5]@1,5 [G4 G5]@1,5 | [G4 G5]@1,5 [F4 F5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [C4 C5]@1,5 [D4 D5]@1,5 [E4 E5]@1,5 | [D4 D5]:h@1,5 [D4 D5]@1,5"}}
+    solo:
+      - {say: "Với tay trái và pedal.", play: {tempo: 60, rh: "[E4 E5]:q@1,5 [E4 E5]@1,5 [F4 F5]@1,5 [G4 G5]@1,5 | [G4 G5]@1,5 [F4 F5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [C4 C5]@1,5 [D4 D5]@1,5 [E4 E5]@1,5 | [D4 D5]:h@1,5 [D4 D5]@1,5", lh: "C3:h@5 G3@1 | G2:h@5 B2@3 | C3:h@5 G3@1 | G2:w@5"}}
+    mistakes:
+      - ["Ngón cái to bằng giọng trên.", "Chơi riêng ngón cái ở pp để nhớ cảm giác."]
+      - ["Giữ một pedal cho cả câu.", "Đổi khi hòa âm đổi, hoặc khi giai điệu bị nhòe."]
+    quiz:
+      - {q: "Giọng nào cần nối nhất?", o: ["Giọng dưới", "Cả hai bằng nhau", "Giọng trên"], a: 2, why: "Tai nghe giọng trên như giai điệu."}
+      - {q: "Ngón cái nên chơi thế nào?", o: ["Nhẹ hơn", "Mạnh hơn", "Giữ lâu hơn"], a: 0, why: "Nó chỉ làm dày màu."}
+      - {q: "Tay không đủ rộng cho 4-5 thì sao?", o: ["Cố căng ra", "Dùng ngón 5 và nhờ pedal", "Bỏ giai điệu"], a: 1, why: "Cách đó an toàn và vẫn nghe liền."}
+    test: {say: "Giai điệu với nền ở 69 BPM.", play: {tempo: 69, rh: "[E4 E5]:q@1,5 [E4 E5]@1,5 [F4 F5]@1,5 [G4 G5]@1,5 | [G4 G5]@1,5 [F4 F5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [C4 C5]@1,5 [D4 D5]@1,5 [E4 E5]@1,5 | [D4 D5]:h@1,5 [D4 D5]@1,5", lh: "C3:h@5 G3@1 | G2:h@5 B2@3 | C3:h@5 G3@1 | G2:w@5"}, pass: 78, real: true}
+    sum: ["Giọng trên nối, ngón cái nhẹ.", "Pedal theo hòa âm.", "Hát theo nốt trên."]
+  - id: L6M2-4
+    title: ["Giới hạn an toàn của bàn tay nhỏ", "Small hands safely"]
+    min: 13
+    pre: [L6M2-3, L5M3-4]
+    comps: [technique, chords]
+    learn: ["Đo tầm với thoải mái của mình", "Sửa chỗ quá rộng mà vẫn giữ âm nhạc"]
+    why: "Nhiều tác phẩm được viết bởi người có tay lớn. Sửa cho vừa tay là kỹ năng nghề nghiệp, không phải gian lận."
+    know: "Bạn cần biết bỏ bớt nốt trong hợp âm mở rộng."
+    recall: {q: "Trong hợp âm dày, nốt nào thường bỏ trước?", o: ["Nốt 5", "Nốt 3", "Nốt 7"], a: 0, why: "Nốt 5 ít đóng góp vào màu.", from: L5M3-4}
+    idea: |
+      Người may đồ không kéo dài chân khách cho vừa quần. Họ **sửa quần**. Bản nhạc là bộ quần áo, bàn tay bạn là cơ thể. Sửa bản nhạc.
+    theory: |
+      **Đo tầm với:** đặt tay trên phím, mở tới mức **còn lắc cổ tay được**. Đó là tầm với **thoải mái**. Mức tối đa không dùng để luyện tập.
+
+      **Sáu cách sửa:**
+
+      1. **Rải** từ dưới lên, nốt giai điệu rơi đúng phách
+      2. **Bỏ** nốt trong bị trùng
+      3. Cho **tay kia** lấy một nốt
+      4. Chơi nốt bass sớm, giữ bằng pedal
+      5. Đổi quãng tám đặc thành quãng tám **rời**
+      6. Chỉ giữ **giọng ngoài**
+    see: {cap: "Hợp âm rộng, rồi bản chia lại cho hai tay.", score: {rh: "[E4 G4 C5 E5]:h@1,2,4,5 [C5 E5]@3,5", lh: "C3:h@5 [C3 E3 G3]@5,3,1"}}
+    hear: {cap: "Quãng tám đặc, rồi quãng tám rời.", score: {tempo: 76, rh: "[C4 C5]:h [D4 D5] | C4:e C5 C4 C5 D4 D5 D4 D5 | C4:w"}}
+    guide:
+      - {say: "Quãng tám rời thay cho quãng tám đặc.", play: {tempo: 63, lh: "C2:e@5 C3@1 C2@5 C3@1 G2@5 G3@1 G2@5 G3@1 | A2@5 A3@1 A2@5 A3@1 C2:h@5"}}
+      - {say: "Đo tay của bạn.", do: ["Tôi biết quãng rộng nhất mà cổ tay còn lắc được", "Tôi đo riêng từng tay", "Tôi ghi con số đó lại"]}
+    solo:
+      - {say: "Sửa một chỗ trong bài bạn đang học.", do: ["Tôi tìm một chỗ quá rộng", "Tôi thử ít nhất hai cách sửa", "Tôi ghi cách đã chọn lên bản nhạc"]}
+    mistakes:
+      - ["Tập kéo giãn để tay dài ra.", "Kéo giãn mạnh dễ gây chấn thương. Chọn cách sửa."]
+      - ["Rải hợp âm làm giai điệu trễ.", "Bắt đầu rải sớm hơn để nốt trên rơi đúng phách."]
+    quiz:
+      - {q: "Tầm với nên dùng khi tập là gì?", o: ["Mức tối đa", "Mức cổ tay còn lắc được", "Mức của người khác"], a: 1, why: "Còn mềm nghĩa là còn an toàn."}
+      - {q: "Khi rải hợp âm, nốt nào cần đúng phách?", o: ["Nốt trong", "Nốt nào cũng được", "Nốt giai điệu"], a: 2, why: "Người nghe theo giai điệu."}
+      - {q: "Sửa bản nhạc cho vừa tay là gì?", o: ["Kỹ năng bình thường của người chơi đàn", "Gian lận"], a: 0, why: "Nghệ sĩ chuyên nghiệp cũng làm vậy."}
+    test: {say: "Kiểm tra cách sửa.", do: ["Chỗ đã sửa chơi được năm lần mà tay không căng", "Giai điệu và bass vẫn còn", "Tôi biết tầm với thoải mái của mình"], pass: 65, real: true}
+    sum: ["Sửa nhạc, không ép tay.", "Giữ giai điệu và bass.", "Còn lắc được cổ tay là còn an toàn."]
+L6M3:
+  - id: L6M3-1
+    title: ["Quãng ba đôi", "Double thirds"]
+    min: 16
+    pre: [L6M2-4, L4M5-1]
+    comps: [technique, fingers]
+    learn: ["Chơi quãng ba đôi trong thế năm ngón và trong âm giai", "Hai nốt vang cùng lúc, nốt trên rõ hơn"]
+    why: "Quãng ba đôi là hai người hát song ca trong một bàn tay. Nó xuất hiện từ Czerny tới Chopin và nhạc pop."
+    know: "Bạn cần làm nổi được nốt trên trong hợp âm."
+    recall: {q: "Muốn nốt trên nổi lên thì làm gì?", o: ["Đánh mạnh cả bàn tay", "Dồn trọng lượng về phía ngón đó"], a: 1, why: "Nghiêng nhẹ tay về phía nốt cần nổi.", from: L4M5-1}
+    idea: |
+      Hai người đi xe đạp đôi phải đạp **cùng lúc**. Nếu một người đạp sớm, xe lắc. Hai ngón của quãng ba là hai người đó. Trước khi nghĩ tới nhanh, hãy nghĩ tới cùng lúc.
+    theory: |
+      **Thế năm ngón, tay phải:** 1-3, 2-4, 3-5.
+      **Tay trái:** 5-3, 4-2, 3-1.
+
+      **Âm giai quãng ba (Đô trưởng, một bộ ngón phổ biến):** 1-3, 2-4, 3-5, rồi lặp 1-3, 2-4, 3-5.
+
+      Chỗ nối 3-5 sang 1-3: ngón **3 hoặc 5 giữ lâu hơn** một chút để tạo cảm giác liền.
+
+      **Ba bước tập:**
+
+      1. Chỉ giọng trên, **đúng ngón sẽ dùng**
+      2. Chỉ giọng dưới, đúng ngón
+      3. Ghép, giọng trên mf, giọng dưới p
+    see: {cap: "Năm ngón, ba cặp.", score: {rh: "[C4 E4]:q@1,3 [D4 F4]@2,4 [E4 G4]@3,5 [D4 F4]@2,4 | [C4 E4]:h@1,3 [C4 E4]@1,3"}}
+    hear: {cap: "Câu song ca quãng ba.", score: {tempo: 84, rh: "[E4 G4]:q@3,5 [D4 F4]@2,4 [C4 E4]:h@1,3 | [D4 F4]:q@2,4 [E4 G4]@3,5 [D4 F4]:h@2,4 | [E4 G4]:q@3,5 [D4 F4]@2,4 [C4 E4]@1,3 [B3 D4]@1,2 | [C4 E4]:w@1,3", lh: "C3:w@5 | G2:w@5 | A2:h@4 G2@5 | C3:w@2"}}
+    guide:
+      - {say: "Tay phải, rơi cùng lúc.", play: {tempo: 58, rh: "[C4 E4]:q@1,3 [D4 F4]@2,4 [E4 G4]@3,5 [D4 F4]@2,4 | [C4 E4]:h@1,3 [C4 E4]@1,3"}}
+      - {say: "Tay trái.", play: {tempo: 54, lh: "[C3 E3]:q@5,3 [D3 F3]@4,2 [E3 G3]@3,1 [D3 F3]@4,2 | [C3 E3]:h@5,3 [C3 E3]@5,3"}}
+    solo:
+      - {say: "Sáu bậc lên và xuống.", play: {tempo: 54, rh: "[C4 E4]:q@1,3 [D4 F4]@2,4 [E4 G4]@3,5 [F4 A4]@1,3 | [G4 B4]@2,4 [A4 C5]@3,5 [G4 B4]@2,4 [F4 A4]@1,3 | [E4 G4]@3,5 [D4 F4]@2,4 [C4 E4]:h@1,3"}}
+      - {say: "Câu song ca.", play: {tempo: 60, rh: "[E4 G4]:q@3,5 [D4 F4]@2,4 [C4 E4]:h@1,3 | [D4 F4]:q@2,4 [E4 G4]@3,5 [D4 F4]:h@2,4 | [E4 G4]:q@3,5 [D4 F4]@2,4 [C4 E4]@1,3 [B3 D4]@1,2 | [C4 E4]:w@1,3", lh: "C3:w@5 | G2:w@5 | A2:h@4 G2@5 | C3:w@2"}}
+    mistakes:
+      - ["Hai nốt lệch nhau.", "Chơi rời từng cặp, chậm, nghe xem có phải một tiếng không."]
+      - ["Cổ tay cứng để ép cho đều.", "Giảm âm lượng cho tới khi cổ tay mềm lại."]
+    quiz:
+      - {q: "Ba cặp ngón của tay phải trong thế năm ngón?", o: ["1-2, 3-4, 4-5", "1-3, 2-4, 3-5", "1-5, 2-4, 3-3"], a: 1, why: "Mỗi cặp cách nhau một ngón."}
+      - {q: "Nên nghe rõ giọng nào hơn?", o: ["Giọng trên", "Giọng dưới"], a: 0, why: "Thông thường giọng trên là giai điệu."}
+      - {q: "Khi hai nốt bị lệch nên làm gì?", o: ["Tăng tốc", "Đạp pedal", "Chơi chậm từng cặp"], a: 2, why: "Cần sửa từ sự cùng lúc."}
+    test: {say: "Câu song ca ở 72 BPM.", play: {tempo: 72, rh: "[E4 G4]:q@3,5 [D4 F4]@2,4 [C4 E4]:h@1,3 | [D4 F4]:q@2,4 [E4 G4]@3,5 [D4 F4]:h@2,4 | [E4 G4]:q@3,5 [D4 F4]@2,4 [C4 E4]@1,3 [B3 D4]@1,2 | [C4 E4]:w@1,3", lh: "C3:w@5 | G2:w@5 | A2:h@4 G2@5 | C3:w@2"}, pass: 80, real: true}
+    sum: ["Cùng lúc trước, nhanh sau.", "1-3, 2-4, 3-5.", "Giọng trên rõ hơn."]
+  - id: L6M3-2
+    title: ["Quãng sáu đôi", "Double sixths"]
+    min: 15
+    pre: [L6M3-1]
+    comps: [technique, expression]
+    learn: ["Chơi giai điệu quãng sáu với giọng trên nối liền", "Thấy quãng sáu là quãng ba lật ngược"]
+    why: "Quãng sáu ấm và mở hơn quãng ba. Nó là màu quen thuộc của nocturne và ballad."
+    know: "Bạn cần chơi cân bằng hai giọng ở quãng ba."
+    recall: {q: "Bước đầu khi tập quãng ba đôi là gì?", o: ["Chơi riêng giọng trên với đúng ngón sẽ dùng", "Chơi nhanh cả hai giọng"], a: 0, why: "Giọng trên quyết định đường nét.", from: L6M3-1}
+    idea: |
+      Lật quãng ba Đô–Mi: đưa Đô lên một quãng tám, bạn có **Mi–Đô**, một quãng sáu. Cùng hai người hát, nhưng người thấp và người cao **đổi chỗ**. Khoảng giữa họ rộng ra nên nghe thoáng hơn.
+    theory: |
+      **Quãng ba + quãng sáu = quãng tám.** Trưởng lật thành thứ, thứ lật thành trưởng.
+
+      **Ngón:** giọng trên đi bằng **3-4-5**. Ngón cái (đôi khi ngón 2) **trượt** ở dưới.
+
+      Hai ngón cái liên tiếp không nối được, và không cần nối. Giọng trên nối là đủ.
+
+      Cổ tay quay nhẹ về phía ngón 5. Tay không mở hết mức giữa các nốt.
+    see: {cap: "Quãng sáu đi bậc.", score: {rh: "[E4 C5]:q@1,5 [D4 B4]@1,4 [C4 A4]@1,3 [D4 B4]@1,4 | [E4 C5]:h@1,5 [E4 C5]@1,5"}}
+    hear: {cap: "Câu quãng sáu với bass.", score: {tempo: 76, rh: "[E4 C5]:q@1,5 [D4 B4]@1,4 [C4 A4]:h@1,3 | [C4 A4]:q@1,3 [D4 B4]@1,4 [E4 C5]:h@1,5 | [F4 D5]:q@1,5 [E4 C5]@1,4 [D4 B4]@1,4 [C4 A4]@1,3 | [E4 C5]:w@1,5", lh: "C3:h@5 F3@2 | F3:h@2 C3@5 | D3:h@4 G3@1 | C3:w@5"}}
+    guide:
+      - {say: "Chỉ giọng trên, thật liền.", play: {tempo: 63, rh: "C5:q@5 B4@4 A4@3 B4@4 | C5:h@5 C5@5"}}
+      - {say: "Thêm ngón cái.", play: {tempo: 56, rh: "[E4 C5]:q@1,5 [D4 B4]@1,4 [C4 A4]@1,3 [D4 B4]@1,4 | [E4 C5]:h@1,5 [E4 C5]@1,5"}}
+    solo:
+      - {say: "Cả câu.", play: {tempo: 56, rh: "[E4 C5]:q@1,5 [D4 B4]@1,4 [C4 A4]:h@1,3 | [C4 A4]:q@1,3 [D4 B4]@1,4 [E4 C5]:h@1,5 | [F4 D5]:q@1,5 [E4 C5]@1,4 [D4 B4]@1,4 [C4 A4]@1,3 | [E4 C5]:w@1,5", lh: "C3:h@5 F3@2 | F3:h@2 C3@5 | D3:h@4 G3@1 | C3:w@5"}}
+    mistakes:
+      - ["Cố nối cả hai giọng.", "Nối giọng trên, cho ngón cái trượt nhẹ."]
+      - ["Ngón cái đập mạnh vì phải nhảy.", "Giữ ngón cái sát phím, di chuyển ngang."]
+    quiz:
+      - {q: "Lật quãng ba trưởng được quãng gì?", o: ["Sáu trưởng", "Năm đúng", "Sáu thứ"], a: 2, why: "Trưởng lật thành thứ."}
+      - {q: "Giọng nào cần nối liền?", o: ["Giọng trên", "Giọng dưới"], a: 0, why: "Ngón cái không thể tự nối với chính nó."}
+      - {q: "Màu của quãng sáu so với quãng ba?", o: ["Chói hơn", "Mở và ấm hơn", "Nghịch hơn"], a: 1, why: "Khoảng cách rộng hơn nên thoáng hơn."}
+    test: {say: "Cả câu ở 66 BPM.", play: {tempo: 66, rh: "[E4 C5]:q@1,5 [D4 B4]@1,4 [C4 A4]:h@1,3 | [C4 A4]:q@1,3 [D4 B4]@1,4 [E4 C5]:h@1,5 | [F4 D5]:q@1,5 [E4 C5]@1,4 [D4 B4]@1,4 [C4 A4]@1,3 | [E4 C5]:w@1,5", lh: "C3:h@5 F3@2 | F3:h@2 C3@5 | D3:h@4 G3@1 | C3:w@5"}, pass: 79, real: true}
+    sum: ["Sáu là ba lật ngược.", "Giọng trên nối, ngón cái trượt.", "Không giữ tay căng."]
+  - id: L6M3-3
+    title: ["Ngón thay thế", "Finger substitution"]
+    min: 14
+    pre: [L6M3-2]
+    comps: [fingers, technique]
+    learn: ["Đổi ngón trên một phím đang giữ mà không đánh lại", "Chọn đúng chỗ cần đổi ngón"]
+    why: "Khi pedal làm nhòe, ngón thay thế là cách giữ legato. Nó rất cần trong Bach và trong các bè giữa."
+    know: "Bạn cần nối được giọng trên khi chơi hai nốt cùng lúc."
+    recall: {q: "Khi chơi quãng sáu, ngón cái làm gì?", o: ["Trượt nhẹ sát phím", "Nhảy cao"], a: 0, why: "Giọng trên lo phần nối.", from: L6M3-2}
+    idea: |
+      Hai người khiêng một cái bàn. Người thứ ba tới, **nắm vào trước**, rồi một người mới buông tay. Cái bàn không hề chạm đất. Nốt nhạc là cái bàn.
+    theory: |
+      **Ba bước:** nhấn bằng ngón A, đặt ngón B lên **cùng phím**, rồi rút ngón A.
+
+      Ký hiệu thường gặp: **5-4** hoặc **1-2** nối bằng gạch ngang trên một nốt.
+
+      **Dùng khi:**
+
+      - câu phải liền mà hết ngón
+      - không thể dùng pedal
+      - một giọng giữ trong khi giọng kia đi
+
+      **Không cần khi** có thể chọn bộ ngón khác đơn giản hơn. Đổi ngón tốn thời gian, nên chỉ dùng ở nốt đủ dài.
+
+      Trong ví dụ, hai nốt nối bằng dấu luyến: nốt thứ hai **không đánh lại**, chỉ đổi ngón.
+    see: {cap: "Sol giữ: ngón 5 đổi sang ngón 3.", score: {rh: "C4:q@1 E4@3 G4@5~ G4@3 | A4@4 B4@5 C5:h@5"}}
+    hear: {cap: "Một đường liền qua chín bậc mà không nhấc tay.", score: {tempo: 76, rh: "C4:q E4 G4~ G4 | A4 B4 C5~ C5 | D5:w"}}
+    guide:
+      - {say: "Giữ Sol, đổi 5 sang 3 trong im lặng, rồi đi tiếp.", play: {tempo: 58, rh: "C4:q@1 E4@3 G4@5~ G4@3 | A4@4 B4@5 A4:h@4"}}
+      - {say: "Tập im lặng ở mọi nốt.", do: ["Giữ một phím, đổi 1-2-3-4-5 rồi ngược lại", "Phím không hề nảy lên", "Không nghe tiếng đánh lại"]}
+    solo:
+      - {say: "Hai lần đổi trong một câu.", play: {tempo: 58, rh: "C4:q@1 E4@3 G4@5~ G4@2 | A4@3 B4@4 C5@5~ C5@3 | D5@4 E5@5 D5:h@4"}}
+    mistakes:
+      - ["Nốt bị đánh lại khi đổi.", "Ngón mới phải chạm **trước** khi ngón cũ rời."]
+      - ["Đổi ngón ở khắp nơi.", "Tìm bộ ngón đơn giản trước."]
+    quiz:
+      - {q: "Thứ tự đúng khi đổi ngón là gì?", o: ["Nhấc ngón cũ rồi đặt ngón mới", "Đặt ngón mới rồi rút ngón cũ", "Đạp pedal"], a: 1, why: "Phím luôn có người giữ."}
+      - {q: "Nên đổi ngón trên nốt nào?", o: ["Nốt đủ dài", "Nốt móc kép"], a: 0, why: "Cần thời gian để đổi êm."}
+      - {q: "Ngón thay thế đặc biệt hữu ích khi nào?", o: ["Khi chơi staccato", "Khi chơi một nốt", "Khi không thể dùng pedal"], a: 2, why: "Legato phải đến từ ngón."}
+    test: {say: "Câu hai lần đổi ở 66 BPM.", play: {tempo: 66, rh: "C4:q@1 E4@3 G4@5~ G4@2 | A4@3 B4@4 C5@5~ C5@3 | D5@4 E5@5 D5:h@4"}, pass: 80, real: true}
+    sum: ["Đặt trước, rút sau.", "Dùng khi pedal không giúp được.", "Chỉ đổi trên nốt đủ dài."]
