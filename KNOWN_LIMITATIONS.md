@@ -1,7 +1,7 @@
 # Giới hạn đã biết
 
 **Nội dung**
-- Level 7 đến 10 chưa có bài học chi tiết (109 bài). Ứng dụng hiện rõ điều này.
+- Level 8 đến 10 chưa có bài học chi tiết (69 bài). Ứng dụng hiện rõ điều này.
 - Bài học chỉ có tiếng Việt.
 - Thư viện có 15 tác phẩm ngắn. Bản soạn chưa được giáo viên piano duyệt hay đối chiếu với ấn bản.
 
