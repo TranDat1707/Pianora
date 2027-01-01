@@ -103,3 +103,11 @@ test('keys sound again after the browser pauses or closes audio', async ({ page 
   await heard()
   for (const how of ['suspend', 'close'] as const) { await page.evaluate((h) => (window as unknown as { audioNow: () => AudioContext }).audioNow()[h](), how); await heard() }
 })
+test('sound check can switch to audio elements, and the choice is kept', async ({ page }) => {
+  await page.addInitScript(() => { const on: HTMLMediaElement[] = [], p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { on.push(this); return p.call(this) }; Object.assign(window, { sounding: () => on.some((e) => !e.paused && e.volume > 0.05 && e.duration > 1 && e.currentTime > 0) }) })
+  const sounding = () => page.evaluate(() => (window as unknown as { sounding: () => boolean }).sounding())
+  await onboard(page); await go(page, '/piano'); await page.keyboard.down('a'); await page.waitForTimeout(300); expect(await sounding()).toBe(false); await page.keyboard.up('a')
+  await page.getByRole('button', { name: 'Không nghe thấy tiếng?' }).click(); await page.getByRole('button', { name: 'Cách 2' }).click(); await expect.poll(sounding).toBe(true)
+  await page.getByRole('button', { name: 'Xong' }).click(); await page.reload(); await page.locator('[data-midi="64"]').waitFor()
+  await page.keyboard.down('a'); await expect.poll(sounding).toBe(true); await page.keyboard.up('a'); await expect.poll(sounding).toBe(false)
+})
