@@ -510,3 +510,54 @@
   source: Sáng tác gốc cho Pianora.
   license: CC BY 4.0
   score: {key: Am, tempo: 72, rh: "A4:e3@1 C5@2 E5@4 A4@1 C5@2 E5@4 A4@1 C5@2 E5@4 A4@1 C5@2 E5@4 | A4:e3@1 C5@2 F5@5 A4@1 C5@2 F5@5 A4@1 C5@2 F5@5 A4@1 C5@2 F5@5 | G4:e3@1 C5@2 E5@5 G4@1 C5@2 E5@5 G4@1 C5@2 E5@5 G4@1 C5@2 E5@5 | G4:e3@1 B4@2 D5@5 G4@1 B4@2 D5@5 G4@1 B4@2 D5@5 G4@1 B4@2 D5@5 | A4:e3@1 C5@2 E5@4 A4@1 C5@2 E5@4 A4@1 C5@2 E5@4 A4@1 C5@2 E5@4 | A4:e3@1 D5@2 F5@5 A4@1 D5@2 F5@5 A4@1 D5@2 F5@5 A4@1 D5@2 F5@5 | G#4:e3@1 B4@2 E5@5 G#4@1 B4@2 E5@5 G#4@1 B4@2 E5@5 G#4@1 B4@2 E5@5 | A4:w@1", lh: "A2:e@5 E3@1 A2@5 E3@1 A2@5 E3@1 A2@5 E3@1 | F2:e@5 C3@1 F2@5 C3@1 F2@5 C3@1 F2@5 C3@1 | C3:e@5 G3@1 C3@5 G3@1 C3@5 G3@1 C3@5 G3@1 | G2:e@5 D3@1 G2@5 D3@1 G2@5 D3@1 G2@5 D3@1 | A2:e@5 E3@1 A2@5 E3@1 A2@5 E3@1 A2@5 E3@1 | D3:e@5 A3@1 D3@5 A3@1 D3@5 A3@1 D3@5 A3@1 | E2:e@5 B2@1 E2@5 B2@1 E2@5 B2@1 E2@5 B2@1 | A2:w@5", chords: "Am | F | C | G | Am | Dm | E | Am"}
+- id: small-sarabande
+  title: Sarabande nhỏ
+  composer: Pianora
+  genre: Cổ điển
+  period: Phỏng Baroque
+  difficulty: 5.5
+  need: {expression: 58, rhythm: 48, technique: 46}
+  techniques: [Nhịp múa nặng ở phách hai, Legato chậm]
+  goals: [Phách 2 có trọng lượng, Câu dài không đứt]
+  why: Tám ô chậm để học dáng đi của sarabande.
+  strategy: ["Bước theo nhịp ba trước khi chơi.", "Tập giai điệu một mình, nghiêng ở phách 2.", "Thêm bass thật êm."]
+  hard: Giữ nhịp ba rõ dù tempo chậm.
+  sections: [{name: Nửa đầu, from: 1, to: 4}, {name: Nửa sau, from: 5, to: 8}]
+  tempos: [44, 50, 54, 58]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score: {key: Dm, time: 3/4, tempo: 58, rh: "F4:q@2 A4:q.@4 G4:e@3 | E4:q@1 G4:q.@4 F4:e@3 | D4:q@1 F4:q.@3 E4:e@2 | C#4:h.@1 | F4:q@1 Bb4:q.@4 A4:e@3 | G4:q@2 C5:q.@5 Bb4:e@4 | A4:q@4 G4@3 E4@1 | D4:h.@1", lh: "[D3 A3]:h.@5,1 | [C3 G3]:h.@5,1 | [Bb2 F3]:h.@5,1 | [A2 E3]:h.@5,1 | [G2 D3]:h.@5,1 | [C3 G3]:h.@5,1 | [A2 E3]:h.@5,1 | [D3 A3]:h.@5,1", chords: "Dm | C | Bb | A | Gm7 | C7 | A7 | Dm"}
+- id: little-waltz
+  title: Waltz nhỏ La thứ
+  composer: Pianora
+  genre: Cổ điển
+  period: Phỏng Lãng mạn
+  difficulty: 6
+  need: {coordination: 54, expression: 60, technique: 50}
+  techniques: [Đệm waltz, Rubato có chọn lọc, Giai điệu hát]
+  goals: [Tay trái nặng nhẹ nhẹ, Chỉ hai chỗ giãn]
+  why: Tám ô để tập rubato trên một nền đứng vững.
+  strategy: ["Tay trái một mình tới khi không cần nhìn.", "Ghép đều hoàn toàn.", "Chọn hai chỗ giãn và thu âm."]
+  hard: Bước nhảy tay trái ở ô 4 và 7.
+  sections: [{name: Hỏi, from: 1, to: 4}, {name: Đáp, from: 5, to: 8}]
+  tempos: [76, 88, 100, 112]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score: {key: Am, time: 3/4, tempo: 108, rh: "E5:h@5 D5:q@4 | C5:q.@3 B4:e@2 A4:q@1 | D5:h@5 C5:q@4 | B4:q.@3 A4:e@2 G#4:q@1 | E5:h@5 D5:q@4 | C5:q.@3 D5:e@4 E5:q@5 | D5:q@4 B4@2 G#4@1 | A4:h.@2", lh: "A2:q@5 [C3 E3]@3,1 [C3 E3]@3,1 | A2:q@5 [C3 E3]@3,1 [C3 E3]@3,1 | D3:q@5 [F3 A3]@3,1 [F3 A3]@3,1 | E2:q@5 [D3 G#3]@2,1 [D3 G#3]@2,1 | A2:q@5 [C3 E3]@3,1 [C3 E3]@3,1 | C3:q@5 [E3 A3]@3,1 [E3 A3]@3,1 | E2:q@5 [D3 G#3]@2,1 [D3 G#3]@2,1 | A2:h.@5", chords: "Am | Am | Dm | E7 | Am | Am | E7 | Am"}
+- id: unsent-letter
+  title: Thư chưa gửi
+  composer: Pianora
+  genre: Đương đại
+  period: Hiện đại
+  difficulty: 5.5
+  need: {coordination: 50, expression: 52, arpeggios: 44}
+  techniques: [Đệm trải rộng, Dạng A A B A, Phát triển động cơ]
+  goals: [Nghe động cơ ba nốt trong mọi câu, Đệm nhẹ hơn giai điệu]
+  why: Bài mẫu của các bài học sáng tác, làm từ đúng một động cơ.
+  strategy: ["Tìm động cơ trong từng câu.", "Tập tay trái thành hợp âm khối trước.", "Chơi phần B tối hơn, rồi để A trở về sáng lại."]
+  hard: Tay trái đổi vị trí rộng ở phần B.
+  sections: [{name: A, from: 1, to: 8}, {name: B, from: 9, to: 12}, {name: A trở lại, from: 13, to: 16}]
+  tempos: [60, 72, 80, 88]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score: {tempo: 88, rh: "E4:q@2 G4@4 A4:h@5 | G4:q@4 E4@2 D4:h@1 | E4:q@2 G4@3 C5:h@5 | B4:w@4 | E4:q@2 G4@4 A4:h@5 | G4:q@4 E4@2 D4:h@1 | F4:q@4 E4@3 D4@2 B3@1 | C4:w@2 | A4:q@1 C5@3 E5:h@5 | D5:q@4 C5@3 A4:h@1 | F4:q@1 A4@3 C5:h@5 | B4:h@3 D5@5 | E4:q@2 G4@4 A4:h@5 | C5:q@5 A4@4 G4:h@3 | F4:q@4 E4@3 D4@2 B3@1 | C4:w@2", lh: "C3:e@5 G3@2 C4@1 G3@2 C3@5 G3@2 C4@1 G3@2 | G2:e@5 D3@2 B3@1 D3@2 G2@5 D3@2 B3@1 D3@2 | A2:e@5 E3@2 C4@1 E3@2 A2@5 E3@2 C4@1 E3@2 | G2:e@5 D3@2 B3@1 D3@2 G2@5 D3@2 B3@1 D3@2 | C3:e@5 G3@2 C4@1 G3@2 C3@5 G3@2 C4@1 G3@2 | G2:e@5 D3@2 B3@1 D3@2 G2@5 D3@2 B3@1 D3@2 | G2:e@5 D3@2 B3@1 D3@2 G2@5 D3@2 B3@1 D3@2 | [C3 G3]:w@5,1 | A2:e@5 E3@2 C4@1 E3@2 A2@5 E3@2 C4@1 E3@2 | D3:e@5 A3@2 D4@1 A3@2 D3@5 A3@2 D4@1 A3@2 | F2:e@5 C3@2 A3@1 C3@2 F2@5 C3@2 A3@1 C3@2 | G2:e@5 D3@2 B3@1 D3@2 G2@5 D3@2 B3@1 D3@2 | C3:e@5 G3@2 C4@1 G3@2 C3@5 G3@2 C4@1 G3@2 | A2:e@5 E3@2 C4@1 E3@2 A2@5 E3@2 C4@1 E3@2 | G2:e@5 D3@2 B3@1 D3@2 G2@5 D3@2 B3@1 D3@2 | [C3 G3]:w@5,1", chords: "C | G | Am | G | C | G | G7 | C | Am | Dm | F | G | C | Am | G7 | C"}

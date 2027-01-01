@@ -12,14 +12,14 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 5 | Trung cấp | 11/11 | 42 | 0 | Đã soạn đầy đủ |
 | 6 | Trung cấp cao | 10/10 | 38 | 0 | Đã soạn đầy đủ |
 | 7 | Nâng cao | 12/12 | 40 | 0 | Đã soạn đầy đủ |
-| 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
+| 8 | Nhạc công nâng cao | 11/11 | 35 | 0 | Đã soạn đầy đủ |
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **251**; đã lên khung nhưng chưa soạn: **69**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 1123; câu hỏi lý thuyết: 756.
+- Tổng bài học đã soạn đầy đủ: **286**; đã lên khung nhưng chưa soạn: **34**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 1269; câu hỏi lý thuyết: 861.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 25. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 28. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -415,3 +415,60 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `PC2-1` Thị tấu phần đệm
 - `PC2-2` Rút gọn phần đệm
 - `PC2-3` Dịch giọng tại chỗ
+
+### L8M1 Baroque
+- `L8M1-1` Nhịp điệu múa
+- `L8M1-2` Articulation không pedal
+- `L8M1-3` Prelude và fugue
+
+### L8M2 Cổ điển
+- `L8M2-1` Câu hỏi và cân bằng
+- `L8M2-2` Sonata Haydn Mozart
+- `L8M2-3` Beethoven và tương phản
+
+### L8M3 Lãng mạn
+- `L8M3-1` Cantabile
+- `L8M3-2` Chopin và rubato
+- `L8M3-3` Liszt Brahms và kết cấu dày
+
+### L8M4 Hiện đại
+- `L8M4-1` Ấn tượng
+- `L8M4-2` Bartok và nhịp dân gian
+- `L8M4-3` Tối giản
+
+### L8M5 Jazz nâng cao
+- `L8M5-1` Comping tương tác
+- `L8M5-2` Thay ba cung
+- `L8M5-3` Walking bass
+- `L8M5-4` Hòa âm điệu thức
+
+### L8M6 Sáng tác
+- `L8M6-1` Động cơ và phát triển
+- `L8M6-2` Hình thức nhỏ
+- `L8M6-3` Viết cho piano
+- `L8M6-4` Hoàn thiện bản nhạc
+
+### L8M7 Chép nhạc và phân tích
+- `L8M7-1` Quy trình chép nhạc
+- `L8M7-2` Chép hòa âm
+- `L8M7-3` Phân tích diễn tấu
+
+### L8M8 Ghi âm
+- `L8M8-1` Đặt micro
+- `L8M8-2` Nghe phê bình
+- `L8M8-3` Kế hoạch sửa sau bản thu
+
+### PD2 Jazz II
+- `PD2-1` Bebop
+- `PD2-2` Rootless và block chord
+- `PD2-3` Chơi trong trio
+
+### PE2 Hoàn thiện sáng tác
+- `PE2-1` Phát triển dài
+- `PE2-2` Viết cho giọng hát và piano
+- `PE2-3` Nhận phản hồi
+
+### PG2 Chuẩn bị thi II
+- `PG2-1` Chọn tác phẩm theo đề cương
+- `PG2-2` Viva và ghi chú chương trình
+- `PG2-3` Ngày thi
