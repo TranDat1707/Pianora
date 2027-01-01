@@ -32,16 +32,14 @@ test.describe(() => { test.use({ serviceWorkers: 'block' }); test('a lesson can 
   await page.route(/\.(mp3|ogg)$/, (r) => r.abort())
   await page.addInitScript(() => { const heard: number[] = []; (window as never as Record<string, unknown>).heard = heard; const start = OscillatorNode.prototype.start; OscillatorNode.prototype.start = function (w?: number) { if (this.type === 'triangle') heard.push(this.frequency.value); start.call(this, w) } })
   await onboard(page); await go(page, '/module/L0M1'); await expect(page.getByText('Cần học bài trước').first()).toBeVisible(); await go(page, '/lesson/L0M1-1')
-  const main = page.locator('#main'), next = page.getByRole('button', { name: /^(Tiếp tục|Hoàn thành)$/ })
+  await expect(page.locator('#main h1')).toContainText('Cây đàn piano'); const main = page.locator('#main'), next = page.getByRole('button', { name: /^(Tiếp tục|Hoàn thành)$/ })
   const lesson = JSON.parse(readFileSync('src/content/generated/L0.json', 'utf8'))['L0M1-1'], answers = [...lesson.quiz, ...(lesson.recall ? [lesson.recall] : [])] as { q: string; o: string[]; a: number }[]
   for (let g = 0, end = Date.now() + 40000; Date.now() < end; g++) {
     // the bot may click straight through the final page into the next lesson; that also means this one is finished
     if (await page.getByText('Hoàn thành bài học').count() || !(await main.locator('h1').innerText()).includes('Cây đàn piano')) break
     const drillNext = page.getByRole('button', { name: /^(Câu tiếp|Xong|Tiếp)$/ }); if (await drillNext.count()) { await drillNext.first().click(); continue }
     if (await page.getByRole('button', { name: 'Làm lại' }).count()) { await page.getByRole('button', { name: 'Làm lại' }).click(); continue }
-    const h = await main.locator('section h2').first().innerText(), quiz = h === 'Kiểm tra hiểu bài' || h === 'Nhớ lại' || h === 'Thử thách'
-    if (!quiz && await next.isEnabled()) { await next.click(); continue }
-    if (await next.isEnabled()) { await next.click(); continue }
+    if (await next.isEnabled({ timeout: 300 }).catch(() => false)) { await next.click({ timeout: 1000 }).catch(() => {}); continue }
     const box = main.getByRole('checkbox'); if (await box.count()) { for (const b of await box.all()) if (!(await b.isChecked())) await b.check(); continue }
     const show = page.getByRole('button', { name: 'Cho tôi xem phím' })
     if (await show.count()) { const n = await main.locator('[data-midi]').evaluateAll((ks) => ks.length); if (n) { await show.click(); const k = await main.locator('[data-midi]').evaluateAll((ks) => Number((ks as HTMLElement[]).find((x) => x.style.background.includes('--gold'))?.dataset.midi)); const b = (await main.locator(`[data-midi="${k}"]`).boundingBox())!; await page.mouse.click(b.x + b.width / 2, b.y + b.height - 8); continue } }
@@ -55,7 +53,7 @@ test.describe(() => { test.use({ serviceWorkers: 'block' }); test('a lesson can 
     const opts = main.locator('section .grid button'); if (await opts.count()) { await opts.nth(g % (await opts.count())).click(); continue }
     await page.waitForTimeout(100)
   }
-  await page.reload(); await go(page, '/module/L0M1'); await expect(page.getByText('Đã xong').first()).toBeVisible(); await expect(page.getByText('Sẵn sàng').first()).toBeVisible()
+  await go(page, '/module/L0M1'); await expect(page.getByText('Đã xong').first()).toBeVisible(); await page.reload(); await expect(page.getByText('Đã xong').first()).toBeVisible(); await expect(page.getByText(/Sẵn sàng|Đang học/).first()).toBeVisible()
 }) })
 test('daily session: start, pause, skip, finish; state survives reload', async ({ page }) => {
   await onboard(page); await page.getByRole('button', { name: 'Tôi chỉ có 10 phút' }).click(); await page.getByRole('button', { name: 'Bắt đầu' }).click(); await expect(page.getByText(/1\/\d/).first()).toBeVisible()

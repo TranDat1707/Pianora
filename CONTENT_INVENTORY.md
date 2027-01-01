@@ -7,7 +7,7 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 0 | Làm quen với piano | 3/3 | 11 | 0 | Đã soạn đầy đủ |
 | 1 | Nhập môn | 6/6 | 17 | 0 | Đã soạn đầy đủ |
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
-| 3 | Cơ bản nâng cao | 2/11 | 9 | 32 | Đang soạn |
+| 3 | Cơ bản nâng cao | 5/11 | 21 | 20 | Đang soạn |
 | 4 | Tiền trung cấp | 0/12 | 0 | 43 | Mới có khung, chưa soạn bài |
 | 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
@@ -16,8 +16,8 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **56**; đã lên khung nhưng chưa soạn: **264**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 279; câu hỏi lý thuyết: 171.
+- Tổng bài học đã soạn đầy đủ: **68**; đã lên khung nhưng chưa soạn: **252**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 332; câu hỏi lý thuyết: 207.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
 - Tác phẩm trong thư viện: 10. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
@@ -112,3 +112,21 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L3M2-2` Thứ tự dấu giáng
 - `L3M2-3` Vòng quãng năm
 - `L3M2-4` Rê trưởng và Si giáng trưởng
+
+### L3M3 Thể đảo
+- `L3M3-1` Đảo một
+- `L3M3-2` Đảo hai
+- `L3M3-3` Nối hợp âm bằng nốt chung
+- `L3M3-4` Ký hiệu gạch chéo
+
+### L3M4 Hợp âm rải
+- `L3M4-1` Hợp âm gãy
+- `L3M4-2` Rải một quãng tám tay phải
+- `L3M4-3` Rải tay trái
+- `L3M4-4` Xoay cẳng tay
+
+### L3M5 Tiết tấu mới
+- `L3M5-1` Nốt đen chấm dôi
+- `L3M5-2` Móc kép
+- `L3M5-3` Móc đơn chấm dôi
+- `L3M5-4` Đảo phách
