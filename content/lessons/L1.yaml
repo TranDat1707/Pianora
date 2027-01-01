@@ -1,0 +1,602 @@
+L1M1:
+  - id: L1M1-1
+    title: [Khuông nhạc và khóa Sol, The staff and treble clef]
+    min: 12
+    pre: [L0M1-4, L0M3-3]
+    comps: [notes, reading]
+    learn: [Hiểu khuông nhạc là bản đồ cao độ, Dùng khóa Sol để tìm nốt Sol, Phân biệt nốt trên dòng và nốt trong khe]
+    why: Đọc được khuông nhạc nghĩa là bạn mở được hàng trăm năm âm nhạc mà không cần ai chỉ từng nốt.
+    know: Bạn cần biết bảy tên nốt và Đô giữa.
+    recall: {q: "Nốt G còn gọi là gì?", o: [Fa, Sol, La], a: 1, why: "G là Sol.", from: L0M1-4}
+    idea: |
+      Khuông nhạc giống bàn phím dựng đứng lên. Nốt viết **càng cao** thì âm **càng cao**. Đi từ trái sang phải là thời gian trôi.
+
+      Năm dòng kẻ tạo ra bậc thang. Mỗi bậc, dù là **dòng** hay **khe** giữa hai dòng, ứng với đúng một phím trắng.
+    theory: |
+      **Khuông nhạc (staff)** có 5 dòng và 4 khe, đếm từ dưới lên.
+
+      **Khóa Sol (treble clef)** có phần xoắn ôm lấy **dòng thứ hai từ dưới**. Dòng đó là nốt Sol (G4), nốt Sol đầu tiên bên phải Đô giữa. Từ cột mốc này, đi lên một bậc là La, đi xuống một bậc là Fa.
+
+      Khóa Sol thường dành cho vùng cao và tay phải.
+    see: {cap: "Nốt Sol nằm trên dòng 2, nơi khóa Sol cuộn lại.", score: {rh: "G4:w"}}
+    hear: {cap: "Sol đi lên La, trở lại Sol, xuống Fa, rồi về Sol.", score: {tempo: 76, rh: "G4:q A4 G4 F4 | G4:w"}}
+    guide:
+      - {say: "Nhấn nốt Sol trên dòng 2.", press: [G4]}
+      - {say: "Đi xuống từng bậc: Sol, Fa, Mi. Trên khuông, chúng lần lượt nằm ở dòng, khe, dòng.", press: [G4, F4, E4]}
+      - {say: "Nhìn khuông và nhấn phím: chỉ có Mi, Fa, Sol.", drill: {gen: staffToKey, params: {level: 1, pool: [E4, F4, G4], clef: treble}, n: 4}}
+    solo:
+      - {say: "Gọi tên nốt trên khuông.", drill: {gen: noteId, params: {level: 1, pool: [E4, F4, G4], clef: treble}, n: 5}}
+    mistakes:
+      - ["Đếm dòng từ trên xuống.", "Luôn đếm từ dưới lên, giống đếm tầng nhà."]
+      - ["Chỉ đếm dòng mà bỏ khe.", "Khe cũng là một nốt. Dòng, khe, dòng, khe là đi từng bậc."]
+    quiz:
+      - {q: "Khóa Sol cho biết điều gì?", o: [Dòng 2 là nốt Sol, Dòng 1 là nốt Đô, Bài phải chơi nhanh], a: 0, why: "Phần xoắn của khóa ôm dòng 2."}
+      - {q: "Nốt nằm cao hơn trên khuông thì âm thế nào?", o: [Dài hơn, Cao hơn, To hơn], a: 1, why: "Chiều dọc là cao độ, chiều ngang là thời gian."}
+      - {q: "Khuông nhạc có mấy dòng?", o: ["4", "5", "6"], a: 1, why: "5 dòng và 4 khe."}
+    test: {say: "Nhấn đúng phím cho 6 nốt trên khuông.", drill: {gen: staffToKey, params: {level: 1, pool: [E4, F4, G4], clef: treble}, n: 6}, pass: 80}
+    sum: ["Cao trên khuông là cao trên đàn.", "Khóa Sol đánh dấu Sol ở dòng 2.", "Dòng và khe xen kẽ nhau, mỗi bậc là một phím trắng."]
+  - id: L1M1-2
+    title: [Từ Đô đến Sol trên khóa Sol, C to G in treble clef]
+    min: 14
+    pre: [L1M1-1]
+    comps: [notes, reading]
+    learn: [Đọc năm nốt C4 đến G4, Nhận ra Đô giữa nhờ dòng kẻ phụ]
+    why: Năm nốt này là toàn bộ vốn từ cho những giai điệu đầu tiên của tay phải.
+    know: Bạn cần biết khóa Sol và nốt Sol.
+    recall: {q: "Khóa Sol đánh dấu dòng nào là Sol?", o: [Dòng 1, Dòng 2, Dòng 3], a: 1, why: "Phần xoắn ôm dòng 2 tính từ dưới.", from: L1M1-1}
+    idea: |
+      Đô giữa nằm thấp đến mức khuông không còn chỗ. Người ta vẽ thêm cho nó một **dòng kẻ phụ** nhỏ, như một chiếc ghế riêng đặt dưới hiên nhà.
+
+      Thay vì đếm từng nốt, hãy nhớ **hai cột mốc**: Đô có ghế riêng ở dưới, Sol nằm trên dòng 2. Ba nốt còn lại nằm giữa hai cột mốc đó.
+    theory: |
+      Đi từ dưới lên:
+
+      - **Đô (C4):** trên dòng kẻ phụ dưới khuông.
+      - **Rê (D4):** treo ngay dưới dòng 1.
+      - **Mi (E4):** trên dòng 1.
+      - **Fa (F4):** trong khe 1.
+      - **Sol (G4):** trên dòng 2.
+
+      Dòng kẻ phụ (ledger line) được thêm vào bất cứ khi nào nốt vượt ra ngoài khuông.
+    see: {cap: "Năm nốt từ Đô giữa đến Sol.", score: {rh: "C4:q D4 E4 F4 | G4:w"}, keys: [C4, D4, E4, F4, G4]}
+    hear: {cap: "Nghe và dõi theo nốt đi lên trên khuông.", score: {tempo: 76, rh: "C4:q D4 E4 F4 | G4:w"}}
+    guide:
+      - {say: "Hai cột mốc: Đô rồi Sol.", press: [C4, G4, C4]}
+      - {say: "Đô và các nốt hàng xóm.", drill: {gen: staffToKey, params: {level: 1, pool: [C4, D4, E4], clef: treble}, n: 4}}
+      - {say: "Đọc và chơi cả hàng.", play: {tempo: 56, rh: "C4:q@1 E4@3 D4@2 F4@4 | G4:h@5 C4@1"}}
+    solo:
+      - {say: "Gọi tên đủ năm nốt.", drill: {gen: noteId, params: {level: 1, clef: treble}, n: 8}}
+    mistakes:
+      - ["Nhầm Rê với Đô vì cả hai đều nằm dưới khuông.", "Đô có gạch ngang xuyên qua. Rê thì không."]
+      - ["Viết chữ cái lên mọi nốt rồi đọc chữ.", "Chỉ ghi ở nốt hay quên, rồi tẩy dần. Mắt cần học nhận vị trí."]
+    quiz:
+      - {q: "Nốt có dòng kẻ phụ xuyên qua, ngay dưới khuông khóa Sol, là gì?", o: [Rê, Đô giữa, Si], a: 1, why: "Đó là C4."}
+      - {q: "Fa nằm ở đâu?", o: [Khe 1, Dòng 1, Dòng 2], a: 0, why: "Giữa Mi ở dòng 1 và Sol ở dòng 2."}
+      - {q: "Mi nằm trên dòng mấy?", o: ["1", "2", "3"], a: 0, why: "Mi là dòng thấp nhất của khóa Sol."}
+    test: {say: "Nhấn đúng phím cho 8 nốt.", drill: {gen: staffToKey, params: {level: 1, clef: treble}, n: 8}, pass: 80}
+    sum: ["Cột mốc: Đô có dòng kẻ phụ, Sol ở dòng 2.", "Rê treo dưới khuông, Mi dòng 1, Fa khe 1."]
+  - id: L1M1-3
+    title: [Khóa Fa và tay trái, The bass clef]
+    min: 14
+    pre: [L1M1-2]
+    comps: [notes, reading]
+    learn: [Dùng khóa Fa để tìm nốt Fa, Đọc C3 đến G3]
+    why: Tay trái có bản đồ riêng. Học ngay từ đầu để hai tay lớn lên cùng nhau.
+    know: Bạn cần hiểu khuông nhạc và cách dùng cột mốc.
+    recall: {q: "Trên khóa Sol, nốt ở dòng 1 là gì?", o: [Mi, Fa, Đô], a: 0, why: "Mi nằm ở dòng 1.", from: L1M1-2}
+    idea: |
+      Nếu tay trái cũng dùng khóa Sol, mọi nốt trầm sẽ cần hàng chục dòng kẻ phụ. Vì thế người ta dời cửa sổ nhìn xuống thấp hơn. Cửa sổ đó là **khóa Fa**.
+
+      Cũng năm dòng, nhưng tên nốt khác đi. Đừng dịch từ khóa Sol sang. Hãy học cột mốc riêng cho nó.
+    theory: |
+      **Khóa Fa (bass clef)** có hai dấu chấm ôm lấy **dòng thứ tư từ dưới lên**. Dòng đó là Fa (F3), nốt Fa ngay bên trái Đô giữa.
+
+      Các nốt tay trái cần đọc, từ thấp lên:
+
+      - **Đô (C3):** khe 2.
+      - **Rê (D3):** dòng 3, chính giữa khuông.
+      - **Mi (E3):** khe 3.
+      - **Fa (F3):** dòng 4.
+      - **Sol (G3):** khe 4, khe trên cùng.
+    see: {cap: "C3 đến G3 trên khóa Fa.", score: {lh: "C3:q D3 E3 F3 | G3:w"}, keys: [C3, D3, E3, F3, G3], fingers: [5, 4, 3, 2, 1]}
+    hear: {cap: "Năm nốt của tay trái.", score: {tempo: 70, lh: "C3:q D3 E3 F3 | G3:w"}}
+    guide:
+      - {say: "Cột mốc Fa ở dòng 4, và Đô ở khe 2.", press: [F3, C3]}
+      - {say: "Ba nốt quanh Fa.", drill: {gen: staffToKey, params: {level: 1, pool: [E3, F3, G3], clef: bass}, n: 4}}
+      - {say: "Đọc và chơi bằng tay trái.", play: {tempo: 54, lh: "C3:q@5 E3@3 D3@4 F3@2 | G3:h@1 C3@5"}}
+    solo:
+      - {say: "Gọi tên nốt khóa Fa.", drill: {gen: noteId, params: {level: 1, clef: bass}, n: 8}}
+    mistakes:
+      - ["Đọc khóa Fa như khóa Sol.", "Trước khi chơi, nhìn khóa và nói to cột mốc: hai chấm, dòng Fa."]
+      - ["Chơi đúng tên nốt nhưng sai quãng tám.", "Tay trái nằm bên trái Đô giữa. C3 là nốt Đô thấp hơn Đô giữa một quãng tám."]
+    quiz:
+      - {q: "Hai chấm của khóa Fa ôm dòng nào?", o: [Dòng 2, Dòng 3, Dòng 4], a: 2, why: "Dòng 4 từ dưới lên là Fa."}
+      - {q: "Nốt ở dòng giữa của khóa Fa là gì?", o: [Rê, Si, Sol], a: 0, why: "Dòng 3 khóa Fa là D3. Ở khóa Sol, dòng giữa là Si."}
+      - {q: "Khóa Fa thường dành cho vùng nào?", o: [Vùng cao, Vùng trầm], a: 1, why: "Nó giúp viết nốt trầm mà không cần nhiều dòng kẻ phụ."}
+    test: {say: "Nhấn đúng phím cho 8 nốt khóa Fa.", drill: {gen: staffToKey, params: {level: 1, clef: bass}, n: 8}, pass: 80}
+    sum: ["Khóa Fa: hai chấm ôm Fa ở dòng 4.", "C3 khe 2, D3 dòng 3, E3 khe 3, F3 dòng 4, G3 khe 4."]
+  - id: L1M1-4
+    title: [Khuông nhạc lớn cho hai tay, The grand staff]
+    min: 12
+    pre: [L1M1-3]
+    comps: [reading, notes]
+    learn: [Đọc hai khuông cùng lúc, Hiểu Đô giữa nằm giữa hai khuông]
+    why: Gần như mọi bản nhạc piano đều viết trên hai khuông nối nhau.
+    know: Bạn cần đọc được năm nốt ở mỗi khóa.
+    recall: {q: "Nốt Fa (F3) nằm ở dòng mấy khóa Fa?", o: ["2", "4", "5"], a: 1, why: "Hai chấm ôm dòng 4.", from: L1M1-3}
+    idea: |
+      Khuông trên và khuông dưới là hai nửa của một bản đồ. Đô giữa đứng đúng ở đường biên. Nó nằm **dưới** khuông trên một dòng kẻ phụ, và cũng nằm **trên** khuông dưới một dòng kẻ phụ. Hai cách viết, cùng một phím.
+    theory: |
+      Hai khuông nối bằng dấu ngoặc ôm tạo thành **khuông nhạc lớn (grand staff)**. Thường khuông trên dùng khóa Sol cho tay phải, khuông dưới dùng khóa Fa cho tay trái.
+
+      Các nốt **thẳng hàng dọc** được chơi cùng lúc. Khi đọc, mắt quét từ dưới lên tại mỗi phách, rồi chuyển sang phải.
+    see: {cap: "Đô giữa viết ở cả hai khuông.", score: {rh: "C4:h r:h", lh: "r:h C4:h"}, keys: [C4]}
+    hear: {cap: "Tay trái đi lên rồi trao cho tay phải.", score: {tempo: 76, rh: "r:w | C4:q D4 E4 C4", lh: "C3:q E3 G3 E3 | C3:w"}}
+    guide:
+      - {say: "Đô giữa từ hai phía. Cả hai đều là một phím.", press: [C4, C4]}
+      - {say: "Đọc hai khuông: tay trái trước, tay phải sau.", play: {tempo: 54, rh: "r:w | C4:q@1 D4@2 E4:h@3", lh: "C3:q@5 D3@4 E3:h@3 | r:w"}}
+      - {say: "Nhìn cả hai khóa và nhấn phím.", drill: {gen: staffToKey, params: {level: 1, clef: both}, n: 6}}
+    solo:
+      - {say: "Hai tay cùng lúc trên cùng tên nốt, chậm thôi.", play: {tempo: 50, rh: "C4:h@1 G4@5 | C4:w@1", lh: "C3:h@5 G3@1 | C3:w@5"}}
+    mistakes:
+      - ["Đọc hết khuông trên rồi mới nhìn khuông dưới.", "Đọc theo cột dọc. Dùng bút chì kẻ đường nối các nốt cùng phách."]
+      - ["Nghĩ có hai phím Đô giữa.", "Chỉ có một phím, viết ở khuông nào là để chỉ tay nào chơi."]
+    quiz:
+      - {q: "Các nốt thẳng hàng dọc nghĩa là gì?", o: [Chơi cùng lúc, Chơi lần lượt, Chỉ chơi nốt trên], a: 0, why: "Chiều ngang là thời gian, nên cùng vị trí ngang là cùng thời điểm."}
+      - {q: "Khuông dưới thường dành cho?", o: [Tay phải, Tay trái], a: 1, why: "Khóa Fa và tay trái."}
+      - {q: "Đô giữa ở khuông dưới nằm ở đâu?", o: [Trên dòng kẻ phụ phía trên khuông, Dòng 1], a: 0, why: "Nó vừa ra khỏi khuông khóa Fa một dòng."}
+    test: {say: "Nhận diện 8 nốt trên cả hai khóa.", drill: {gen: staffToKey, params: {level: 1, clef: both}, n: 8}, pass: 80}
+    sum: ["Khuông lớn gồm khóa Sol ở trên và khóa Fa ở dưới.", "Đọc theo cột dọc.", "Đô giữa nằm ở đường biên."]
+L1M2:
+  - id: L1M2-1
+    title: [Ô nhịp và số chỉ nhịp, Measures and time signatures]
+    min: 12
+    pre: [L0M3-2, L1M1-1]
+    comps: [rhythm, theory]
+    learn: [Đọc số chỉ nhịp 4/4 và 3/4, Cảm nhận phách mạnh]
+    why: Số chỉ nhịp cho biết bài "đi" hay "xoay". Điệu valse và bài hành khúc khác nhau ngay từ đây.
+    know: Bạn cần biết nốt tròn, trắng, đen.
+    recall: {q: "Nốt tròn dài mấy phách?", o: ["1", "2", "4"], a: 2, why: "Tròn 4, trắng 2, đen 1.", from: L0M3-2}
+    idea: |
+      Đọc to: **MỘT** hai ba bốn, **MỘT** hai ba bốn. Bây giờ: **MỘT** hai ba, **MỘT** hai ba. Lần đầu giống bước đều, lần sau giống điệu valse. Chỗ bạn nhấn giọng là **phách mạnh**.
+    theory: |
+      **Vạch nhịp** chia bản nhạc thành các **ô nhịp (measure)**. Đầu bài có hai con số chồng nhau, gọi là **số chỉ nhịp (time signature)**:
+
+      - Số **trên**: mỗi ô có bao nhiêu phách.
+      - Số **dưới**: loại nốt nào được tính là một phách. Số 4 nghĩa là nốt đen.
+
+      Vậy 4/4 là bốn nốt đen mỗi ô, 3/4 là ba nốt đen mỗi ô. Nốt trắng thêm một dấu chấm dài **3 phách**, vừa đủ lấp đầy một ô 3/4. Phách 1 thường mạnh nhất.
+    see: {cap: "Nhịp 3/4: mỗi ô đúng ba phách.", score: {time: "3/4", rh: "B4:q B4 B4 | B4:h B4:q | B4:h."}}
+    hear: {cap: "Điệu valse nhỏ trong nhịp 3/4.", score: {time: "3/4", tempo: 108, rh: "G4:q E4 E4 | F4:q D4 D4 | C4:h.", lh: "C3:h. | G3:h. | C3:h."}}
+    guide:
+      - {say: "Gõ 4/4, nhấn mạnh phách 1.", tap: {tempo: 72, rh: "B4:q B4 B4 B4 | B4:q B4 B4 B4"}}
+      - {say: "Gõ 3/4, nhấn mạnh phách 1.", tap: {time: "3/4", tempo: 84, rh: "B4:q B4 B4 | B4:q B4 B4 | B4:h."}}
+      - {say: "Một câu valse.", play: {time: "3/4", tempo: 72, rh: "C4:q@1 E4@3 G4@5 | F4:h.@4 | E4:q@3 D4@2 E4@3 | C4:h.@1"}}
+    solo:
+      - {say: "Gõ tiết tấu nhịp 3/4 mới.", drill: {gen: rhythmTap, params: {level: 1, time: "3/4", measures: 4, tempo: 72}, n: 3}}
+    mistakes:
+      - ["Chèn thêm một phách trống giữa các ô 3/4.", "Vạch nhịp không phải chỗ nghỉ. Đếm liền: 1-2-3-1-2-3."]
+      - ["Nhấn mạnh mọi phách như nhau.", "Chỉ phách 1 có trọng lượng rõ. Các phách khác nhẹ hơn."]
+    quiz:
+      - {q: "3/4 nghĩa là gì?", o: [Mỗi ô có ba nốt đen, Mỗi ô có bốn nốt trắng, Bài có 3 ô], a: 0, why: "Số trên đếm phách, số dưới cho biết loại nốt."}
+      - {q: "Nốt trắng chấm dôi dài mấy phách?", o: ["2", "3", "4"], a: 1, why: "Dấu chấm thêm một nửa: 2 cộng 1."}
+      - {q: "Phách nào thường mạnh nhất?", o: [Phách 1, Phách 2, Phách cuối], a: 0, why: "Nó mở đầu ô nhịp."}
+    test: {say: "Gõ 4 ô nhịp 3/4.", tap: {time: "3/4", tempo: 80, rh: "B4:q B4 B4 | B4:h B4:q | B4:q B4 B4 | B4:h."}, pass: 75}
+    sum: ["Số trên: bao nhiêu phách. Số dưới: nốt nào là một phách.", "4/4 bước đều, 3/4 xoay tròn.", "Dấu chấm thêm một nửa độ dài."]
+  - id: L1M2-2
+    title: [Dấu lặng, Rests]
+    min: 10
+    pre: [L1M2-1]
+    comps: [rhythm, timing]
+    learn: [Nhận ra dấu lặng tròn trắng đen, Nhấc phím đúng lúc và giữ im lặng đủ lâu]
+    why: Im lặng cũng là âm nhạc. Câu nhạc không có chỗ nghỉ giống như nói mà không thở.
+    know: Bạn cần đọc được số chỉ nhịp.
+    recall: {q: "Một ô nhịp 4/4 có mấy phách?", o: ["3", "4"], a: 1, why: "Số trên là 4.", from: L1M2-1}
+    idea: |
+      Dấu lặng không phải là "không có gì". Nó là một nốt im lặng, có độ dài chính xác. Phách vẫn trôi trong lúc bạn nghỉ, như đèn giao thông vẫn đếm giây khi xe dừng.
+    theory: |
+      Mỗi loại nốt có một **dấu lặng (rest)** tương ứng:
+
+      - **Lặng tròn:** hình chữ nhật **treo** dưới dòng 4. Nghỉ cả ô.
+      - **Lặng trắng:** hình chữ nhật **nằm** trên dòng 3. Nghỉ 2 phách.
+      - **Lặng đen:** hình giống tia chớp uốn cong. Nghỉ 1 phách.
+
+      Gặp dấu lặng, bạn phải **nhấc phím** đúng lúc để âm dừng lại.
+    see: {cap: "Lặng đen, lặng trắng và lặng tròn.", score: {rh: "B4:q r:q B4:q r:q | B4:h r:h | r:w"}}
+    hear: {cap: "Nghe khoảng trống giữa các nốt.", score: {tempo: 76, rh: "C4:q r:q E4:q r:q | G4:h r:h | C4:w"}}
+    guide:
+      - {say: "Gõ rồi nghỉ xen kẽ. Thì thầm 'nghỉ' ở dấu lặng.", tap: {tempo: 66, rh: "B4:q r:q B4:q r:q | B4:q B4 r:h"}}
+      - {say: "Chơi và nhấc phím đúng lúc.", play: {tempo: 60, rh: "C4:q@1 r:q D4:q@2 r:q | E4:h@3 r:h"}}
+    solo:
+      - {say: "Tiết tấu mới có dấu lặng.", drill: {gen: rhythmTap, params: {level: 1, time: "4/4", measures: 2, tempo: 66}, n: 3}}
+      - {say: "Giai điệu có nhịp thở.", play: {tempo: 60, rh: "C4:q@1 D4@2 E4@3 r:q | E4:q@3 D4@2 C4@1 r:q"}}
+    mistakes:
+      - ["Giữ phím sang cả dấu lặng.", "Dấu lặng bắt đầu đúng vào phách của nó. Nhấc ngón đúng ở phách đó."]
+      - ["Rút ngắn khoảng nghỉ.", "Đếm thành tiếng cả lúc nghỉ. Người mới thường nghỉ thiếu chứ ít khi nghỉ thừa."]
+    quiz:
+      - {q: "Dấu lặng trắng nghỉ bao lâu?", o: [1 phách, 2 phách, 4 phách], a: 1, why: "Bằng nốt trắng."}
+      - {q: "Lặng tròn khác lặng trắng thế nào?", o: [Treo dưới dòng thay vì nằm trên dòng, Có đuôi], a: 0, why: "Lặng tròn nặng hơn nên bị treo xuống là một cách dễ nhớ."}
+      - {q: "Khi gặp dấu lặng, phách có dừng không?", o: [Có, Không], a: 1, why: "Phách luôn trôi đều."}
+    test: {say: "Gõ tiết tấu có dấu lặng.", tap: {tempo: 70, rh: "B4:q r:q B4:q B4 | r:q B4:q B4:h"}, pass: 75}
+    sum: ["Dấu lặng có độ dài chính xác.", "Nhấc phím đúng phách.", "Vẫn đếm trong lúc nghỉ."]
+  - id: L1M2-3
+    title: [Móc đơn, Eighth notes]
+    min: 12
+    pre: [L1M2-2]
+    comps: [rhythm, timing]
+    learn: [Chia đôi một phách, Đếm "một và hai và"]
+    why: Hầu hết bài hát bạn thích đều có móc đơn. Chia phách đều là chìa khóa của nhịp điệu.
+    know: Bạn cần giữ được nốt đen đều.
+    recall: {q: "Dấu lặng đen nghỉ mấy phách?", o: ["1", "2"], a: 0, why: "Bằng nốt đen.", from: L1M2-2}
+    idea: |
+      Nhìn bàn chân khi bạn nhịp: chân **xuống** rồi **lên**. Xuống là "một", lên là "và". Hai nốt móc đơn rơi đúng vào lúc xuống và lúc lên.
+
+      Thử nói "cà-phê cà-phê" theo mỗi nhịp chân. Đó chính là móc đơn.
+    theory: |
+      **Móc đơn (eighth note)** dài **nửa phách**. Hai móc đơn bằng một nốt đen. Khi đứng cạnh nhau, chúng được nối bằng một vạch ngang cho dễ nhìn.
+
+      Đếm: **1** và **2** và **3** và **4** và. Nốt đen chiếm trọn "một và".
+    see: {cap: "Nốt đen xen với cặp móc đơn.", score: {rh: "B4:q B4:e B4 B4:q B4:e B4 | B4:e B4 B4 B4 B4:h"}}
+    hear: {cap: "Nghe một phách được chia đôi.", score: {tempo: 72, rh: "C4:q D4:e D4 E4:q D4:e D4 | C4:e D4 E4 D4 C4:h"}}
+    guide:
+      - {say: "Móc đơn đều: nói 'một và hai và'.", tap: {tempo: 60, rh: "B4:e B4 B4 B4 B4 B4 B4 B4 | B4:q B4 B4 B4"}}
+      - {say: "Đen, hai móc đơn, đen, đen.", tap: {tempo: 60, rh: "B4:q B4:e B4 B4:q B4 | B4:q B4:e B4 B4:h"}}
+      - {say: "Ghép vào phím đàn.", play: {tempo: 54, rh: "C4:q@1 D4:e@2 D4 E4:q@3 C4@1 | D4:e@2 E4@3 D4@2 E4@3 C4:h@1"}}
+    solo:
+      - {say: "Tiết tấu móc đơn mới.", drill: {gen: rhythmTap, params: {level: 1, time: "4/4", measures: 2, tempo: 63}, n: 4}}
+    mistakes:
+      - ["Chơi cặp móc đơn thành dài – ngắn.", "Đếm 'và' đúng giữa hai phách. Bật máy đếm nhịp có chia đôi phách."]
+      - ["Tăng tốc mỗi khi gặp móc đơn.", "Tốc độ phách không đổi. Chỉ có nhiều nốt hơn trong một phách."]
+    quiz:
+      - {q: "Mấy móc đơn bằng một nốt trắng?", o: ["2", "4", "8"], a: 1, why: "Nốt trắng 2 phách, mỗi phách 2 móc đơn."}
+      - {q: "Chữ 'và' rơi vào đâu?", o: [Đúng giữa hai phách, Ngay trên phách], a: 0, why: "Nó chia đôi phách."}
+      - {q: "Khi gặp móc đơn, tempo thay đổi thế nào?", o: [Nhanh gấp đôi, Giữ nguyên], a: 1, why: "Nốt ngắn hơn nhưng phách vẫn vậy."}
+    test: {say: "Gõ tiết tấu có móc đơn ở 66 BPM.", tap: {tempo: 66, rh: "B4:q B4 B4:e B4 B4:q | B4:e B4 B4:e B4 B4:h"}, pass: 75}
+    sum: ["Móc đơn dài nửa phách.", "Đếm: một và hai và.", "Phách không đổi khi nốt ngắn lại."]
+L1M3:
+  - id: L1M3-1
+    title: [Tay phải ở thế Đô, Right hand in C position]
+    min: 14
+    pre: [L1M1-2, L0M2-3]
+    comps: [reading, fingers]
+    learn: [Đọc và chơi giai điệu đi từng bậc, Giữ tay yên một chỗ]
+    why: Khi mỗi ngón có một phím cố định, mắt bạn được tự do nhìn bản nhạc thay vì nhìn tay.
+    know: Bạn cần đọc C4 đến G4 và biết số ngón.
+    recall: {q: "Fa (F4) nằm ở đâu trên khóa Sol?", o: [Khe 1, Dòng 2], a: 0, why: "Giữa dòng 1 và dòng 2.", from: L1M1-2}
+    idea: |
+      Đặt ngón 1 lên Đô giữa và để các ngón còn lại rơi tự nhiên lên Rê, Mi, Fa, Sol. Tay không phải di chuyển nữa. Nốt lên một bậc thì dùng ngón kế tiếp, nốt xuống một bậc thì lùi một ngón.
+    theory: |
+      **Thế Đô (C position)** của tay phải: 1=C, 2=D, 3=E, 4=F, 5=G.
+
+      Khi hai nốt nằm ở dòng và khe kề nhau, ta gọi là **đi liền bậc (step)**. Đọc theo hướng *lên một, xuống một, giữ nguyên* nhanh hơn gọi tên từng nốt.
+    see: {cap: "Giai điệu đi liền bậc trong thế Đô.", score: {rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:q@5 F4@4 E4@3 D4@2"}, keys: [C4, D4, E4, F4, G4], fingers: [1, 2, 3, 4, 5]}
+    hear: {cap: "Bài Dạo bước.", score: {tempo: 80, rh: "E4:q@3 F4@4 G4:h@5 | F4:q@4 E4@3 D4:h@2 | E4:q@3 D4@2 C4@1 D4@2 | C4:w@1"}}
+    guide:
+      - {say: "Hai ô đầu, chế độ chờ nốt.", play: {tempo: 60, rh: "E4:q@3 F4@4 G4:h@5 | F4:q@4 E4@3 D4:h@2"}}
+      - {say: "Hai ô sau.", play: {tempo: 60, rh: "E4:q@3 D4@2 C4@1 D4@2 | C4:w@1"}}
+    solo:
+      - {say: "Cả bài Dạo bước.", play: {tempo: 66, rh: "E4:q@3 F4@4 G4:h@5 | F4:q@4 E4@3 D4:h@2 | E4:q@3 D4@2 C4@1 D4@2 | C4:w@1"}}
+      - {say: "Một mẫu năm ngón.", drill: {gen: fingerPattern, params: {level: 1, hand: R, pattern: walk, tempo: 60}, n: 1}}
+    mistakes:
+      - ["Nhìn xuống tay ở mỗi nốt.", "Nhìn tay một lần để đặt vị trí, sau đó giữ mắt trên bản nhạc và tin vào ngón."]
+      - ["Bàn tay trôi dần khỏi vị trí.", "Giữ ngón 1 chạm nhẹ phím Đô như một chiếc neo."]
+    quiz:
+      - {q: "Ở thế Đô, ngón 4 tay phải chơi nốt nào?", o: [Mi, Fa, Sol], a: 1, why: "1=C, 2=D, 3=E, 4=F."}
+      - {q: "Nốt đi từ dòng sang khe kề bên là gì?", o: [Đi liền bậc, Nhảy quãng tám, Lặp lại], a: 0, why: "Dòng và khe kề nhau là hai phím trắng liền nhau."}
+      - {q: "Mắt nên nhìn vào đâu nhiều nhất?", o: [Bàn tay, Bản nhạc], a: 1, why: "Tay đã có vị trí cố định."}
+    test: {say: "Chơi Dạo bước theo nhịp 69 BPM.", play: {tempo: 69, rh: "E4:q@3 F4@4 G4:h@5 | F4:q@4 E4@3 D4:h@2 | E4:q@3 D4@2 C4@1 D4@2 | C4:w@1"}, pass: 78}
+    sum: ["Thế Đô: mỗi ngón một phím từ C đến G.", "Đọc theo hướng thay vì gọi tên từng nốt."]
+  - id: L1M3-2
+    title: [Bước và nhảy, Steps and skips]
+    min: 14
+    pre: [L1M3-1]
+    comps: [reading, fingers]
+    learn: [Phân biệt đi liền bậc và nhảy cách bậc, Chơi chính xác khi bỏ qua một ngón]
+    why: Giai điệu hay luôn có cả bước nhỏ lẫn bước nhảy. Nhìn ra khoảng cách giúp bạn đọc nhanh gấp đôi.
+    know: Bạn cần chơi được giai điệu đi liền bậc ở thế Đô.
+    recall: {q: "Ở thế Đô tay phải, ngón 3 là nốt nào?", o: [Rê, Mi, Fa], a: 1, why: "Ngón 1 ở Đô nên ngón 3 ở Mi.", from: L1M3-1}
+    idea: |
+      Trên cầu thang, bạn có thể bước từng bậc hoặc bỏ qua một bậc. Trên khuông nhạc cũng vậy: từ **dòng sang dòng** kế tiếp, hoặc từ **khe sang khe**, là bỏ qua một nốt. Ngón tay cũng bỏ qua một ngón.
+    theory: |
+      - Dòng sang khe (hoặc ngược lại): **liền bậc**, ngón kề bên.
+      - Dòng sang dòng, khe sang khe: **cách bậc (skip)**, bỏ một ngón. Khoảng này gọi là quãng 3, bạn sẽ học kỹ ở Level 2.
+
+      Mi lên Sol, Đô lên Mi, Fa xuống Rê đều là cách bậc.
+    see: {cap: "Đô – Mi – Sol đều nằm trên dòng: toàn bước nhảy.", score: {rh: "C4:q@1 E4@3 G4@5 E4@3 | D4:q@2 F4@4 D4:h@2"}}
+    hear: {cap: "Bước rồi nhảy.", score: {tempo: 80, rh: "C4:q@1 D4@2 E4:h@3 | C4:q@1 E4@3 G4:h@5 | F4:q@4 D4@2 E4@3 C4@1 | D4:h@2 C4@1"}}
+    guide:
+      - {say: "Nhảy trên các dòng: Đô Mi Sol.", play: {tempo: 54, rh: "C4:q@1 E4@3 G4@5 E4@3 | C4:w@1"}}
+      - {say: "Nhảy trên các khe: Rê Fa.", play: {tempo: 54, rh: "D4:q@2 F4@4 D4@2 F4@4 | E4:w@3"}}
+    solo:
+      - {say: "Trộn cả hai.", play: {tempo: 60, rh: "C4:q@1 D4@2 E4:h@3 | C4:q@1 E4@3 G4:h@5 | F4:q@4 D4@2 E4@3 C4@1 | D4:h@2 C4@1"}}
+      - {say: "Mẫu ngón cách bậc.", drill: {gen: fingerPattern, params: {level: 1, hand: R, pattern: skip, tempo: 56}, n: 1}}
+    mistakes:
+      - ["Nhảy quá xa, thành bỏ hai nốt.", "Dòng sang dòng kề là đúng một nốt ở giữa. Kiểm tra bằng cách nói tên nốt bị bỏ qua."]
+      - ["Ngón bị bỏ qua vô tình nhấn theo.", "Để ngón đó nghỉ trên mặt phím, không tì xuống."]
+    quiz:
+      - {q: "Từ khe 1 lên khe 2 là gì?", o: [Liền bậc, Cách bậc], a: 1, why: "Ở giữa có một nốt nằm trên dòng 2."}
+      - {q: "Cặp nào là cách bậc?", o: [Đô – Rê, Mi – Sol, Fa – Sol], a: 1, why: "Giữa Mi và Sol có Fa."}
+      - {q: "Khi nhảy cách bậc ở thế năm ngón, bạn bỏ mấy ngón?", o: [Không ngón nào, Một ngón, Hai ngón], a: 1, why: "Bỏ một nốt là bỏ một ngón."}
+    test: {say: "Đọc một đoạn mới có cả bước và nhảy.", drill: {gen: sightReading, params: {level: 1, hand: R, tempo: 56}, n: 2}, pass: 75}
+    sum: ["Dòng–khe là bước, dòng–dòng là nhảy.", "Nhảy một nốt thì bỏ một ngón."]
+  - id: L1M3-3
+    title: [Khúc hoan ca, Ode to Joy]
+    min: 18
+    pre: [L1M3-2, L1M2-1]
+    comps: [repertoire, reading, rhythm]
+    learn: [Chơi một chủ đề nổi tiếng của Beethoven bằng tay phải, Áp dụng quy trình học bài mới]
+    why: Đây là giai điệu thật, được cả thế giới biết, và bạn đã đủ kỹ năng để chơi nó.
+    know: Bạn cần đọc thế Đô, nốt trắng, nốt đen và nhịp 4/4.
+    recall: {q: "Mi – Fa – Sol là bước hay nhảy?", o: [Bước, Nhảy], a: 0, why: "Ba nốt liền nhau.", from: L1M3-2}
+    idea: |
+      Chủ đề này trong Giao hưởng số 9 gần như chỉ đi liền bậc. Beethoven cho thấy một giai điệu không cần phức tạp vẫn có thể rất lớn lao.
+
+      Nhìn cả bài trước khi chơi: câu 1 và câu 2 giống nhau, chỉ khác phần kết. Câu 1 kết ở Rê, nghe như câu hỏi. Câu 2 kết ở Đô, nghe như câu trả lời.
+    theory: |
+      Quy trình bốn bước cho mọi bài mới:
+
+      1. **Quan sát:** khóa, nhịp, chỗ lặp lại.
+      2. **Gõ** tiết tấu.
+      3. **Chơi chậm** từng hai ô.
+      4. **Ghép** và tăng tốc mỗi lần khoảng 4–5 BPM.
+
+      Bản gốc có một nốt đen chấm dôi ở cuối câu. Bản này đổi thành hai nốt đen để vừa với Level 1.
+    see: {cap: "Hai câu đầu, bản giản lược.", score: {rh: "E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | E4:q@3 D4@2 D4:h@2"}}
+    hear: {cap: "Nghe cả hai câu.", score: {tempo: 100, rh: "E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | E4:q@3 D4@2 D4:h@2 | E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | D4:q@2 C4@1 C4:h@1"}}
+    guide:
+      - {say: "Ô 1–2.", play: {tempo: 60, rh: "E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2"}}
+      - {say: "Ô 3–4, kết ở Rê.", play: {tempo: 60, rh: "C4:q@1 C4 D4@2 E4@3 | E4:q@3 D4@2 D4:h@2"}}
+      - {say: "Kết của câu trả lời, về Đô.", play: {tempo: 60, rh: "C4:q@1 C4 D4@2 E4@3 | D4:q@2 C4@1 C4:h@1"}}
+    solo:
+      - {say: "Cả hai câu, chậm và đều.", play: {tempo: 66, rh: "E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | E4:q@3 D4@2 D4:h@2 | E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | D4:q@2 C4@1 C4:h@1"}}
+    mistakes:
+      - ["Chơi câu 2 kết giống câu 1.", "Khoanh tròn ô 4 và ô 8 trong đầu: hỏi kết ở Rê, đáp kết ở Đô."]
+      - ["Hai nốt Mi đầu bị dính.", "Nhấc nhẹ giữa hai nốt lặp, cổ tay nảy như gõ cửa."]
+    quiz:
+      - {q: "Câu 1 và câu 2 khác nhau ở đâu?", o: [Ở ô cuối, Ở ô đầu, Khác hoàn toàn], a: 0, why: "Ba ô đầu giống hệt nhau."}
+      - {q: "Vì sao câu 2 nghe trọn vẹn hơn?", o: [Vì kết ở Đô, Vì to hơn], a: 0, why: "Đô là nốt chủ của giọng Đô trưởng, nơi giai điệu cảm thấy về nhà."}
+      - {q: "Bước đầu tiên khi học bài mới là gì?", o: [Chơi nhanh, Quan sát bản nhạc, Học thuộc], a: 1, why: "Tìm chỗ lặp giúp tiết kiệm rất nhiều thời gian."}
+    test: {say: "Chơi trọn hai câu ở 72 BPM.", play: {tempo: 72, rh: "E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | E4:q@3 D4@2 D4:h@2 | E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | D4:q@2 C4@1 C4:h@1"}, pass: 80}
+    sum: ["Quan sát, gõ, chơi chậm, ghép.", "Hỏi kết ở Rê, đáp kết ở Đô.", "Bản đầy đủ hơn có trong thư viện tác phẩm."]
+L1M4:
+  - id: L1M4-1
+    title: [Tay trái ở thế Đô, Left hand in C position]
+    min: 14
+    pre: [L1M1-3, L1M3-1]
+    comps: [reading, fingers]
+    learn: [Đọc khóa Fa và chơi bằng tay trái, Luyện ngón 4 và 5 tay trái]
+    why: Ngón 4 và 5 tay trái sẽ gánh hầu hết nốt bass sau này, nên cần được tập sớm.
+    know: Bạn cần đọc C3 đến G3.
+    recall: {q: "D3 nằm ở dòng nào của khóa Fa?", o: [Dòng 2, Dòng 3, Dòng 4], a: 1, why: "Dòng giữa khuông.", from: L1M1-3}
+    idea: |
+      Tay trái là hình ảnh soi gương của tay phải, nên ngón cái ở **trên cùng** (Sol) và ngón út ở **dưới cùng** (Đô). Giai điệu đi lên thì số ngón **giảm dần**. Lúc đầu thấy ngược là bình thường.
+    theory: |
+      Thế Đô tay trái: 5=C3, 4=D3, 3=E3, 2=F3, 1=G3.
+
+      Ngón 4 và 5 chia sẻ một phần gân nên khó tách rời. Đừng cố nhấc chúng thật cao. Hãy để cánh tay giúp bằng cách nghiêng nhẹ trọng lượng về phía ngón út.
+    see: {cap: "Thế Đô tay trái.", score: {lh: "C3:q@5 D3@4 E3@3 F3@2 | G3:q@1 F3@2 E3@3 D3@4"}, keys: [C3, D3, E3, F3, G3], fingers: [5, 4, 3, 2, 1]}
+    hear: {cap: "Câu hát của tay trái.", score: {tempo: 72, lh: "G3:q@1 F3@2 E3:h@3 | F3:q@2 E3@3 D3:h@4 | E3:q@3 D3@4 C3@5 D3@4 | C3:w@5"}}
+    guide:
+      - {say: "Hai ô đầu.", play: {tempo: 54, lh: "G3:q@1 F3@2 E3:h@3 | F3:q@2 E3@3 D3:h@4"}}
+      - {say: "Hai ô sau, chú ý ngón 4 và 5.", play: {tempo: 54, lh: "E3:q@3 D3@4 C3@5 D3@4 | C3:w@5"}}
+    solo:
+      - {say: "Cả câu.", play: {tempo: 60, lh: "G3:q@1 F3@2 E3:h@3 | F3:q@2 E3@3 D3:h@4 | E3:q@3 D3@4 C3@5 D3@4 | C3:w@5"}}
+      - {say: "Mẫu cho ngón yếu.", drill: {gen: fingerPattern, params: {level: 1, hand: L, pattern: weak, tempo: 54}, n: 1}}
+    mistakes:
+      - ["Ngón út sụp xuống, cổ tay vẹo ra ngoài.", "Giữ cổ tay thẳng với cẳng tay. Để ngón út hơi cong."]
+      - ["Dùng nhầm ngón 1 cho Đô theo thói quen tay phải.", "Nói to số ngón ở lần chơi đầu: năm, bốn, ba, hai, một."]
+    quiz:
+      - {q: "Ngón 1 tay trái ở thế Đô nằm trên nốt nào?", o: [Đô, Mi, Sol], a: 2, why: "Ngón cái tay trái ở phía phải của bàn tay."}
+      - {q: "Giai điệu đi lên thì số ngón tay trái thế nào?", o: [Tăng, Giảm], a: 1, why: "5 ở thấp nhất, 1 ở cao nhất."}
+      - {q: "Muốn giúp ngón 5 có lực, bạn làm gì?", o: [Nghiêng trọng lượng tay về phía ngón út, Giơ ngón thật cao], a: 0, why: "Trọng lượng cánh tay hiệu quả hơn sức cơ ngón."}
+    test: {say: "Đọc một đoạn tay trái mới.", drill: {gen: sightReading, params: {level: 1, hand: L, tempo: 54}, n: 2}, pass: 75}
+    sum: ["Thế Đô tay trái: 5-4-3-2-1 từ C3 đến G3.", "Dùng trọng lượng tay để giúp ngón yếu."]
+  - id: L1M4-2
+    title: [Hai tay thay phiên nhau, Hands taking turns]
+    min: 15
+    pre: [L1M4-1, L1M1-4, L1M3-2]
+    comps: [reading, timing, repertoire]
+    learn: [Chuyển giai điệu giữa hai tay không bị khựng, Đọc trước một ô nhịp]
+    why: Trước khi chơi hai tay cùng lúc, hai tay cần biết nhường lời cho nhau đúng nhịp.
+    know: Bạn cần đọc được cả hai khóa ở thế Đô.
+    recall: {q: "Đi lên ở tay trái, số ngón thay đổi thế nào?", o: [Giảm dần, Tăng dần], a: 0, why: "Từ 5 đến 1.", from: L1M4-1}
+    idea: |
+      Hãy nghĩ tới hai người ném bóng cho nhau. Người bắt phải giơ tay sẵn trước khi bóng đến. Trong âm nhạc, khi tay này chơi nốt cuối thì mắt bạn đã phải **nhìn sang ô kế tiếp**.
+    theory: |
+      **Đọc trước (reading ahead)** là thói quen của mọi người đọc nhạc tốt: mắt luôn ở phía trước ngón tay. Nốt dài là cơ hội tốt nhất để nhìn trước.
+
+      Khi chuyển tay, nốt cuối của tay này phải giữ đủ độ dài, và nốt đầu của tay kia vào đúng phách 1.
+    see: {cap: "Giai điệu đi qua hai khuông.", score: {rh: "r:w | C4:q@1 D4@2 E4:h@3 | r:w | E4:q@3 D4@2 C4:h@1", lh: "C3:q@5 D3@4 E3:h@3 | r:w | G3:q@1 F3@2 E3:h@3 | r:w"}}
+    hear: {cap: "Bài Chuyền bóng.", score: {tempo: 80, rh: "r:w | C4:q@1 D4@2 E4:h@3 | r:w | E4:q@3 D4@2 C4:h@1", lh: "C3:q@5 D3@4 E3:h@3 | r:w | G3:q@1 F3@2 E3:h@3 | r:w"}}
+    guide:
+      - {say: "Hai ô đầu.", play: {tempo: 54, rh: "r:w | C4:q@1 D4@2 E4:h@3", lh: "C3:q@5 D3@4 E3:h@3 | r:w"}}
+      - {say: "Hai ô sau.", play: {tempo: 54, rh: "r:w | E4:q@3 D4@2 C4:h@1", lh: "G3:q@1 F3@2 E3:h@3 | r:w"}}
+    solo:
+      - {say: "Cả bài Chuyền bóng theo nhịp.", play: {tempo: 60, rh: "r:w | C4:q@1 D4@2 E4:h@3 | r:w | E4:q@3 D4@2 C4:h@1", lh: "C3:q@5 D3@4 E3:h@3 | r:w | G3:q@1 F3@2 E3:h@3 | r:w"}}
+    mistakes:
+      - ["Khựng lại ở vạch nhịp khi đổi tay.", "Tập riêng chỗ nối: nốt cuối tay này và nốt đầu tay kia, lặp 5 lần."]
+      - ["Nốt trắng bị cắt ngắn để kịp đổi tay.", "Đặt sẵn tay kia trên phím nên bạn không cần vội."]
+    quiz:
+      - {q: "Khi chơi nốt dài, mắt nên làm gì?", o: [Nhìn tay, Nhìn sang nốt sắp tới, Nhắm lại], a: 1, why: "Nốt dài cho bạn thời gian đọc trước."}
+      - {q: "Chỗ dễ vấp nhất là đâu?", o: [Chỗ chuyển tay, Nốt đầu tiên], a: 0, why: "Vì vậy nên tập riêng chỗ nối."}
+      - {q: "Lặng tròn ở khuông tay phải nghĩa là gì?", o: [Tay phải nghỉ cả ô, Bài kết thúc], a: 0, why: "Trong lúc đó tay trái vẫn chơi."}
+    test: {say: "Chơi Chuyền bóng ở 69 BPM, không khựng.", play: {tempo: 69, rh: "r:w | C4:q@1 D4@2 E4:h@3 | r:w | E4:q@3 D4@2 C4:h@1", lh: "C3:q@5 D3@4 E3:h@3 | r:w | G3:q@1 F3@2 E3:h@3 | r:w"}, pass: 80}
+    sum: ["Mắt đi trước tay.", "Tập riêng chỗ nối.", "Đặt sẵn tay trước khi tới lượt."]
+L1M5:
+  - id: L1M5-1
+    title: [Legato – nối liền, Legato]
+    min: 12
+    pre: [L1M3-1]
+    comps: [technique, fingers]
+    learn: [Nối hai nốt không hở và không chồng, Nhận ra dấu luyến]
+    why: Piano là nhạc cụ gõ, nhưng legato khiến nó hát được. Đây là âm thanh mặc định của hầu hết giai điệu.
+    know: Bạn cần chơi được năm ngón ở thế Đô.
+    recall: {q: "Trọng lượng nên chuyển từ ngón sang ngón như thế nào?", o: [Như bước đi, Như đóng búa], a: 0, why: "Luôn có một chân chạm đất.", from: L0M2-3}
+    idea: |
+      Khi đi bộ, chân sau chỉ rời đất khi chân trước đã chạm. Legato cũng vậy: ngón cũ chỉ nhấc lên **đúng khoảnh khắc** ngón mới nhấn xuống.
+    theory: |
+      **Legato** (tiếng Ý: nối lại) nghĩa là các nốt liền mạch. Trên bản nhạc, nó được ghi bằng **dấu luyến (slur)**, một đường cong ôm nhiều nốt khác nhau.
+
+      Đừng nhầm với **dấu nối (tie)**: đường cong nối hai nốt **cùng cao độ**, nghĩa là chỉ nhấn một lần và giữ.
+
+      Với đàn MIDI, ứng dụng đo được bạn giữ nốt dài bao nhiêu nên có thể cho biết nốt bị hở hay không. Micro thì không đo được.
+    see: {cap: "Chơi năm nốt này trong một hơi.", score: {rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:w@5"}}
+    hear: {cap: "Nối liền, không có khe hở.", score: {tempo: 66, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:q@5 F4@4 E4@3 D4@2 | C4:w@1"}}
+    guide:
+      - {say: "Chỉ hai nốt: chuyển trọng lượng 1 sang 2, rồi 2 sang 3.", play: {tempo: 50, rh: "C4:h@1 D4@2 | D4:h@2 E4@3 | E4:w@3"}}
+      - {say: "Nối năm nốt lên.", play: {tempo: 56, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:w@5"}}
+      - {say: "Tay trái nối năm nốt.", play: {tempo: 56, lh: "C3:q@5 D3@4 E3@3 F3@2 | G3:w@1"}}
+    solo:
+      - {say: "Câu nhạc dài một hơi.", play: {tempo: 66, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:q@5 F4@4 E4@3 D4@2 | C4:w@1"}}
+    mistakes:
+      - ["Giữ ngón cũ quá lâu nên âm bị nhòe.", "Nghe kỹ: nếu hai nốt kề nhau kêu cùng lúc, hãy nhấc ngón cũ sớm hơn một chút."]
+      - ["Nhấc cả bàn tay giữa mỗi nốt.", "Bàn tay ở yên, chỉ trọng lượng di chuyển."]
+    quiz:
+      - {q: "Legato nghĩa là gì?", o: [Ngắt rời, Nối liền, Thật to], a: 1, why: "Từ tiếng Ý có nghĩa là nối lại."}
+      - {q: "Đường cong nối hai nốt Đô giống nhau là gì?", o: [Dấu luyến, Dấu nối], a: 1, why: "Cùng cao độ thì chỉ nhấn một lần và giữ."}
+      - {q: "Khi nào ngón cũ nhấc lên?", o: [Đúng lúc ngón mới nhấn, Trước đó một phách], a: 0, why: "Giống bước chân."}
+    test: {say: "Chơi năm nốt lên xuống thật liền, rồi tự nghe lại.", play: {tempo: 66, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:q@5 F4@4 E4@3 D4@2 | C4:w@1"}, pass: 82, real: true}
+    sum: ["Legato là nối liền như bước đi.", "Dấu luyến ôm các nốt khác nhau, dấu nối nối hai nốt giống nhau."]
+  - id: L1M5-2
+    title: [Staccato – ngắt gọn, Staccato]
+    min: 12
+    pre: [L1M5-1]
+    comps: [technique, expression]
+    learn: [Chơi nốt ngắn và nhẹ, Đổi giữa legato và staccato]
+    why: Đổi cách chạm là cách nhanh nhất để một giai điệu đổi tính cách.
+    know: Bạn cần chơi được legato.
+    recall: {q: "Dấu luyến yêu cầu chơi thế nào?", o: [Nối liền, Ngắt ra], a: 0, why: "Dấu luyến là legato.", from: L1M5-1}
+    idea: |
+      Chạm ngón vào một cái nồi nóng: bạn rút tay về ngay, nhẹ và gọn. Staccato là cảm giác đó. Nó **ngắn**, nhưng không nhất thiết phải **mạnh**.
+    theory: |
+      **Staccato** được ghi bằng một **dấu chấm trên hoặc dưới đầu nốt**. Nốt chỉ vang khoảng một nửa độ dài, phần còn lại là im lặng. Phách vẫn giữ nguyên.
+
+      Đừng nhầm với dấu chấm **bên cạnh** nốt: dấu đó làm nốt **dài thêm** một nửa.
+
+      Cổ tay nảy nhẹ như quả bóng. Ngón rời phím nhưng không bay xa.
+    see: {cap: "Chấm trên đầu nốt là staccato.", score: {rh: "C4:q@1' E4@3' G4@5' E4@3' | C4:q@1 D4@2 E4:h@3"}}
+    hear: {cap: "Ô đầu ngắt, ô sau nối.", score: {tempo: 92, rh: "C4:q@1' E4@3' G4@5' E4@3' | F4:q@4 E4@3 D4:h@2 | E4:q@3' D4@2' C4@1' D4@2' | C4:w@1"}}
+    guide:
+      - {say: "Nảy từng nốt một.", play: {tempo: 60, rh: "C4:q@1' r:q E4:q@3' r:q | G4:q@5' r:q C4:q@1' r:q"}}
+      - {say: "Ngắt rồi nối.", play: {tempo: 60, rh: "C4:q@1' E4@3' G4@5' E4@3' | F4:q@4 E4@3 D4:h@2"}}
+    solo:
+      - {say: "Bài Mưa rào: hai tính cách.", play: {tempo: 72, rh: "C4:q@1' E4@3' G4@5' E4@3' | F4:q@4 E4@3 D4:h@2 | E4:q@3' D4@2' C4@1' D4@2' | C4:w@1"}}
+    mistakes:
+      - ["Chơi staccato quá mạnh.", "Thử chơi staccato thật nhỏ. Ngắn và to là hai việc khác nhau."]
+      - ["Nốt ngắn khiến nhịp bị dồn.", "Khoảng im lặng cũng thuộc về phách. Đếm đều như cũ."]
+    quiz:
+      - {q: "Dấu chấm trên đầu nốt nghĩa là gì?", o: [Dài thêm một nửa, Chơi ngắt gọn, Chơi to], a: 1, why: "Dấu chấm cạnh nốt mới là dài thêm."}
+      - {q: "Nốt đen staccato chiếm mấy phách trong ô nhịp?", o: [Nửa phách, Một phách], a: 1, why: "Âm vang ngắn hơn nhưng phần im lặng vẫn thuộc về phách đó."}
+      - {q: "Chuyển động chính của staccato ở bài này là gì?", o: [Cổ tay nảy nhẹ, Nhún vai], a: 0, why: "Cổ tay mềm giúp nốt nhẹ và gọn."}
+    test: {say: "Chơi Mưa rào ở 76 BPM, nghe rõ hai kiểu chạm.", play: {tempo: 76, rh: "C4:q@1' E4@3' G4@5' E4@3' | F4:q@4 E4@3 D4:h@2 | E4:q@3' D4@2' C4@1' D4@2' | C4:w@1"}, pass: 80, real: true}
+    sum: ["Chấm trên đầu nốt: ngắn. Chấm cạnh nốt: dài thêm.", "Ngắn không có nghĩa là mạnh."]
+L1M6:
+  - id: L1M6-1
+    title: ["Mở rộng đến La, Si và Đô cao", "Reaching A, B and high C"]
+    min: 14
+    pre: [L1M3-2]
+    comps: [notes, reading]
+    learn: [Đọc A4 B4 C5 trên khóa Sol, Dời tay sang vị trí mới]
+    why: Với ba nốt này bạn có trọn một quãng tám và chơi được hầu hết bài thiếu nhi, dân ca đơn giản.
+    know: Bạn cần đọc C4 đến G4.
+    recall: {q: "Từ dòng 2 lên khe 2 là bước hay nhảy?", o: [Bước, Nhảy], a: 0, why: "Dòng sang khe kề bên là liền bậc.", from: L1M3-2}
+    idea: |
+      Bạn đã có cột mốc Sol ở dòng 2. Thêm một cột mốc mới: **Đô cao (C5) nằm trong khe 3**. La và Si nằm giữa hai cột mốc đó.
+
+      Năm ngón không đủ cho tám nốt, nên bàn tay phải di chuyển. Di chuyển **cả cánh tay**, đừng duỗi căng ngón.
+    theory: |
+      - **La (A4):** khe 2.
+      - **Si (B4):** dòng 3, giữa khuông.
+      - **Đô (C5):** khe 3.
+
+      Khi cần thêm một nốt ngoài thế tay, ngón 5 có thể vươn ra một phím, ví dụ từ Sol lên La. Nếu cần nhiều hơn, hãy dời cả bàn tay sang **thế mới** trong lúc có nốt dài hoặc dấu lặng.
+    see: {cap: "Sol, La, Si, Đô.", score: {rh: "G4:q A4 B4 C5 | C5:w"}, keys: [G4, A4, B4, C5]}
+    hear: {cap: "Đi lên trọn một quãng tám.", score: {tempo: 84, rh: "C4:q D4 E4 F4 | G4 A4 B4 C5 | C5:w"}}
+    guide:
+      - {say: "Ngón 1 ở Sol: chơi Sol La Si Đô.", play: {tempo: 54, rh: "G4:q@1 A4@2 B4@3 C5@4 | B4:q@3 A4@2 G4:h@1"}}
+      - {say: "Nhận ba nốt mới.", drill: {gen: staffToKey, params: {level: 1, pool: [G4, A4, B4, C5], clef: treble}, n: 5}}
+      - {say: "Dời tay trong lúc nghỉ.", play: {tempo: 54, rh: "C4:q@1 D4@2 E4@3 r:q | G4:q@1 A4@2 B4:h@3 | C5:w@4"}}
+    solo:
+      - {say: "Đọc trọn quãng tám.", drill: {gen: noteId, params: {level: 1, pool: [C4, D4, E4, F4, G4, A4, B4, C5], clef: treble}, n: 8}}
+    mistakes:
+      - ["Nhầm La với Si.", "Si nằm đúng giữa khuông, trên dòng 3. La ở khe ngay dưới."]
+      - ["Duỗi ngón 5 thật xa thay vì dời tay.", "Nếu cảm thấy căng giữa các ngón, hãy để cánh tay đưa cả bàn tay đi."]
+    quiz:
+      - {q: "Nốt ở dòng giữa khóa Sol là gì?", o: [La, Si, Đô], a: 1, why: "Dòng 3 khóa Sol là B4."}
+      - {q: "Đô cao (C5) nằm ở đâu?", o: [Khe 3, Dòng 4, Khe 2], a: 0, why: "Ngay trên dòng giữa."}
+      - {q: "Khi cần chơi xa, nên di chuyển gì?", o: [Chỉ ngón tay, Cả cánh tay và bàn tay], a: 1, why: "Căng ngón dễ gây mỏi và thiếu chính xác."}
+    test: {say: "Nhấn đúng phím cho 8 nốt trong một quãng tám.", drill: {gen: staffToKey, params: {level: 1, pool: [C4, D4, E4, F4, G4, A4, B4, C5], clef: treble}, n: 8}, pass: 80}
+    sum: ["A4 khe 2, B4 dòng 3, C5 khe 3.", "Dời cả cánh tay thay vì căng ngón."]
+  - id: L1M6-2
+    title: [Câu nhạc hỏi và đáp, Musical questions and answers]
+    min: 14
+    pre: [L1M5-2, L1M6-1]
+    comps: [improv, ear, theory]
+    learn: [Nghe ra nốt chủ, Tự nghĩ ra câu trả lời bốn phách]
+    why: Sáng tạo không phải đợi đến khi giỏi. Chỉ với năm nốt bạn đã có thể nói chuyện bằng âm nhạc.
+    know: Bạn cần chơi thoải mái ở thế Đô.
+    recall: {q: "Khúc hoan ca kết câu 2 ở nốt nào để nghe trọn vẹn?", o: [Rê, Đô], a: 1, why: "Đô là nốt chủ.", from: L1M3-3}
+    idea: |
+      Câu hỏi thường lên giọng ở cuối, còn câu trả lời thì hạ xuống. Giai điệu cũng thế. Kết ở Sol hoặc Rê nghe như còn bỏ lửng. Kết ở Đô nghe như đã xong.
+    theory: |
+      Nốt mà cả bài hướng về gọi là **chủ âm (tonic)**. Trong Đô trưởng, chủ âm là Đô.
+
+      Một công thức đơn giản để ngẫu hứng câu đáp:
+
+      1. Bắt chước **tiết tấu** của câu hỏi.
+      2. Đi chủ yếu bằng bước nhỏ.
+      3. Kết ở chủ âm.
+
+      Trong ngẫu hứng không có nốt "sai", chỉ có nốt nghe chưa xong và đi tiếp đến nốt khác.
+    see: {cap: "Một câu hỏi và một câu đáp mẫu.", score: {rh: "C4:q@1 D4@2 E4@3 G4@5 | G4:q@5 F4@4 D4@2 C4@1"}}
+    hear: {cap: "Hỏi (kết ở Sol), đáp (kết ở Đô).", score: {tempo: 84, rh: "C4:q@1 D4@2 E4@3 G4@5 | G4:q@5 F4@4 D4@2 C4@1 | E4:q@3 E4 F4@4 G4@5 | F4:q@4 E4@3 D4@2 C4@1"}}
+    guide:
+      - {say: "Chơi câu hỏi và câu đáp mẫu.", play: {tempo: 60, rh: "C4:q@1 D4@2 E4@3 G4@5 | G4:q@5 F4@4 D4@2 C4@1"}}
+      - {say: "Nghe và chơi lại những giai điệu ngắn.", drill: {gen: earMelody, params: {level: 1}, n: 3}}
+    solo:
+      - {say: "Mở phần Đàn tự do hoặc đàn của bạn và tự nghĩ ra câu đáp.", do: ["Tôi đã nghĩ ra một câu đáp kết ở Đô", "Câu đáp giữ tiết tấu của câu hỏi", "Tôi đã thử một câu đáp thứ hai khác hẳn"]}
+    mistakes:
+      - ["Dừng lại tìm nốt hay nhất.", "Giữ nhịp trước, chọn nốt sau. Thậm chí lặp lại một nốt cũng thành câu đáp."]
+      - ["Dùng quá nhiều nốt.", "Giới hạn ở ba nốt. Ít lựa chọn giúp dễ sáng tạo hơn."]
+    quiz:
+      - {q: "Chủ âm của Đô trưởng là gì?", o: [Sol, Đô, Mi], a: 1, why: "Giọng nào thì chủ âm mang tên đó."}
+      - {q: "Câu kết ở Rê nghe thế nào?", o: [Bỏ lửng, Đã xong], a: 0, why: "Rê còn muốn đi về Đô."}
+      - {q: "Cách đơn giản để câu đáp ăn khớp với câu hỏi?", o: [Giữ cùng tiết tấu, Chơi nhanh gấp đôi], a: 0, why: "Tiết tấu giống nhau tạo cảm giác đối thoại."}
+    test: {say: "Nghe và chơi lại 4 giai điệu ngắn để luyện tai cho việc đối đáp.", drill: {gen: earMelody, params: {level: 1}, n: 4}, pass: 70}
+    sum: ["Chủ âm là nốt nhà.", "Giữ tiết tấu, đi bước nhỏ, kết ở chủ âm."]
+  - id: L1M6-3
+    title: [Ngôi sao nhỏ, Twinkle Twinkle]
+    min: 20
+    pre: [L1M6-1, L1M4-2]
+    comps: [repertoire, reading, timing]
+    learn: [Chơi trọn một bài có ba câu dạng A–B–A, Thêm nốt bass đơn giản ở tay trái]
+    why: Đây là bài tổng kết Level 1. Bài có đủ bước, nhảy, lặp, mở rộng ngón 5 và hai tay.
+    know: Bạn cần đọc C4 đến A4 và C3 đến G3.
+    recall: {q: "La (A4) nằm ở đâu?", o: [Khe 2, Dòng 2], a: 0, why: "Ngay trên dòng Sol.", from: L1M6-1}
+    idea: |
+      Bài có ba phần như một chiếc bánh mì kẹp: phần ngoài giống nhau, phần giữa khác. Học phần A là bạn đã có hai phần ba bài.
+
+      Giai điệu là một bài dân ca Pháp thế kỷ 18. Mozart từng viết mười hai biến tấu trên chính giai điệu này.
+    theory: |
+      Cấu trúc **A – B – A** gọi là thể ba đoạn đơn giản (ternary form). Nhận ra hình thức giúp học nhanh và nhớ lâu.
+
+      Trong phần A, ngón 5 vươn từ Sol lên La rồi trở về. Hãy để cả bàn tay nghiêng theo một chút.
+
+      Tay trái chỉ chơi **nốt gốc** của mỗi hòa âm, ngân cả ô. Nếu thấy khó, hãy chơi riêng từng tay trước.
+    see: {cap: "Phần A, hai tay.", score: {rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1", lh: "C3:w@5 | F3:h@2 C3@5 | F3:h@2 C3@5 | G3:h@1 C3@5"}}
+    hear: {cap: "Cả bài.", score: {tempo: 92, rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1 | G4:q@5 G4 F4@4 F4 | E4:q@3 E4 D4:h@2 | G4:q@5 G4 F4@4 F4 | E4:q@3 E4 D4:h@2 | C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1", lh: "C3:w@5 | F3:h@2 C3@5 | F3:h@2 C3@5 | G3:h@1 C3@5 | C3:h@5 F3@2 | C3:h@5 G3@1 | C3:h@5 F3@2 | C3:h@5 G3@1 | C3:w@5 | F3:h@2 C3@5 | F3:h@2 C3@5 | G3:h@1 C3@5"}}
+    guide:
+      - {say: "Phần A, tay phải.", play: {tempo: 60, rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1"}}
+      - {say: "Phần B, tay phải.", play: {tempo: 60, rh: "G4:q@5 G4 F4@4 F4 | E4:q@3 E4 D4:h@2"}}
+      - {say: "Tay trái của phần A.", play: {tempo: 60, lh: "C3:w@5 | F3:h@2 C3@5 | F3:h@2 C3@5 | G3:h@1 C3@5"}}
+    solo:
+      - {say: "Phần A bằng hai tay, thật chậm. Được phép dùng chế độ chờ nốt.", play: {tempo: 50, rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1", lh: "C3:w@5 | F3:h@2 C3@5 | F3:h@2 C3@5 | G3:h@1 C3@5"}}
+    mistakes:
+      - ["Ngón 5 trượt khi với lên La.", "Nghiêng nhẹ bàn tay sang phải thay vì chỉ duỗi ngón út."]
+      - ["Cố ghép hai tay khi từng tay chưa chắc.", "Mỗi tay chơi đúng ba lần liên tiếp rồi mới ghép, ở nửa tốc độ."]
+    quiz:
+      - {q: "Bài có dạng nào?", o: [A–B–A, A–B–C, Chỉ có A], a: 0, why: "Phần đầu trở lại ở cuối."}
+      - {q: "Trong phần A, khoảng nhảy từ Đô lên Sol là mấy nốt tính cả hai đầu?", o: ["3", "4", "5"], a: 2, why: "C D E F G, đó là quãng 5."}
+      - {q: "Nên tập hai tay khi nào?", o: [Khi từng tay đã chắc, Ngay lần đầu], a: 0, why: "Ghép hai phần chưa chắc sẽ tạo lỗi khó sửa."}
+    test: {say: "Chơi cả bài bằng tay phải ở 76 BPM. Hai tay là thử thách thêm trong thư viện.", play: {tempo: 76, rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1 | G4:q@5 G4 F4@4 F4 | E4:q@3 E4 D4:h@2 | G4:q@5 G4 F4@4 F4 | E4:q@3 E4 D4:h@2 | C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1"}, pass: 80}
+    sum: ["Nhận ra hình thức A–B–A để học ít hơn.", "Từng tay trước, hai tay sau.", "Bạn đã sẵn sàng cho bài thi kết thúc Level 1."]

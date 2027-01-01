@@ -1,0 +1,209 @@
+- id: three-steps
+  title: Ba bậc thềm
+  composer: Pianora
+  genre: Bài luyện
+  period: Hiện đại
+  difficulty: 0.5
+  need: {keyboard: 4, rhythm: 4}
+  techniques: [Ba nốt liền bậc, Nốt lặp]
+  goals: [Chơi trọn một bài không dừng]
+  why: Chỉ ba nốt và hai loại trường độ, tay không phải di chuyển.
+  strategy: ["Gõ tiết tấu trước khi chạm phím.", "Chơi ô 1 và 2, rồi ô 3, cuối cùng ghép.", "Khi chơi cả bài, bấm sai vẫn đi tiếp."]
+  hard: Ô 3 có nốt lặp, dễ bị dính hai nốt thành một.
+  sections: [{name: Mở đầu, from: 1, to: 2}, {name: Kết, from: 3, to: 4}]
+  tempos: [56, 66, 80]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score: {tempo: 80, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}
+- id: ode
+  title: Khúc hoan ca (Ode to Joy)
+  composer: Ludwig van Beethoven
+  genre: Cổ điển
+  period: Lãng mạn sớm
+  difficulty: 1.5
+  need: {reading: 12, rhythm: 12, fingers: 10}
+  techniques: [Liền bậc, Nốt chấm dôi, Nốt lặp]
+  goals: [Chơi giai điệu dạng A A B A, Làm quen nốt đen chấm dôi]
+  why: Giai điệu gần như chỉ đi liền bậc trong năm ngón, thử thách chính là nốt đen chấm dôi.
+  strategy: ["Nhận ra câu A xuất hiện ba lần.", "Tập riêng nhịp chấm dôi: đếm một – hai – và.", "Thêm tay trái ngân dài khi tay phải đã chắc."]
+  hard: Ô 4, 8 và 16 có nốt đen chấm dôi đi với móc đơn.
+  sections: [{name: Câu A, from: 1, to: 4}, {name: Câu A kết, from: 5, to: 8}, {name: Câu B, from: 9, to: 12}, {name: Trở lại A, from: 13, to: 16}]
+  tempos: [60, 76, 92, 108]
+  source: Chủ đề chương cuối Giao hưởng số 9 (1824), thuộc phạm vi công cộng. Bản giản lược do Pianora soạn, chưa đối chiếu với ấn bản gốc.
+  license: Giai điệu phạm vi công cộng, bản soạn CC BY 4.0
+  score:
+    tempo: 92
+    rh: "E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | E4:q.@3 D4:e@2 D4:h | E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | D4:q.@2 C4:e@1 C4:h | D4:q@2 D4 E4@3 C4@1 | D4:q@2 E4:e@3 F4@4 E4:q@3 C4@1 | D4:q@2 E4:e@3 F4@4 E4:q@3 D4@2 | C4:q@1 D4@2 G3:h@1 | E4:q@3 E4 F4@4 G4@5 | G4:q@5 F4@4 E4@3 D4@2 | C4:q@1 C4 D4@2 E4@3 | D4:q.@2 C4:e@1 C4:h"
+    lh: "C3:w@5 | G3:w@1 | C3:w@5 | G3:w@1 | C3:w@5 | G3:w@1 | C3:w@5 | G3:h@1 C3@5 | G3:w@1 | G3:w | G3:h@1 C3@5 | G3:w@1 | C3:w@5 | G3:w@1 | C3:w@5 | G3:h@1 C3@5"
+    chords: "C | G | C | G | C | G | C | G C | G | G C | G C | G | C | G | C | G C"
+- id: twinkle
+  title: Ngôi sao nhỏ (Ah! vous dirai-je, maman)
+  composer: Dân ca Pháp
+  genre: Dân ca
+  period: Thế kỷ 18
+  difficulty: 1.5
+  need: {reading: 12, rhythm: 10, coordination: 8}
+  techniques: [Nhảy quãng 5, Vươn ngón 5, Hai tay với bass ngân]
+  goals: [Chơi hai tay với nốt trầm đơn giản, Nhận ra dạng A B A]
+  why: Tiết tấu chỉ có nốt đen và trắng, tay trái mỗi ô tối đa hai nốt.
+  strategy: ["Học phần A trước vì nó chiếm hai phần ba bài.", "Chơi tay trái và hát giai điệu.", "Ghép ở nửa tốc độ với chế độ chờ nốt."]
+  hard: Ô 2 cần vươn ngón 5 lên La trong khi tay trái đổi nốt.
+  sections: [{name: Phần A, from: 1, to: 4}, {name: Phần B, from: 5, to: 8}, {name: Phần A trở lại, from: 9, to: 12}]
+  tempos: [56, 69, 84, 96]
+  source: Giai điệu dân gian Pháp thế kỷ 18, thuộc phạm vi công cộng. Bản soạn của Pianora.
+  license: Giai điệu phạm vi công cộng, bản soạn CC BY 4.0
+  score:
+    tempo: 92
+    rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1 | G4:q@5 G4 F4@4 F4 | E4:q@3 E4 D4:h@2 | G4:q@5 G4 F4@4 F4 | E4:q@3 E4 D4:h@2 | C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1"
+    lh: "C3:w@5 | F3:h@2 C3@5 | F3:h@2 C3@5 | G3:h@1 C3@5 | C3:h@5 F3@2 | C3:h@5 G3@1 | C3:h@5 F3@2 | C3:h@5 G3@1 | C3:w@5 | F3:h@2 C3@5 | F3:h@2 C3@5 | G3:h@1 C3@5"
+    chords: "C | F C | F C | G C | C F | C G | C F | C G | C | F C | F C | G C"
+- id: jacques
+  title: Kìa con bướm vàng (Frère Jacques)
+  composer: Dân ca Pháp
+  genre: Dân ca
+  period: Thế kỷ 18
+  difficulty: 1.8
+  need: {reading: 14, rhythm: 14, fingers: 12}
+  techniques: [Móc đơn, Dời tay, Canon]
+  goals: [Chơi móc đơn đều, Khám phá canon hai tay]
+  why: Mỗi câu dài một ô và được lặp lại nên dễ nhớ, chỗ khó là móc đơn ở câu ba.
+  strategy: ["Học từng cặp ô giống nhau.", "Câu ba: ngón 5 chơi Sol, vươn lên La và trở về.", "Khi vững, thử tay trái vào sau hai ô để tạo canon."]
+  hard: Ô 5 và 6 có bốn móc đơn với ngón 4 và 5.
+  sections: [{name: Câu 1–2, from: 1, to: 4}, {name: Câu 3, from: 5, to: 6}, {name: Câu 4, from: 7, to: 8}]
+  tempos: [56, 72, 92]
+  source: Giai điệu dân gian, thuộc phạm vi công cộng. Bản soạn của Pianora.
+  license: Giai điệu phạm vi công cộng, bản soạn CC BY 4.0
+  score:
+    tempo: 92
+    rh: "C4:q@1 D4@2 E4@3 C4@1 | C4:q@1 D4@2 E4@3 C4@1 | E4:q@2 F4@3 G4:h@4 | E4:q@2 F4@3 G4:h@4 | G4:e@4 A4@5 G4@4 F4@3 E4:q@2 C4@1 | G4:e@4 A4@5 G4@4 F4@3 E4:q@2 C4@1 | C4:q@2 G3@1 C4:h@2 | C4:q@2 G3@1 C4:h@2"
+    lh: "C3:w@5 | C3:w | C3:w | C3:w | C3:w | C3:w | C3:q@5 G3@1 C3:h@5 | C3:q@5 G3@1 C3:h@5"
+    chords: "C | C | C | C | C | C | C | C"
+- id: saints
+  title: When the Saints Go Marching In
+  composer: Truyền thống Hoa Kỳ
+  genre: Spiritual
+  period: Cuối thế kỷ 19
+  difficulty: 2.3
+  need: {coordination: 20, chords: 20, rhythm: 16}
+  techniques: [Vào nhịp lấy đà, Hợp âm khối, Nốt nối qua ô]
+  goals: [Đệm C F G cho giai điệu, Giữ nốt dài qua vạch nhịp]
+  why: Giai điệu trong năm ngón nhưng tay trái phải đổi ba hợp âm đúng lúc.
+  strategy: ["Tập vòng hợp âm một mình cho đến khi không cần nhìn tay.", "Đếm to ở các nốt ngân qua ô.", "Chơi giai điệu với nốt gốc trước, rồi mới thay bằng hợp âm."]
+  hard: Ô 9 đến 12, giai điệu bắt đầu sau một phách nghỉ và hợp âm đổi nhanh hơn.
+  sections: [{name: Câu 1, from: 1, to: 4}, {name: Câu 2, from: 5, to: 8}, {name: Câu 3, from: 9, to: 12}, {name: Kết, from: 13, to: 16}]
+  tempos: [66, 88, 108, 126]
+  source: Giai điệu truyền thống thuộc phạm vi công cộng. Bản soạn của Pianora.
+  license: Giai điệu phạm vi công cộng, bản soạn CC BY 4.0
+  score:
+    tempo: 112
+    rh: "r:q C4@1 E4@3 F4@4 | G4:w@5 | r:q C4@1 E4@3 F4@4 | G4:w@5 | r:q C4@1 E4@3 F4@4 | G4:h@5 E4@3 | C4:h@1 E4@3 | D4:w@2 | r:q E4@3 E4 D4@2 | C4:h.@1 C4:q | E4:h@3 G4@5 | G4:q@5 F4:h.@4 | r:h E4:q@3 F4@4 | G4:h@5 E4@3 | C4:h@1 D4@2 | C4:w@1"
+    lh: "r:w | [C3 E3 G3]:w@5,3,1 | r:w | [C3 E3 G3]:w@5,3,1 | r:w | [C3 E3 G3]:w@5,3,1 | [C3 E3 G3]:w@5,3,1 | [B2 D3 G3]:w@5,3,1 | r:w | [C3 E3 G3]:w@5,3,1 | [C3 E3 G3]:w@5,3,1 | [C3 F3 A3]:w@5,2,1 | r:w | [C3 E3 G3]:w@5,3,1 | [C3 E3 G3]:h@5,3,1 [B2 D3 G3]@5,3,1 | [C3 E3 G3]:w@5,3,1"
+    chords: " | C | | C | | C | C | G | | C | C | F | | C | C G | C"
+- id: amazing
+  title: Amazing Grace
+  composer: Giai điệu New Britain
+  genre: Thánh ca
+  period: Thế kỷ 19
+  difficulty: 2.6
+  need: {coordination: 22, chords: 22, reading: 20, expression: 15}
+  techniques: [Nhịp 3/4, Hóa biểu Sol trưởng, Dời thế tay, Câu nhạc dài]
+  goals: [Tạo câu nhạc dài trong nhịp 3/4, Đổi hợp âm ở phách 1]
+  why: Tay trái đơn giản nhưng giai điệu trải rộng một quãng tám và cần hơi thở dài.
+  strategy: ["Hát giai điệu trước để tìm chỗ thở.", "Tập riêng chỗ dời tay lên Rê cao ở ô 7–8.", "Thêm pedal sau cùng, đổi ở mỗi phách 1."]
+  hard: Ô 7 đến 9 cần dời tay lên Rê cao mà vẫn nối liền.
+  sections: [{name: Câu 1, from: 1, to: 4}, {name: Câu 2, from: 5, to: 8}, {name: Câu 3, from: 9, to: 12}, {name: Câu 4, from: 13, to: 16}]
+  tempos: [60, 72, 84]
+  source: Giai điệu New Britain (thế kỷ 19), thuộc phạm vi công cộng. Bản giản lược tiết tấu của Pianora, lược bỏ nốt lấy đà.
+  license: Giai điệu phạm vi công cộng, bản soạn CC BY 4.0
+  score:
+    key: G
+    time: "3/4"
+    tempo: 80
+    rh: "G4:h@1 B4:e@3 G4@1 | B4:h@3 A4:q@2 | G4:h@2 E4:q@1 | D4:h@1 D4:q | G4:h@1 B4:e@3 G4@1 | B4:h@3 A4:q@2 | D5:h.@5 | D5:h@5 B4:q@3 | D5:h@5 B4:e@3 G4@1 | B4:h@3 A4:q@2 | G4:h@3 E4:q@1 | D4:h@1 D4:q | G4:h@1 B4:e@3 G4@1 | B4:h@3 A4:q@2 | G4:h.@1 | G4:h.@1"
+    lh: "[G2 B2 D3]:h.@5,3,1 | [G2 B2 D3]:h.@5,3,1 | [G2 C3 E3]:h.@5,2,1 | [G2 B2 D3]:h.@5,3,1 | [G2 B2 D3]:h.@5,3,1 | [G2 B2 D3]:h.@5,3,1 | [F#2 A2 D3]:h.@5,3,1 | [F#2 A2 D3]:h.@5,3,1 | [G2 B2 D3]:h.@5,3,1 | [G2 B2 D3]:h.@5,3,1 | [G2 C3 E3]:h.@5,2,1 | [G2 B2 D3]:h.@5,3,1 | [G2 B2 D3]:h.@5,3,1 | [F#2 A2 D3]:h.@5,3,1 | [G2 C3 E3]:h.@5,2,1 | [G2 B2 D3]:h.@5,3,1"
+    chords: "G | G | C | G | G | G | D | D | G | G | C | G | G | D | C | G"
+- id: lantern
+  title: Đèn lồng (ngũ cung)
+  composer: Pianora
+  genre: Ballad Việt
+  period: Hiện đại
+  difficulty: 2.8
+  need: {coordination: 24, rhythm: 24, arpeggios: 16, expression: 16}
+  techniques: [Ngũ cung trưởng, Tay trái rải nốt, Pedal theo ô]
+  goals: [Giai điệu ngũ cung trên nền rải, Dùng pedal đổi theo hợp âm]
+  why: Giai điệu chỉ có năm nốt của ngũ cung Đô, khó ở chỗ giữ tay trái rải đều.
+  strategy: ["Chơi tay trái thành hợp âm khối để nhớ vòng hòa âm.", "Rải đều cùng máy đếm nhịp trước khi ghép.", "Để giai điệu nổi bằng cách nghiêng tay về ngón 4 và 5."]
+  hard: Ô 7, tay phải có móc đơn trong khi tay trái vẫn rải.
+  sections: [{name: Câu 1, from: 1, to: 4}, {name: Câu 2, from: 5, to: 8}]
+  tempos: [56, 66, 76]
+  source: Sáng tác gốc cho Pianora, lấy cảm hứng từ thang năm âm.
+  license: CC BY 4.0
+  score:
+    tempo: 72
+    rh: "E4:h@2 G4:q@4 A4@5 | G4:h.@4 E4:q@2 | D4:h@1 E4:q@2 G4@4 | E4:w@2 | A4:h@4 G4:q@3 E4@1 | G4:h.@4 D4:q@1 | E4:q@3 D4:e@2 C4@1 D4:q@2 E4@3 | C4:w@1"
+    lh: "C3:q@5 G3@1 E3@3 G3@1 | A2:q@5 E3@2 C3@4 E3@2 | F2:q@5 C3@2 A2@4 C3@2 | G2:q@5 D3@2 B2@4 D3@2 | A2:q@5 E3@2 C3@4 E3@2 | G2:q@5 D3@2 B2@4 D3@2 | F2:q@5 C3@2 G2@5 D3@1 | C3:w@5"
+    chords: "C | Am | F | G | Am | G | F G | C"
+- id: rain-study
+  title: Étude Mưa đêm
+  composer: Pianora
+  genre: Étude
+  period: Hiện đại
+  difficulty: 3.5
+  need: {arpeggios: 30, coordination: 30, scales: 28}
+  techniques: [Hợp âm rải móc đơn, La thứ hòa thanh, Xoay cẳng tay]
+  goals: [Rải đều hợp âm thứ và át, Nghe bậc 7 nâng trong giọng thứ]
+  why: Mỗi ô là một hợp âm rải, khó ở độ đều và chuyển thế tay mỗi ô.
+  strategy: ["Chơi mỗi ô thành một hợp âm khối trước.", "Xoay cẳng tay thay vì nhấc từng ngón.", "Tập kiểu dài ngắn rồi ngắn dài trước khi trở lại đều."]
+  hard: Ô 6 và 7, hợp âm Mi trưởng có Sol thăng trong giọng La thứ.
+  sections: [{name: Mở, from: 1, to: 4}, {name: Kết, from: 5, to: 8}]
+  tempos: [50, 63, 76, 88]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score:
+    key: Am
+    tempo: 80
+    rh: "A4:e@1 C5@2 E5@4 C5@2 A4@1 C5@2 E5@4 C5@2 | F4:e@1 A4@2 C5@4 A4@2 F4@1 A4@2 C5@4 A4@2 | G4:e@1 C5@3 E5@5 C5@3 G4@1 C5@3 E5@5 C5@3 | G4:e@1 B4@2 D5@4 B4@2 G4@1 B4@2 D5@4 B4@2 | A4:e@1 D5@3 F5@5 D5@3 A4@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4@1 B4@2 E5@5 B4@2 | G#4:e@1 B4@2 E5@5 D5@4 B4:q@2 G#4@1 | A4:w@1"
+    lh: "A2:w@5 | F2:w@5 | C3:w@5 | G2:w@5 | D3:w@4 | E3:w@3 | E2:w@5 | [A2 E3]:w@5,1"
+    chords: "Am | F | C | G | Dm | E | E7 | Am"
+- id: blues-walk
+  title: Blues dạo phố
+  composer: Pianora
+  genre: Blues
+  period: Hiện đại
+  difficulty: 4.5
+  need: {chords: 40, rhythm: 38, coordination: 38, improv: 25}
+  techniques: [Hợp âm bảy, Đảo phách, Mười hai ô]
+  goals: [Chơi cấu trúc blues 12 ô, Tạo câu hỏi đáp trên nền hợp âm bảy]
+  why: Tay trái dùng shell voicing hai nốt, tay phải có nốt blue và đảo phách.
+  strategy: ["Nhớ cấu trúc: bốn ô I, hai ô IV, hai ô I, V IV I I.", "Giữ tay trái đều rồi mới thêm câu tay phải.", "Khi vững, thay câu tay phải bằng câu của bạn."]
+  hard: Ô 9 và 10, hợp âm đổi mỗi ô trong khi tay phải đảo phách.
+  sections: [{name: Bốn ô đầu, from: 1, to: 4}, {name: Bốn ô giữa, from: 5, to: 8}, {name: Kết, from: 9, to: 12}]
+  tempos: [60, 76, 92, 108]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score:
+    tempo: 96
+    rh: "r:e C4@1 Eb4@2 E4@3 G4:q@5 E4@3 | C4:h.@1 r:q | r:e C4@1 Eb4@2 E4@3 G4:q@4 A4@5 | G4:h.@4 r:q | r:e C4@1 Eb4@3 F4@4 A4:q@5 F4@4 | Eb4:h.@3 r:q | r:e C4@1 Eb4@2 E4@3 G4:q@5 E4@3 | C4:h.@1 r:q | r:e D4@1 F4@3 G4@4 B4:q@5 G4@4 | r:e C4@1 Eb4@3 F4@4 A4:q@5 F4@4 | G4:q@5 Eb4:e@3 C4@1 E4:q@3 C4@1 | C4:w@1"
+    lh: "[C3 Bb3]:h@5,1 [C3 A3]@5,1 | [C3 Bb3]:h@5,1 [C3 A3]@5,1 | [C3 Bb3]:h@5,1 [C3 A3]@5,1 | [C3 Bb3]:h@5,1 [C3 A3]@5,1 | [F2 Eb3]:h@5,1 [F2 D3]@5,1 | [F2 Eb3]:h@5,1 [F2 D3]@5,1 | [C3 Bb3]:h@5,1 [C3 A3]@5,1 | [C3 Bb3]:h@5,1 [C3 A3]@5,1 | [G2 F3]:h@5,1 [G2 E3]@5,1 | [F2 Eb3]:h@5,1 [F2 D3]@5,1 | [C3 Bb3]:h@5,1 [C3 A3]@5,1 | [C3 Bb3]:w@5,1"
+    chords: "C7 | C7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | C7"
+- id: two-voices
+  title: Hai giọng trò chuyện
+  composer: Pianora
+  genre: Đa âm
+  period: Phỏng Baroque
+  difficulty: 5
+  need: {coordination: 48, reading: 45, rhythm: 42, technique: 42}
+  techniques: [Bắt chước hai bè, Độc lập tay, Articulation không pedal]
+  goals: [Nghe hai giai điệu độc lập, Làm rõ chủ đề ở mỗi tay]
+  why: Không có tay nào chỉ đệm, chủ đề đi từ tay phải sang tay trái.
+  strategy: ["Hát một giọng trong khi chơi giọng kia.", "Đánh dấu mỗi lần chủ đề xuất hiện.", "Tập không pedal để nghe rõ từng giọng."]
+  hard: Ô 5 và 6, hai tay cùng có móc đơn nhưng đi ngược chiều.
+  sections: [{name: Trình bày, from: 1, to: 4}, {name: Phát triển, from: 5, to: 6}, {name: Kết, from: 7, to: 8}]
+  tempos: [50, 63, 76, 88]
+  source: Sáng tác gốc cho Pianora theo phong cách invention.
+  license: CC BY 4.0
+  score:
+    tempo: 76
+    rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 C4@1 | B4:e@4 C5@5 B4@4 A4@3 G4:q@2 E4@1 | G4:e@1 A4@2 B4@3 C5@4 D5:q@5 G4@1 | F#4:e@3 G4@4 F#4@3 E4@2 D4:h@1 | A4:e@3 G4@2 F4@1 A4@3 G4@4 F4@3 E4@2 G4@4 | F4:e@4 E4@3 D4@2 F4@4 E4@3 D4@2 C4@1 E4@3 | F4:e@4 G4@5 F4@4 E4@3 D4:q@2 B3@1 | C4:w@1"
+    lh: "r:w | C3:e@5 D3@4 E3@3 F3@2 G3:q@1 C3@5 | B2:q@5 D3@3 G2@5 B2@3 | D3:e@5 E3@4 F#3@3 G3@2 A3:q@1 D3@5 | F2:e@5 G2@4 A2@3 F2@5 C3:q@1 C3 | D3:e@3 E3@2 F3@1 D3@3 A2:h@5 | D3:q@2 B2@4 G2@5 G3@1 | C3:w@5"
+    chords: "C | C | G | D | F C | Dm Am | Dm G | C"

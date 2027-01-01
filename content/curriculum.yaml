@@ -1,0 +1,340 @@
+- level: 0
+  title: [Làm quen với piano, Piano orientation]
+  summary: Biết đường đi trên bàn phím, ngồi thoải mái, giữ nhịp đều và chơi giai điệu đầu tiên.
+  hours: [4, 8]
+  pre: [Không cần kiến thức nào trước]
+  objectives: [Tìm mọi phím trắng dựa vào nhóm phím đen, Ngồi và đặt tay thả lỏng, Gõ đều theo máy đếm nhịp, Chơi một giai điệu ba nốt bằng mỗi tay]
+  competencies: {keyboard: 8, rhythm: 6, fingers: 5}
+  theory: [Cao độ và hướng của bàn phím, Bảy tên nốt, Phách và tempo, Nốt tròn trắng đen]
+  technique: [Tư thế, Số ngón tay, Chuyển trọng lượng giữa năm ngón]
+  repertoire: [Ba bậc thềm, Hỏi đáp hai tay]
+  ear: [Cao hơn hay thấp hơn]
+  sight: [Chưa áp dụng ở level này]
+  mistakes: [Gồng vai và cổ tay, Đếm phím từ đầu đàn thay vì nhìn nhóm phím đen, Chờ nghe tiếng gõ rồi mới nhấn]
+  remedial: [Mỗi ngày 2 phút tìm phím theo tên, Gõ tay lên đùi cùng máy đếm nhịp ở 60 BPM, Bài thả rơi cánh tay trước mỗi buổi tập]
+  criteria: [Tìm đúng ít nhất 85% phím theo tên, Gõ đúng nhịp từ 70%, Hoàn thành 11 bài và phần tự đánh giá tư thế]
+  exam:
+    - {title: [Tìm phím, Find the keys], drill: {gen: findKey, params: {level: 0}, n: 8}, pass: 85, comps: [keyboard, notes]}
+    - {title: [Nghe cao thấp, Higher or lower], drill: {gen: earHighLow, params: {level: 0}, n: 6}, pass: 80, comps: [ear]}
+    - {title: [Gõ tiết tấu, Tap rhythms], drill: {gen: rhythmTap, params: {level: 0, time: "4/4", measures: 2, tempo: 66}, n: 2}, pass: 70, comps: [rhythm]}
+    - {title: [Ba bậc thềm, Three steps], play: {tempo: 66, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}, pass: 75, comps: [repertoire, fingers]}
+  modules:
+    - {id: L0M1, title: [Khám phá bàn phím, Exploring the keyboard], goal: Tìm được mọi phím trắng mà không cần nhãn., comps: [keyboard, notes]}
+    - {id: L0M2, title: [Cơ thể và bàn tay, Body and hands], goal: Ngồi thoải mái và biết đặt năm ngón lên phím., comps: [technique, fingers]}
+    - {id: L0M3, title: [Nhịp và giai điệu đầu tiên, First beat and melody], goal: Chơi giai điệu ngắn đúng nhịp bằng từng tay., comps: [rhythm, repertoire]}
+- level: 1
+  title: [Nhập môn, Absolute beginner]
+  summary: Đọc nốt trên hai khóa nhạc, đếm nhịp có móc đơn và dấu lặng, chơi giai điệu ở thế Đô bằng từng tay.
+  benchmark: Gần với giai đoạn chuẩn bị trước Grade 1 của các hệ thống khảo thí. Chỉ là so sánh tham khảo, không có giá trị tương đương chính thức.
+  hours: [20, 35]
+  pre: [Hoàn thành Level 0 hoặc đạt phần bàn phím trong bài xếp lớp]
+  objectives: [Đọc C3 đến G3 và C4 đến C5, Đếm 4/4 và 3/4 với móc đơn và dấu lặng, Chơi legato và staccato trong thế năm ngón, Chơi trọn một bài dạng A–B–A]
+  competencies: {notes: 16, reading: 15, rhythm: 15, fingers: 14}
+  theory: [Khuông nhạc và hai khóa, Số chỉ nhịp, Dấu lặng, Bước và nhảy, Chủ âm]
+  technique: [Thế năm ngón ở mỗi tay, Legato, Staccato, Dời tay]
+  repertoire: [Khúc hoan ca giản lược, Ngôi sao nhỏ, Chuyền bóng, Mưa rào]
+  ear: [Tìm đúng cao độ từ C đến G, Gõ lại tiết tấu ngắn, Chơi lại giai điệu ba nốt]
+  sight: [Bốn ô nhịp trong thế năm ngón từng tay]
+  mistakes: [Nhìn tay ở mỗi nốt, Giữ nốt sang dấu lặng, Đọc khóa Fa như khóa Sol, Dồn nhịp khi gặp móc đơn]
+  remedial: [Năm thẻ đọc nốt mỗi ngày trong một khóa duy nhất, Gõ và đếm thành tiếng trước khi chơi, Tập riêng chỗ chuyển tay năm lần]
+  criteria: [Đọc đúng ít nhất 80% nốt ở cả hai khóa, Tiết tấu từ 75%, Thị tấu từng tay từ 75%]
+  exam:
+    - {title: [Đọc nốt hai khóa, Read both clefs], drill: {gen: staffToKey, params: {level: 1, clef: both}, n: 10}, pass: 80, comps: [notes, reading]}
+    - {title: [Tiết tấu móc đơn, Eighth-note rhythm], drill: {gen: rhythmTap, params: {level: 1, time: "4/4", measures: 2, tempo: 69}, n: 3}, pass: 75, comps: [rhythm, timing]}
+    - {title: [Thị tấu tay phải, Sight-read right hand], drill: {gen: sightReading, params: {level: 1, hand: R}, n: 1}, pass: 75, comps: [sight, reading]}
+    - {title: [Thị tấu tay trái, Sight-read left hand], drill: {gen: sightReading, params: {level: 1, hand: L}, n: 1}, pass: 75, comps: [sight, reading]}
+    - {title: [Chơi lại giai điệu, Play back melodies], drill: {gen: earMelody, params: {level: 1}, n: 4}, pass: 70, comps: [ear]}
+    - {title: [Cách chạm phím, Articulation], self: [Người nghe phân biệt được đoạn nối và đoạn ngắt, Cổ tay tôi mềm khi chơi staccato, Tôi chơi được năm nốt liền mạch ở cả hai tay], pass: 65, comps: [technique]}
+  modules:
+    - {id: L1M1, title: [Đọc khuông nhạc, Reading the staff], goal: Đọc nốt trên khóa Sol và khóa Fa bằng cột mốc., comps: [notes, reading]}
+    - {id: L1M2, title: [Trường độ và nhịp, Rhythm and meter], goal: Đếm và gõ đúng ô nhịp có móc đơn và dấu lặng., comps: [rhythm, timing]}
+    - {id: L1M3, title: [Tay phải đọc và hát, Right hand melodies], goal: Chơi giai điệu có bước và nhảy trong thế Đô., comps: [reading, fingers]}
+    - {id: L1M4, title: [Tay trái vào cuộc, Left hand joins], goal: Tay trái đọc khóa Fa và thay phiên với tay phải., comps: [reading, timing]}
+    - {id: L1M5, title: [Cách chạm phím, Touch and articulation], goal: Nghe và chơi được sự khác nhau giữa nối và ngắt., comps: [technique, expression]}
+    - {id: L1M6, title: [Mở rộng và tổng kết, Expanding and consolidating], goal: Dùng trọn một quãng tám và chơi bài hoàn chỉnh., comps: [notes, repertoire, improv]}
+- level: 2
+  title: [Sơ cấp, Beginner]
+  summary: Chơi hai tay cùng lúc, ba âm giai trưởng, hợp âm trưởng và thứ, đệm đơn giản với cường độ và pedal.
+  benchmark: Khoảng gần Grade 1 của các hệ thống phổ biến. Chỉ để tham khảo, không phải chứng nhận.
+  hours: [35, 60]
+  pre: [Đọc được hai khóa ở thế Đô, Giữ nhịp với móc đơn]
+  objectives: [Chơi hai tay với tiết tấu khác nhau, Chạy Đô Sol Fa trưởng một quãng tám, Dựng hợp âm trưởng và thứ, Đệm bằng hợp âm khối rải và valse, Tạo câu nhạc có cường độ]
+  competencies: {coordination: 24, scales: 24, chords: 25, rhythm: 24, theory: 24, reading: 23}
+  theory: [Cung và nửa cung, Dấu hóa, Công thức âm giai trưởng, Hóa biểu, Quãng, Hợp âm ba, I IV V]
+  technique: [Luồn ngón cái, Vắt ngón 3, Hợp âm khối, Cường độ, Pedal đổi trễ]
+  repertoire: [Chú cừu nhỏ, Khúc hoan ca có hợp âm, Điệu valse nhỏ, Soi gương]
+  ear: [Quãng 2 3 5 8, Trưởng và thứ, Giai điệu bốn nốt]
+  sight: [Bốn ô hai tay với nốt trầm ngân dài]
+  mistakes: [Ghép hai tay quá sớm, Ngón cái bật to khi luồn, Hợp âm át giai điệu, Đạp pedal cùng lúc với tay]
+  remedial: [Gõ hai tay lên đùi trước khi lên đàn, Tập riêng ba nốt quanh chỗ luồn ngón, Chơi trái thật nhỏ và phải thật to, Quay lại chế độ chờ nốt ở 50% tốc độ]
+  criteria: [Hai tay phối hợp từ 78%, Ba âm giai từ 80% ở hai buổi khác nhau, Dựng hợp âm đúng từ 80%]
+  exam:
+    - {title: [Âm giai Sol trưởng, G major scale], drill: {gen: scalePlay, params: {level: 2, key: G, hand: R, octaves: 1, tempo: 66}, n: 1}, pass: 80, comps: [scales, technique]}
+    - {title: [Dựng hợp âm, Build chords], drill: {gen: chordBuild, params: {level: 2}, n: 6}, pass: 80, comps: [chords, theory]}
+    - {title: [Trưởng hay thứ, Major or minor], drill: {gen: earChord, params: {level: 2}, n: 6}, pass: 75, comps: [ear]}
+    - {title: [Phối hợp hai tay, Hands together], drill: {gen: coordination, params: {level: 2, key: C, pattern: whole, tempo: 60}, n: 1}, pass: 78, comps: [coordination, timing], real: true}
+    - {title: [Thị tấu hai tay, Sight-read hands together], drill: {gen: sightReading, params: {level: 2, key: C, time: "4/4"}, n: 1}, pass: 70, comps: [sight, reading]}
+    - {title: [Biểu diễn có cảm xúc, Expressive playing], self: [Tôi chơi một bài của Level 2 có to dần và nhỏ dần, Giai điệu nổi hơn phần đệm, Tôi nghe lại bản ghi và nhận ra các câu nhạc], pass: 65, comps: [expression]}
+  modules:
+    - {id: L2M1, title: [Hai tay cùng chơi, Hands together], goal: Phối hợp hai tay từ dễ đến khác tiết tấu., comps: [coordination, timing]}
+    - {id: L2M2, title: [Cung và dấu hóa, Steps and accidentals], goal: Tự dựng âm giai trưởng từ công thức., comps: [theory, scales]}
+    - {id: L2M3, title: [Ba âm giai đầu tiên, First three scales], goal: Chạy Đô Sol Fa trưởng đúng ngón., comps: [scales, technique]}
+    - {id: L2M4, title: [Quãng và hợp âm, Intervals and chords], goal: Dựng nghe và nối các hợp âm cơ bản., comps: [chords, theory, ear]}
+    - {id: L2M5, title: [Đệm đơn giản, Simple accompaniment], goal: Ghép giai điệu với ba kiểu đệm., comps: [chords, coordination]}
+    - {id: L2M6, title: [Chơi có cảm xúc, Musical playing], goal: Dùng cường độ câu nhạc và pedal có chủ ý., comps: [expression, technique]}
+- level: 3
+  title: [Cơ bản nâng cao, Elementary]
+  summary: Giọng thứ, thể đảo, hợp âm rải, móc kép và nốt chấm dôi, bắt đầu thị tấu có hệ thống.
+  benchmark: Trong khoảng Grade 1 đến 2, chỉ để tham khảo.
+  hours: [50, 90]
+  pre: [Hai tay khác tiết tấu ổn định, Dựng được hợp âm trưởng và thứ]
+  objectives: [Phân biệt và chơi ba dạng âm giai thứ, Dùng vòng quãng năm để đọc hóa biểu, Nối hợp âm bằng thể đảo, Đọc nốt chấm dôi móc kép và đảo phách]
+  competencies: {scales: 34, chords: 35, rhythm: 34, arpeggios: 30, sight: 30, ear: 30}
+  theory: [Ba dạng giọng thứ, Vòng quãng năm, Thể đảo, Vòng hòa âm thông dụng]
+  technique: [Hợp âm rải một quãng tám, Âm giai hai tay, Xoay cẳng tay]
+  repertoire: [Minuet giản lược, Bài hát bốn hợp âm, Étude ngắn cho hợp âm rải]
+  ear: [Quãng 4 đúng, Trưởng thứ giảm tăng, Âm giai trưởng và thứ]
+  sight: [Bốn đến tám ô với hợp âm khối tay trái]
+  mistakes: [Quên nâng bậc 7 của thứ hòa thanh, Nốt chấm dôi bị đều hóa, Nhầm thể đảo với hợp âm khác]
+  remedial: [Nói tiết tấu bằng âm tiết trước khi gõ, Dựng mỗi hợp âm ở ba thể đảo, Trở lại một tay khi thị tấu]
+  criteria: [Sáu âm giai trưởng và thứ từ 80%, Nhận thể đảo từ 80%, Thị tấu từ 70%]
+  exam:
+    - {title: [Âm giai La thứ hòa thanh, A harmonic minor], drill: {gen: scalePlay, params: {level: 3, key: A, scale: harmonic, hand: R, octaves: 1}, n: 1}, pass: 80, comps: [scales]}
+    - {title: [Nhận thể đảo, Inversions], drill: {gen: inversionId, params: {level: 3}, n: 8}, pass: 80, comps: [chords]}
+    - {title: [Hợp âm rải, Arpeggio], drill: {gen: arpeggioPlay, params: {level: 3, key: C, hand: R}, n: 1}, pass: 80, comps: [arpeggios]}
+    - {title: [Tiết tấu móc kép, Sixteenth rhythms], drill: {gen: rhythmTap, params: {level: 3}, n: 3}, pass: 75, comps: [rhythm]}
+    - {title: [Thị tấu, Sight-reading], drill: {gen: sightReading, params: {level: 3}, n: 2}, pass: 70, comps: [sight, coordination]}
+    - {title: [Hóa biểu, Key signatures], drill: {gen: keySigId, params: {level: 3}, n: 6}, pass: 80, comps: [theory]}
+  modules:
+    - {id: L3M1, title: [Giọng thứ, Minor keys], goal: Hiểu quan hệ trưởng thứ song song và chơi ba dạng thứ., comps: [scales, theory], planned: [[Giọng thứ song song, Relative minor], [Thứ tự nhiên, Natural minor], [Thứ hòa thanh, Harmonic minor], [Thứ giai điệu, Melodic minor], [Giai điệu trong La thứ, A tune in A minor]]}
+    - {id: L3M2, title: [Hóa biểu và vòng quãng năm, Key signatures and circle of fifths], goal: Đọc hóa biểu đến ba dấu hóa., comps: [theory, reading], planned: [[Thứ tự dấu thăng, Order of sharps], [Thứ tự dấu giáng, Order of flats], [Vòng quãng năm, Circle of fifths], [Rê trưởng và Si giáng trưởng, D and B flat major]]}
+    - {id: L3M3, title: [Thể đảo, Chord inversions], goal: Nối hợp âm bằng đường ngắn nhất., comps: [chords], planned: [[Đảo một, First inversion], [Đảo hai, Second inversion], [Nối hợp âm bằng nốt chung, Common tones], [Ký hiệu gạch chéo, Slash chords]]}
+    - {id: L3M4, title: [Hợp âm rải, Broken chords and arpeggios], goal: Rải hợp âm đều một quãng tám., comps: [arpeggios, technique], planned: [[Hợp âm gãy, Broken chords], [Rải một quãng tám tay phải, Right-hand arpeggio], [Rải tay trái, Left-hand arpeggio], [Xoay cẳng tay, Forearm rotation]]}
+    - {id: L3M5, title: [Tiết tấu mới, New rhythms], goal: Đếm đúng nốt chấm dôi móc kép và đảo phách., comps: [rhythm, timing], planned: [[Nốt đen chấm dôi, Dotted quarters], [Móc kép, Sixteenth notes], [Móc đơn chấm dôi, Dotted eighths], [Đảo phách, Syncopation]]}
+    - {id: L3M6, title: [Bốn hợp âm, Four-chord songs], goal: Đệm vòng I V vi IV ở ba giọng., comps: [chords, coordination], planned: [[Hợp âm vi, The vi chord], [Vòng bốn hợp âm, The four-chord loop], [Đổi giọng cho vòng hòa âm, Same loop new key], [Đệm đảo phách nhẹ, Light syncopated comping]]}
+    - {id: L3M7, title: [Độc lập hai tay, Hand independence], goal: Hai tay giữ hai lớp vai trò khác nhau., comps: [coordination], planned: [[Legato chống staccato, Legato against staccato], [To chống nhỏ, Loud against soft], [Tay trái rải tay phải hát, Broken left hand with melody]]}
+    - {id: L3M8, title: [Thị tấu và cảm âm, Sight-reading and ear], goal: Xây thói quen đọc mới và nghe mỗi ngày., comps: [sight, ear], planned: [[Ba mươi giây trước khi đọc, The thirty-second scan], [Đọc theo nhóm, Reading in chunks], [Nghe âm giai trưởng thứ, Major versus minor scales], [Chép bốn nốt, Four-note dictation]]}
+    - {id: L3M9, title: [Tác phẩm Level 3, Level 3 pieces], goal: Học hoàn chỉnh một bản minuet và một ballad., comps: [repertoire, expression], planned: [[Phong cách minuet, Minuet style], [Ballad La thứ, A minor ballad], [Chuẩn bị biểu diễn nhỏ, A small performance]]}
+    - {id: PA1, path: A, title: [Nhập môn cổ điển, Classical foundations], goal: Chạm phím và câu nhạc cổ điển., comps: [repertoire, expression], planned: [[Minuet và gavotte, Minuet and gavotte], [Câu nhạc cân đối, Balanced phrases], [Kế hoạch học một bài cổ điển, Planning a classical piece]]}
+    - {id: PB1, path: B, title: [Nhập môn pop và ballad, Pop and ballad foundations], goal: Đệm và chơi giai điệu một bài hát hoàn chỉnh., comps: [chords, repertoire], planned: [[Cấu trúc bài hát, Song structure], [Verse nhẹ chorus đầy, Light verse full chorus], [Ballad đầu tiên, Your first ballad]]}
+- level: 4
+  title: [Tiền trung cấp, Lower intermediate]
+  summary: Âm giai hai quãng tám, hợp âm bảy, chức năng hòa âm, nhịp kép và đệm pop.
+  benchmark: Trong khoảng Grade 2 đến 3, chỉ để tham khảo.
+  hours: [70, 120]
+  pre: [Thể đảo và hợp âm rải một quãng tám, Thị tấu Level 3 từ 70%]
+  objectives: [Chạy âm giai hai quãng tám hai tay, Dùng hợp âm bảy và kết câu, Phân tích bằng chữ số La Mã, Chơi nhịp 6/8 và liên ba]
+  competencies: {scales: 44, chords: 45, rhythm: 44, arpeggios: 42, theory: 44, coordination: 43}
+  theory: [Hợp âm bảy, Chức năng hòa âm, Kết câu, Nhịp kép]
+  technique: [Hai quãng tám, Cân bằng hợp âm, Pedal nhịp và pedal trễ]
+  repertoire: [Sonatina chương chậm, Ballad pop, Bài 6/8]
+  ear: [Hợp âm bảy, Kết câu, Vòng hòa âm]
+  sight: [Tám ô với bass chuyển động]
+  mistakes: [Liên ba bị biến thành hai móc kép và móc đơn, Pedal che lỗi legato, Giai điệu chìm trong hợp âm]
+  remedial: [Nói ba âm tiết đều cho liên ba, Tập không pedal trước, Chơi riêng giọng trên cùng]
+  criteria: [Bốn âm giai hai quãng tám từ 80%, Phân tích vòng hòa âm từ 80%]
+  exam:
+    - {title: [Âm giai hai quãng tám, Two-octave scale], drill: {gen: scalePlay, params: {level: 4, key: D, hand: B, octaves: 2}, n: 1}, pass: 80, comps: [scales, coordination], real: true}
+    - {title: [Hợp âm bảy, Seventh chords], drill: {gen: chordBuild, params: {level: 4, pool: ["7", maj7, m7]}, n: 6}, pass: 80, comps: [chords]}
+    - {title: [Nghe vòng hòa âm, Hear progressions], drill: {gen: earProgression, params: {level: 4}, n: 5}, pass: 75, comps: [ear]}
+    - {title: [Nhịp 6/8, Compound time], drill: {gen: rhythmTap, params: {level: 4, time: "6/8"}, n: 2}, pass: 75, comps: [rhythm]}
+    - {title: [Thị tấu, Sight-reading], drill: {gen: sightReading, params: {level: 4}, n: 2}, pass: 70, comps: [sight]}
+  modules:
+    - {id: L4M1, title: [Âm giai hai quãng tám, Two-octave scales], goal: Chạy đều hai tay ở bốn giọng., comps: [scales, technique], planned: [[Nối hai quãng tám, Joining octaves], [Hai tay song song, Parallel scales], [Tập theo nhóm tiết tấu, Rhythmic grouping], [Tăng tốc an toàn, Building speed safely]]}
+    - {id: L4M2, title: [Hợp âm bảy, Seventh chords], goal: Dựng nghe và dùng bốn loại hợp âm bảy., comps: [chords, ear], planned: [[Bảy át, Dominant seventh], [Bảy trưởng, Major seventh], [Bảy thứ, Minor seventh], [Nửa giảm, Half-diminished], [Đảo hợp âm bảy, Inverting sevenths]]}
+    - {id: L4M3, title: [Hòa âm chức năng, Functional harmony], goal: Giải thích vì sao hợp âm này dẫn tới hợp âm kia., comps: [theory], planned: [[Chủ hạ át, Tonic subdominant dominant], [Chữ số La Mã, Roman numerals], [Kết trọn và kết nửa, Authentic and half cadences], [Kết biến cách và kết lừa, Plagal and deceptive cadences]]}
+    - {id: L4M4, title: [Nhịp kép và liên ba, Compound time and triplets], goal: Cảm nhận phách chia ba., comps: [rhythm, timing], planned: [[Nhịp 6/8, Six-eight time], [Liên ba móc đơn, Eighth triplets], [Chuyển giữa hai và ba, Switching two and three], [Nhịp 9/8 và 12/8, Nine-eight and twelve-eight]]}
+    - {id: L4M5, title: [Cân bằng âm thanh, Voicing and balance], goal: Làm nổi một giọng trong nhiều nốt., comps: [expression, technique], planned: [[Làm nổi nốt trên cùng, Voicing the top note], [Giai điệu ở tay trái, Melody in the left hand], [Lớp giữa thật nhẹ, Soft inner parts]]}
+    - {id: L4M6, title: [Pedal có chủ ý, Pedaling techniques], goal: Chọn đúng kiểu pedal cho từng đoạn., comps: [technique, expression], planned: [[Pedal nhịp, Rhythmic pedal], [Pedal trễ nâng cao, Legato pedal refined], [Nghe và làm sạch, Clearing the blur]]}
+    - {id: L4M7, title: [Đệm pop, Pop accompaniment], goal: Ba mẫu đệm dùng được ngay cho bài hát., comps: [chords, coordination, timing], planned: [[Quãng năm và quãng tám tay trái, Fifths and octaves in the left hand], [Mẫu ballad tám móc đơn, Eighth-note ballad pattern], [Mẫu pop đảo phách, Syncopated pop pattern], [Thêm nốt sus và add9, Adding sus and add9]]}
+    - {id: L4M8, title: [Dịch giọng, Transposition], goal: Chơi lại một vòng hòa âm ở giọng khác., comps: [theory, chords], planned: [[Nghĩ bằng bậc, Thinking in degrees], [Dịch giai điệu, Transposing melodies], [Dịch hợp âm cho ca sĩ, Transposing for a singer]]}
+    - {id: L4M9, title: [Diễn giải đầu tiên, First interpretation], goal: Đưa ra và bảo vệ lựa chọn diễn tấu., comps: [expression, repertoire], planned: [[Đọc dấu hiệu của tác giả, Reading the markings], [Sonatina chương chậm, A slow sonatina movement], [So sánh hai bản diễn, Comparing two performances]]}
+    - {id: PC1, path: C, title: [Đệm hát, Accompanying singers], goal: Đệm vững để người khác hát., comps: [chords, timing], planned: [[Chọn giọng cho người hát, Choosing a key], [Dạo đầu bốn ô, Four-bar intros], [Theo nhịp thở, Following breath], [Kết bài, Endings]]}
+    - {id: PF1, path: F, title: [Tai nghe và nhạc lý I, Ear and theory I], goal: Liên kết điều nghe được với tên gọi., comps: [ear, theory], planned: [[Hát theo bậc, Singing degrees], [Chép nhịp, Rhythm dictation], [Nghe kết câu, Hearing cadences]]}
+    - {id: PG1, path: G, title: [Chuẩn bị thi I, Exam preparation I], goal: Làm quen cấu trúc một kỳ thi thực hành., comps: [scales, sight], planned: [[Đọc đề cương chính thức, Reading the official syllabus], [Lịch 12 tuần, A 12-week schedule], [Thi thử, Mock exam]]}
+- level: 5
+  title: [Trung cấp, Intermediate]
+  summary: Mọi giọng trưởng thứ, hợp âm mở rộng, chơi bằng tai và bắt đầu ngẫu hứng, phối lại.
+  benchmark: Trong khoảng Grade 4 đến 5, chỉ để tham khảo.
+  hours: [120, 200]
+  pre: [Âm giai hai quãng tám, Hợp âm bảy và phân tích La Mã]
+  objectives: [Chơi âm giai ở mọi giọng, Dùng hợp âm 9 và át phụ, Chơi lại bài hát bằng tai, Ngẫu hứng tám ô trên vòng hòa âm]
+  competencies: {scales: 55, chords: 55, ear: 52, improv: 45, sight: 52, coordination: 54}
+  theory: [Hợp âm mở rộng, Át phụ, Chuyển giọng gần, Nhập môn đối vị]
+  technique: [Alberti bass, Bài tập Czerny và Hanon có chọn lọc, Độc lập tay nâng cao]
+  repertoire: [Sonatina trọn chương, Invention hai bè dễ, Bài tự phối]
+  ear: [Mọi quãng trong quãng tám, Hợp âm 7 và 9, Chép giai điệu tám ô]
+  sight: [Tám ô đến bốn dấu hóa]
+  mistakes: [Ngẫu hứng chạy âm giai không có câu, Alberti quá to, Học tốc độ trước độ đều]
+  remedial: [Hát trước khi chơi ngẫu hứng, Chơi Alberti thành hợp âm khối rồi rải, Chia nhóm bốn nốt]
+  criteria: [Tám giọng ngẫu nhiên từ 80%, Chép giai điệu từ 75%, Nộp một bản phối của riêng mình]
+  exam:
+    - {title: [Âm giai ngẫu nhiên, Random scales], drill: {gen: scalePlay, params: {level: 5}, n: 3}, pass: 80, comps: [scales, technique], real: true}
+    - {title: [Hợp âm mở rộng, Extended chords], drill: {gen: chordBuild, params: {level: 5}, n: 8}, pass: 80, comps: [chords]}
+    - {title: [Chép giai điệu, Melodic dictation], drill: {gen: earMelody, params: {level: 5}, n: 4}, pass: 75, comps: [ear]}
+    - {title: [Dịch giọng, Transposition], drill: {gen: transpose, params: {level: 5}, n: 4}, pass: 75, comps: [theory]}
+    - {title: [Ngẫu hứng, Improvisation], self: [Tôi ngẫu hứng tám ô không dừng, Có ít nhất một ý nhạc được lặp và biến đổi, Câu cuối nghe như đã kết], pass: 65, comps: [improv]}
+  modules:
+    - {id: L5M1, title: [Mọi giọng, All keys], goal: Chơi 24 âm giai và hợp âm rải chính., comps: [scales, arpeggios], planned: [[Nhóm phím đen, Black-key groups], [Lịch luân phiên 24 giọng, A 24-key rotation], [Hợp âm rải hai quãng tám, Two-octave arpeggios], [Âm giai ngược chiều, Contrary-motion scales]]}
+    - {id: L5M2, title: [Kỹ thuật mở rộng, Extended technique], goal: Xây độ đều và sức bền không căng cứng., comps: [technique, fingers], planned: [[Cách dùng Hanon thông minh, Using Hanon wisely], [Chọn bài Czerny, Choosing Czerny studies], [Lặp nốt và trill chậm, Repeated notes and slow trills], [Nhận biết dấu hiệu quá tải, Signs of overuse]]}
+    - {id: L5M3, title: [Hợp âm mở rộng, Chord extensions], goal: Thêm 9 11 13 và voicing phù hợp., comps: [chords], planned: [[Hợp âm 9, Ninth chords], [Hợp âm 11 và sus, Elevenths and sus], [Hợp âm 13, Thirteenth chords], [Bỏ nốt nào, What to leave out]]}
+    - {id: L5M4, title: [Át phụ và chuyển giọng, Secondary dominants and modulation], goal: Hiểu và tạo chuyển giọng gần., comps: [theory, ear], planned: [[V của V, V of V], [Át phụ tới vi và ii, Secondary dominants to vi and ii], [Hợp âm trục, Pivot chords], [Chuyển sang giọng quãng năm, Modulating up a fifth]]}
+    - {id: L5M5, title: [Alberti và nhập môn đối vị, Alberti bass and counterpoint], goal: Nghe hai giọng độc lập., comps: [coordination, reading], planned: [[Alberti bass, Alberti bass], [Hỏi đáp giữa hai giọng, Imitation], [Invention đầu tiên, A first invention], [Tập từng giọng, Practising voices]]}
+    - {id: L5M6, title: [Chơi bằng tai, Playing by ear], goal: Tìm giai điệu và hợp âm của bài hát quen., comps: [ear, chords], planned: [[Tìm chủ âm, Finding the tonic], [Nghe đường bass, Hearing the bass line], [Đoán hợp âm theo chức năng, Guessing chords by function], [Dựng lại một điệp khúc, Rebuilding a chorus]]}
+    - {id: L5M7, title: [Ngẫu hứng cơ bản, Improvisation basics], goal: Tạo câu nhạc ngẫu hứng có ý., comps: [improv, scales], planned: [[Ba nốt là đủ, Three notes are enough], [Ngũ cung trên vòng bốn hợp âm, Pentatonic over four chords], [Lặp và biến đổi, Repeat and vary], [Nhắm vào nốt hợp âm, Targeting chord tones]]}
+    - {id: L5M8, title: [Phối lại bài hát, Arranging basics], goal: Viết bản phối một trang., comps: [improv, theory, chords], planned: [[Mở đầu và kết, Intros and endings], [Thay đổi mật độ, Changing texture], [Viết ra lead sheet, Writing a lead sheet], [Bản phối đầu tiên, Your first arrangement]]}
+    - {id: L5M9, title: [Thị tấu trung cấp, Intermediate sight-reading], goal: Đọc liền mạch với nhiều dấu hóa., comps: [sight, reading], planned: [[Nhìn theo hình dạng hợp âm, Seeing chord shapes], [Không dừng lại, Never stopping], [Giọng có bốn dấu hóa, Keys with four accidentals]]}
+    - {id: PE1, path: E, title: [Sáng tác giai điệu, Writing melodies], goal: Viết giai điệu 16 ô có hòa âm., comps: [theory, improv], planned: [[Động cơ, Motifs], [Hỏi đáp mở rộng, Extended question and answer], [Hòa âm cho giai điệu, Harmonizing], [Bài hát đầu tiên, Your first song]]}
+    - {id: PH1, path: H, title: [Dự án tổng hợp, Integrated project], goal: Một chương trình nhỏ có cổ điển pop và ngẫu hứng., comps: [repertoire, improv], planned: [[Chọn chương trình, Choosing a program], [Tập xen kẽ, Interleaved practice], [Buổi diễn tại nhà, A home recital]]}
+- level: 6
+  title: [Trung cấp cao, Upper intermediate]
+  summary: Quãng tám, nốt đôi, hoa mỹ, pedal tinh tế, dẫn bè, đa âm và cửa vào jazz.
+  benchmark: Trong khoảng Grade 5 đến 6, chỉ để tham khảo.
+  hours: [180, 300]
+  pre: [Mọi giọng hai quãng tám, Hợp âm mở rộng, Invention hai bè]
+  objectives: [Chơi quãng tám không căng, Thực hiện hoa mỹ đúng phong cách, Dẫn bè mượt, Đọc và chơi lead sheet]
+  competencies: {technique: 65, chords: 65, coordination: 64, expression: 60, improv: 55, arpeggios: 63}
+  theory: [Dẫn bè, Hòa âm jazz cơ bản, Tái hòa âm]
+  technique: [Quãng tám, Quãng 3 và 6 đôi, Âm giai nửa cung, Pedal nửa]
+  repertoire: [Sonata dễ, Nocturne dễ, Jazz standard phạm vi công cộng hoặc do bạn nhập]
+  ear: [Thể đảo, Vòng ii V I, Điệu thức]
+  sight: [Mười hai ô đa âm đơn giản]
+  mistakes: [Khóa cổ tay khi chơi quãng tám, Rubato thành mất nhịp, Hoa mỹ chen vào phách]
+  remedial: [Tập quãng tám từng lượt ngắn 30 giây, Chơi đúng nhịp trước rồi mới rubato, Bỏ hoa mỹ rồi thêm lại]
+  criteria: [Âm giai nửa cung hai tay từ 80%, Vòng ii V I ở sáu giọng, Một tác phẩm trọn vẹn được giáo viên hoặc người nghe góp ý]
+  exam:
+    - {title: [Hợp âm rải hai quãng tám, Two-octave arpeggios], drill: {gen: arpeggioPlay, params: {level: 6, hand: B, octaves: 2}, n: 2}, pass: 80, comps: [arpeggios, technique], real: true}
+    - {title: [Nghe điệu thức, Hear modes], drill: {gen: earScale, params: {level: 6}, n: 6}, pass: 70, comps: [ear]}
+    - {title: [Nghe thể đảo, Hear inversions], drill: {gen: earInversion, params: {level: 6}, n: 6}, pass: 70, comps: [ear, chords]}
+    - {title: [Thị tấu, Sight-reading], drill: {gen: sightReading, params: {level: 6}, n: 2}, pass: 70, comps: [sight]}
+    - {title: [Trình diễn, Performance], self: [Tôi chơi trọn một tác phẩm Level 6 trước người nghe hoặc máy ghi, Rubato của tôi vẫn cho thấy phách nền, Tôi ghi được ba điều cần cải thiện], pass: 65, comps: [repertoire, expression]}
+  modules:
+    - {id: L6M1, title: [Âm giai và rải nâng cao, Advanced scales and arpeggios], goal: Ba đến bốn quãng tám và âm giai nửa cung., comps: [scales, arpeggios], planned: [[Ngón của âm giai nửa cung, Chromatic fingering], [Rải hợp âm bảy, Seventh-chord arpeggios], [Bốn quãng tám, Four octaves], [Tốc độ và độ nhẹ, Speed and lightness]]}
+    - {id: L6M2, title: [Quãng tám, Octaves], goal: Chơi quãng tám an toàn và vang., comps: [technique], planned: [[Dáng tay và khung tay, Hand frame], [Cổ tay đàn hồi, Elastic wrist], [Quãng tám legato, Legato octaves], [Giới hạn an toàn của bàn tay nhỏ, Small hands safely]]}
+    - {id: L6M3, title: [Nốt đôi, Double notes], goal: Quãng ba và sáu đôi rõ hai giọng., comps: [technique, fingers], planned: [[Quãng ba đôi, Double thirds], [Quãng sáu đôi, Double sixths], [Ngón thay thế, Finger substitution]]}
+    - {id: L6M4, title: [Hoa mỹ, Ornamentation], goal: Trill mordent turn đúng bối cảnh., comps: [technique, expression], planned: [[Trill, Trills], [Mordent và turn, Mordents and turns], [Nốt tựa dài và ngắn, Appoggiatura and acciaccatura], [Khác biệt giữa các thời kỳ, Period differences]]}
+    - {id: L6M5, title: [Dẫn bè và đa âm, Voice leading and polyphony], goal: Ba giọng rõ ràng trong hai tay., comps: [coordination, theory], planned: [[Bốn nguyên tắc dẫn bè, Four principles], [Tránh quãng năm song song, Parallel fifths], [Ba giọng hai tay, Three voices two hands], [Sinfonia đầu tiên, A first sinfonia]]}
+    - {id: L6M6, title: [Rubato và pedal tinh tế, Rubato and refined pedal], goal: Co giãn thời gian có kiểm soát., comps: [expression, timing], planned: [[Phách nền và giai điệu tự do, Steady bass free melody], [Pedal nửa, Half pedal], [Pedal una corda, Una corda], [Nocturne dễ, An easy nocturne]]}
+    - {id: L6M7, title: [Cửa vào jazz, Doorway to jazz], goal: Chơi ii V I và đọc lead sheet., comps: [chords, improv, rhythm], planned: [[Swing, Swing feel], [Vòng ii V I, The ii V I], [Shell voicing, Shell voicings], [Đọc lead sheet, Reading lead sheets]]}
+    - {id: L6M8, title: [Tái hòa âm cơ bản, Reharmonization basics], goal: Thay hợp âm mà giữ giai điệu., comps: [theory, chords], planned: [[Thay hợp âm song song, Relative substitution], [Thêm át phụ, Adding secondary dominants], [Bass đi từng bậc, Stepwise bass], [Tái hòa âm bài Ngôi sao nhỏ, Reharmonize Twinkle]]}
+    - {id: PD1, path: D, title: [Jazz I, Jazz I], goal: Blues và standard đầu tiên., comps: [improv, chords, rhythm], planned: [[Blues với hợp âm bảy, Blues with sevenths], [Comping hai tay, Two-hand comping], [Solo trên blues, Soloing on blues], [Standard đầu tiên, Your first standard]]}
+    - {id: PB2, path: B, title: [Phối ballad, Ballad arranging], goal: Độc tấu ballad có chiều sâu., comps: [chords, expression], planned: [[Bè giữa, Inner voices], [Tái hòa âm nhẹ, Light reharmonization], [Chuyển giọng ở điệp khúc cuối, Last-chorus modulation]]}
+- level: 7
+  title: [Nâng cao, Advanced]
+  summary: Kiểm soát kỹ thuật cao, đa tiết tấu, hòa âm mở rộng, đối vị và chuẩn bị biểu diễn.
+  benchmark: Trong khoảng Grade 7 đến 8, chỉ để tham khảo.
+  hours: [300, 500]
+  pre: [Quãng tám và nốt đôi an toàn, Đa âm ba giọng]
+  objectives: [Chơi đa tiết tấu 2:3 và 3:4, Phân tích chương sonata, Ngẫu hứng qua chuyển giọng, Học thuộc có phương pháp]
+  competencies: {technique: 75, rhythm: 75, theory: 75, sight: 70, memory: 70, improv: 68}
+  theory: [Hòa âm biến âm, Hình thức sonata, Đối vị bốn bè cơ bản]
+  technique: [Đa tiết tấu, Bước nhảy xa, Kiểm soát âm sắc]
+  repertoire: [Sonata trọn chương, Prelude và fugue, Étude]
+  ear: [Hòa âm biến âm, Hai bè, Chuyển giọng]
+  sight: [Trang nhạc hoàn chỉnh mức Level 5]
+  mistakes: [Đa tiết tấu bằng cách nhớ máy móc, Học thuộc chỉ bằng cơ tay, Tập nhanh quá sớm]
+  remedial: [Gõ đa tiết tấu trên bàn, Bắt đầu bài từ tám điểm khác nhau, Tập nhóm rất nhanh và rất ngắn]
+  criteria: [Chơi 3:2 và 4:3 đều tay, Thuộc một tác phẩm ít nhất năm trang, Phân tích được hình thức sonata]
+  exam:
+    - {title: [Kỹ thuật tổng hợp, Technical work], drill: {gen: scalePlay, params: {level: 8, hand: B, octaves: 4}, n: 2}, pass: 82, comps: [technique, scales], real: true}
+    - {title: [Nghe hòa âm, Harmonic hearing], drill: {gen: earProgression, params: {level: 7}, n: 6}, pass: 75, comps: [ear, theory]}
+    - {title: [Thị tấu, Sight-reading], drill: {gen: sightReading, params: {level: 7}, n: 2}, pass: 72, comps: [sight]}
+    - {title: [Chương trình thuộc lòng, Memorized program], self: [Tôi chơi thuộc 10 phút nhạc, Tôi có thể bắt đầu lại từ ít nhất năm điểm trong bài, Một người có chuyên môn đã nghe và góp ý], pass: 65, comps: [memory, repertoire]}
+  modules:
+    - {id: L7M1, title: [Kiểm soát kỹ thuật, Advanced control], goal: Đều tay ở tốc độ cao với âm sắc chủ động., comps: [technique], planned: [[Tập nhóm nhanh, Fast groups], [Bước nhảy xa, Leaps], [Âm sắc và tốc độ phím, Tone and key speed], [Chẩn đoán đoạn khó, Diagnosing a hard passage]]}
+    - {id: L7M2, title: [Đa tiết tấu, Polyrhythms], goal: Cảm nhận hai lớp nhịp cùng lúc., comps: [rhythm, coordination], planned: [[Hai chống ba, Two against three], [Ba chống bốn, Three against four], [Đa tiết tấu trong Chopin, Polyrhythm in Chopin], [Nhịp lẻ, Odd meters]]}
+    - {id: L7M3, title: [Hòa âm biến âm, Chromatic harmony], goal: Giải thích hợp âm ngoài giọng., comps: [theory], planned: [[Hợp âm vay mượn, Modal mixture], [Hợp âm Napoli, Neapolitan chord], [Quãng sáu tăng, Augmented sixths], [Chuyển giọng xa, Distant modulation]]}
+    - {id: L7M4, title: [Voicing nâng cao, Advanced voicings], goal: Voicing mở và rootless., comps: [chords], planned: [[Voicing không gốc, Rootless voicings], [Voicing quãng bốn, Quartal voicings], [Cấu trúc tầng trên, Upper structures]]}
+    - {id: L7M5, title: [Đối vị, Counterpoint], goal: Viết và chơi hai bè đúng nguyên tắc., comps: [theory, coordination], planned: [[Loài một đến ba, First to third species], [Chủ đề và đáp, Subject and answer], [Fugue ba bè, A three-voice fugue]]}
+    - {id: L7M6, title: [Hình thức lớn, Large forms], goal: Nghe và chơi theo cấu trúc dài., comps: [theory, repertoire], planned: [[Hình thức sonata, Sonata form], [Rondo và biến tấu, Rondo and variations], [Lập bản đồ tác phẩm, Mapping a piece]]}
+    - {id: L7M7, title: [Học thuộc, Memorization], goal: Bốn lớp trí nhớ bảo vệ lẫn nhau., comps: [memory], planned: [[Bốn loại trí nhớ, Four kinds of memory], [Điểm khởi động lại, Restart points], [Tập không đàn, Mental practice]]}
+    - {id: L7M8, title: [Chuẩn bị biểu diễn, Performance preparation], goal: Từ phòng tập đến trước khán giả., comps: [repertoire, expression], planned: [[Diễn thử, Mock performance], [Hồi hộp và hơi thở, Nerves and breath], [Phục hồi sau lỗi, Recovering from slips]]}
+    - {id: L7M9, title: [Ngẫu hứng qua giọng, Improvising through changes], goal: Nối câu qua hợp âm thay đổi., comps: [improv, ear], planned: [[Nốt dẫn đường, Guide tones], [Blues 12 ô, Twelve-bar blues], [Phát triển động cơ, Motivic development], [Chép một đoạn solo, Transcribing a solo]]}
+    - {id: PA2, path: A, title: [Cổ điển nâng cao, Advanced classical], goal: Học một sonata trọn vẹn., comps: [repertoire, technique], planned: [[Chọn ấn bản, Choosing an edition], [Sonata ba chương, A three-movement sonata], [Chương trình cân bằng, A balanced program]]}
+    - {id: PF2, path: F, title: [Tai nghe và nhạc lý II, Ear and theory II], goal: Chép hòa âm và hai bè., comps: [ear, theory], planned: [[Chép hai bè, Two-voice dictation], [Chép vòng hòa âm, Harmonic dictation], [Nghe chuyển giọng, Hearing modulation]]}
+    - {id: PC2, path: C, title: [Đệm nâng cao, Advanced accompaniment], goal: Đệm nhạc cụ và hợp xướng nhỏ., comps: [coordination, sight], planned: [[Thị tấu phần đệm, Sight-reading accompaniments], [Rút gọn phần đệm, Simplifying on the fly], [Dịch giọng tại chỗ, Transposing at sight]]}
+- level: 8
+  title: [Nhạc công nâng cao, Advanced musicianship]
+  summary: Hiểu phong cách từng thời kỳ, phân tích sâu, jazz nâng cao, sáng tác và ghi âm.
+  benchmark: Gần chương trình cuối phổ thông chuyên nhạc. Chỉ để tham khảo, không tương đương chính thức.
+  hours: [400, 700]
+  pre: [Biểu diễn được tác phẩm Level 7, Phân tích hòa âm biến âm]
+  objectives: [Diễn tấu bốn phong cách có căn cứ, Hòa âm điệu thức và ngẫu hứng, Sáng tác tác phẩm ngắn hoàn chỉnh, Tự đánh giá bản ghi]
+  competencies: {expression: 82, theory: 84, improv: 80, ear: 82, repertoire: 82}
+  theory: [Phân tích theo phong cách, Hòa âm điệu thức, Kỹ thuật thế kỷ 20]
+  technique: [Âm thanh theo thời kỳ, Bè phụ tinh tế]
+  repertoire: [Chương trình bốn thời kỳ]
+  ear: [Chép hòa âm bốn bè, Chép solo]
+  sight: [Đọc lead sheet và tổng phổ nhỏ]
+  mistakes: [Áp dụng một kiểu pedal cho mọi thời kỳ, Bắt chước bản thu mà không hiểu lý do]
+  remedial: [So sánh ba bản thu có ghi chú, Viết lý do cho mỗi lựa chọn pedal và tempo]
+  criteria: [Chương trình 20 phút bốn phong cách, Một sáng tác hoàn chỉnh, Nhận xét từ giáo viên hoặc nhạc công]
+  exam:
+    - {title: [Nghe điệu thức, Modes by ear], drill: {gen: earScale, params: {level: 8}, n: 8}, pass: 78, comps: [ear]}
+    - {title: [Dựng hợp âm mở rộng, Extended chords], drill: {gen: chordBuild, params: {level: 8}, n: 10}, pass: 88, comps: [chords]}
+    - {title: [Chương trình bốn phong cách, Four-style program], self: [Mỗi tác phẩm có âm thanh và pedal phù hợp thời kỳ, Tôi viết được lý do cho các lựa chọn, Tôi đã nhận góp ý từ người có chuyên môn], pass: 70, comps: [repertoire, expression]}
+  modules:
+    - {id: L8M1, title: [Baroque, Baroque style], goal: Articulation và cấu trúc trước pedal., comps: [expression, repertoire], planned: [[Nhịp điệu múa, Dance rhythms], [Articulation không pedal, Articulation without pedal], [Prelude và fugue, Prelude and fugue]]}
+    - {id: L8M2, title: [Cổ điển, Classical style], goal: Rõ ràng cân đối và kịch tính., comps: [expression, repertoire], planned: [[Câu hỏi và cân bằng, Phrase balance], [Sonata Haydn Mozart, Haydn and Mozart sonatas], [Beethoven và tương phản, Beethoven and contrast]]}
+    - {id: L8M3, title: [Lãng mạn, Romantic style], goal: Cantabile rubato và màu sắc., comps: [expression, repertoire], planned: [[Cantabile, Singing tone], [Chopin và rubato, Chopin and rubato], [Liszt Brahms và kết cấu dày, Dense textures]]}
+    - {id: L8M4, title: [Hiện đại, Modern styles], goal: Màu sắc và tiết tấu thế kỷ 20., comps: [expression, theory], planned: [[Ấn tượng, Impressionism], [Bartok và nhịp dân gian, Bartok and folk rhythm], [Tối giản, Minimalism]]}
+    - {id: L8M5, title: [Jazz nâng cao, Advanced jazz], goal: Đệm và solo trong ban nhỏ., comps: [improv, chords], planned: [[Comping tương tác, Interactive comping], [Thay ba cung, Tritone substitution], [Walking bass, Walking bass], [Hòa âm điệu thức, Modal harmony]]}
+    - {id: L8M6, title: [Sáng tác, Composition techniques], goal: Hoàn thành một tác phẩm ngắn., comps: [theory, improv], planned: [[Động cơ và phát triển, Motif and development], [Hình thức nhỏ, Small forms], [Viết cho piano, Writing idiomatically], [Hoàn thiện bản nhạc, Finishing the score]]}
+    - {id: L8M7, title: [Chép nhạc và phân tích, Transcription and analysis], goal: Học từ bản thu bằng tai., comps: [ear, theory], planned: [[Quy trình chép nhạc, A transcription process], [Chép hòa âm, Transcribing harmony], [Phân tích diễn tấu, Performance analysis]]}
+    - {id: L8M8, title: [Ghi âm, Recording], goal: Thu và đánh giá bản ghi của mình., comps: [expression, repertoire], planned: [[Đặt micro, Placing microphones], [Nghe phê bình, Critical listening], [Kế hoạch sửa sau bản thu, Revision plan]]}
+    - {id: PD2, path: D, title: [Jazz II, Jazz II], goal: Ngôn ngữ riêng trong jazz., comps: [improv, ear], planned: [[Bebop, Bebop lines], [Rootless và block chord, Rootless and block chords], [Chơi trong trio, Playing in a trio]]}
+    - {id: PE2, path: E, title: [Hoàn thiện sáng tác, Finishing compositions], goal: Danh mục ba tác phẩm gốc., comps: [theory, improv], planned: [[Phát triển dài, Long-form development], [Viết cho giọng hát và piano, Voice and piano], [Nhận phản hồi, Getting feedback]]}
+    - {id: PG2, path: G, title: [Chuẩn bị thi II, Exam preparation II], goal: Chương trình thi bậc cao., comps: [repertoire, scales, sight], planned: [[Chọn tác phẩm theo đề cương, Choosing syllabus pieces], [Viva và ghi chú chương trình, Viva and program notes], [Ngày thi, Exam day]]}
+- level: 9
+  title: [Làm chủ biểu diễn, Performance mastery]
+  summary: Cá tính diễn tấu, tác phẩm khó, chơi cùng người khác và quy trình luyện tập chuyên nghiệp.
+  benchmark: Mức dự bị đại học âm nhạc trở lên tùy tác phẩm. Cần giáo viên đánh giá trực tiếp.
+  hours: [600, 1000]
+  pre: [Chương trình 20 phút nhiều phong cách]
+  objectives: [Giữ chất lượng ổn định qua nhiều buổi diễn, Đệm cho ca sĩ và nhạc công, Phối nâng cao, Tự xây danh mục tác phẩm]
+  competencies: {repertoire: 92, expression: 90, technique: 90, coordination: 90}
+  theory: [Phân tích phục vụ diễn tấu, Nhạc thính phòng]
+  technique: [Tinh chỉnh cá nhân, Phòng chấn thương]
+  repertoire: [Recital 40 phút, Tác phẩm hòa tấu]
+  ear: [Nghe người chơi cùng trong thời gian thực]
+  sight: [Thị tấu phần đệm]
+  mistakes: [Tập quá nhiều khi sắp diễn, Lấn át người chơi cùng]
+  remedial: [Giảm khối lượng tuần diễn, Ghi âm riêng cân bằng hai người]
+  criteria: [Ít nhất hai buổi diễn thật, Một lần đệm trọn vẹn, Đánh giá trực tiếp từ giáo viên]
+  exam:
+    - {title: [Recital, Recital], self: [Tôi đã diễn chương trình 30 đến 40 phút trước khán giả, Tôi đã xử lý được sự cố mà không dừng, Tôi có bản ghi và nhận xét của chuyên gia], pass: 70, comps: [repertoire, expression]}
+    - {title: [Đệm cho người khác, Collaborative playing], self: [Tôi theo được hơi thở của ca sĩ hoặc nhạc công, Cân bằng âm lượng phù hợp, Người chơi cùng muốn làm việc lại với tôi], pass: 70, comps: [coordination, ear]}
+    - {title: [Thị tấu, Sight-reading], drill: {gen: sightReading, params: {level: 9}, n: 3}, pass: 78, comps: [sight]}
+  modules:
+    - {id: L9M1, title: [Diễn giải cá nhân, Individual interpretation], goal: Lựa chọn có căn cứ và có cá tính., comps: [expression], planned: [[Từ văn bản đến ý tưởng, From text to idea], [Nghe nhiều bản thu, Listening across recordings], [Bảo vệ quan điểm, Defending choices]]}
+    - {id: L9M2, title: [Tinh chỉnh kỹ thuật, Technical refinement], goal: Giải quyết giới hạn cá nhân an toàn., comps: [technique], planned: [[Kiểm kê kỹ thuật, A technical audit], [Sức khỏe người chơi đàn, Musician health], [Chu kỳ tập, Training cycles]]}
+    - {id: L9M3, title: [Tác phẩm khó, Difficult repertoire], goal: Kế hoạch ba tháng cho một tác phẩm lớn., comps: [repertoire, memory], planned: [[Phân rã tác phẩm, Breaking down a work], [Lịch ngược từ ngày diễn, Backward planning], [Nghỉ và quay lại, Resting a piece]]}
+    - {id: L9M4, title: [Ổn định trên sân khấu, Consistency on stage], goal: Chất lượng lặp lại được., comps: [repertoire], planned: [[Thói quen trước giờ diễn, Pre-performance routine], [Tập trong điều kiện xấu, Practising under pressure], [Nhật ký biểu diễn, Performance log]]}
+    - {id: L9M5, title: [Piano hòa tấu, Collaborative piano], goal: Đệm cho giọng hát và nhạc cụ., comps: [coordination, ear], planned: [[Thở cùng ca sĩ, Breathing with singers], [Đệm nhạc cụ, Accompanying instruments], [Diễn tập hiệu quả, Efficient rehearsal]]}
+    - {id: L9M6, title: [Phối nâng cao, Advanced arranging], goal: Chuyển soạn cho piano độc tấu., comps: [theory, improv], planned: [[Rút gọn tổng phổ, Score reduction], [Ba tay trên hai tay, Three-hand effect], [Hoàn thiện bản phối, Finishing an arrangement]]}
+    - {id: L9M7, title: [Phương pháp chuyên nghiệp, Professional practice], goal: Tự quản lý danh mục và tiến độ., comps: [repertoire, memory], planned: [[Danh mục ba tầng, Three-tier repertoire], [Xem lại theo quý, Quarterly review], [Làm việc với giáo viên, Working with a teacher]]}
+- level: 10
+  title: [Nhạc công độc lập, Independent musician]
+  summary: Tự học suốt đời, giữ kỹ thuật, sáng tạo tác phẩm riêng và xây danh mục biểu diễn. Hoàn thành level này không đồng nghĩa với việc trở thành nghệ sĩ chuyên nghiệp.
+  hours: [500, 2000]
+  pre: [Có kinh nghiệm biểu diễn thật, Tự học được tác phẩm mới]
+  objectives: [Lập và theo kế hoạch năm của riêng mình, Giữ kỹ thuật dài hạn, Hoàn thành danh mục tác phẩm và sáng tác, Nhận phản hồi từ cộng đồng nhạc công]
+  competencies: {repertoire: 97, improv: 92, theory: 94, expression: 95}
+  theory: [Nghiên cứu theo chủ đề tự chọn]
+  technique: [Chương trình duy trì, Phòng chấn thương]
+  repertoire: [Danh mục cá nhân]
+  ear: [Chép nhạc định kỳ]
+  sight: [Thị tấu hằng tuần ở thể loại mới]
+  mistakes: [Chỉ chơi bài quen, Bỏ phản hồi từ bên ngoài]
+  remedial: [Mỗi quý một tác phẩm ngoài vùng quen thuộc, Hẹn lịch gặp giáo viên hoặc đồng nghiệp]
+  criteria: [Danh mục ít nhất 60 phút, Một tác phẩm hoặc bản phối gốc được trình diễn, Kế hoạch năm có xem lại]
+  exam:
+    - {title: [Danh mục cá nhân, Portfolio], self: [Tôi có danh mục 60 phút sẵn sàng biểu diễn, Tôi có ít nhất một tác phẩm hoặc bản phối gốc, Danh mục có bản ghi chất lượng tốt], pass: 75, comps: [repertoire]}
+    - {title: [Tự đánh giá, Self-assessment], self: [Tôi viết được ba điểm mạnh và ba điểm yếu có bằng chứng, Tôi có kế hoạch 12 tháng, Tôi nhận phản hồi bên ngoài ít nhất mỗi quý], pass: 75, comps: [expression, memory]}
+    - {title: [Duy trì kỹ thuật, Technique maintenance], drill: {gen: scalePlay, params: {level: 9, hand: B, octaves: 4}, n: 3}, pass: 88, comps: [technique, scales], real: true}
+  modules:
+    - {id: L10M1, title: [Tự học độc lập, Independent study], goal: Tự thiết kế lộ trình học., comps: [memory, theory], planned: [[Đặt câu hỏi nghiên cứu, Framing a question], [Tìm nguồn đáng tin, Finding reliable sources], [Kế hoạch năm, A yearly plan]]}
+    - {id: L10M2, title: [Quản lý danh mục, Repertoire management], goal: Giữ tác phẩm luôn sẵn sàng., comps: [repertoire, memory], planned: [[Chu kỳ ôn, Maintenance cycles], [Xây chương trình, Programming a recital]]}
+    - {id: L10M3, title: [Sáng tác nâng cao, Advanced composition], goal: Tìm tiếng nói riêng., comps: [improv, theory], planned: [[Ngôn ngữ cá nhân, A personal language], [Tác phẩm nhiều phần, Multi-section works], [Bản phối gốc, Original arrangements]]}
+    - {id: L10M4, title: [Duy trì kỹ thuật, Technique maintenance], goal: Hai mươi phút giữ phong độ mỗi ngày., comps: [technique], planned: [[Chương trình 20 phút, A 20-minute routine], [Tuổi tác và cơ thể, Body over decades]]}
+    - {id: L10M5, title: [Danh mục và bản sắc, Portfolio and identity], goal: Giới thiệu bản thân như một nhạc công., comps: [repertoire, expression], planned: [[Bản thu giới thiệu, Demo recordings], [Kể câu chuyện của chương trình, Telling a story], [Phát triển lâu dài, Lifelong growth]]}

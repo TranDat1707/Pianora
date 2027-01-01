@@ -1,0 +1,88 @@
+- id: A
+  title: [Piano cổ điển, Classical piano]
+  summary: Đọc bản nhạc kỹ, âm thanh tinh tế và tác phẩm qua các thời kỳ.
+  from: 3
+  modules: [PA1, L4M9, L5M5, L6M4, L6M5, L6M6, PA2, L8M1, L8M2, L8M3, L8M4]
+  boost: [reading, technique, expression, scales]
+  projects:
+    - {title: Buổi diễn hai bài minuet, what: "Học thuộc hai điệu múa ngắn và ghi âm liền một mạch.", level: 3}
+    - {title: Chương chậm của một sonatina, what: "Chọn nốt đích cho từng câu và viết một trang ghi chú diễn tấu.", level: 4}
+    - {title: Invention hai bè, what: "Ghi âm riêng từng giọng rồi ghép, sau đó chơi trọn bằng hai tay.", level: 5}
+  exercises: [{gen: scalePlay, params: {level: 4}, n: 2}, {gen: sightReading, params: {level: 4}, n: 2}]
+- id: B
+  title: [Pop và ballad, Pop and ballad]
+  summary: Chơi và phối những bài hát bạn yêu thích với hòa âm đẹp.
+  from: 3
+  modules: [PB1, L3M6, L4M7, L5M3, L5M6, L5M8, PB2, L6M8]
+  boost: [chords, timing, coordination, arpeggios]
+  projects:
+    - {title: Một điệp khúc bốn hợp âm, what: "Chơi vòng I V vi IV ở ba giọng với hai kiểu đệm.", level: 3}
+    - {title: Ballad có dạo đầu, what: "Tự viết bốn ô dạo đầu và bốn ô kết cho một bài bạn nhập vào.", level: 4}
+    - {title: Bản phối độc tấu, what: "Phối lại một bài với verse nhẹ và chorus đầy, ghi âm để so sánh trước và sau.", level: 6}
+  exercises: [{gen: coordination, params: {level: 4}, n: 2}, {gen: inversionPlay, params: {level: 3}, n: 2}]
+- id: C
+  title: [Đệm hát, Piano accompaniment]
+  summary: Đệm vững nhịp, đổi giọng nhanh và lắng nghe người hát.
+  from: 4
+  modules: [PC1, L4M7, L4M8, L5M6, PC2, L9M5]
+  boost: [chords, timing, ear]
+  projects:
+    - {title: Đệm cho chính mình hát, what: "Giữ hợp âm khối đều trong khi bạn hát hoặc nói lời.", level: 4}
+    - {title: Một bài ba giọng, what: "Đệm cùng một bài ở ba giọng khác nhau trong một buổi.", level: 4}
+    - {title: Đệm người thật, what: "Tập và ghi âm với một người hát, rồi hỏi họ điều gì cần thay đổi.", level: 5}
+  exercises: [{gen: coordination, params: {level: 4, pattern: bassChord}, n: 2}, {gen: transpose, params: {level: 4}, n: 3}]
+- id: D
+  title: [Jazz và ngẫu hứng, Jazz and improvisation]
+  summary: Swing, hợp âm mở rộng và câu chuyện ngẫu hứng của riêng bạn.
+  from: 5
+  modules: [L5M7, L6M7, PD1, L7M4, L7M9, L8M5, PD2]
+  boost: [improv, chords, rhythm, ear]
+  projects:
+    - {title: Blues 12 ô, what: "Chơi bass và hợp âm shell qua ba vòng blues không dừng.", level: 5}
+    - {title: Chép tám ô solo, what: "Chép bằng tai tám ô từ một bản thu và chơi lại cùng bản thu.", level: 6}
+    - {title: Standard trọn vẹn, what: "Chơi chủ đề, hai vòng solo và trở về chủ đề.", level: 7}
+  exercises: [{gen: chordBuild, params: {level: 5}, n: 6}, {gen: earChord, params: {level: 5}, n: 6}]
+- id: E
+  title: [Sáng tác và phối khí, Composition and arrangement]
+  summary: Biến ý tưởng thành bản nhạc hoàn chỉnh.
+  from: 5
+  modules: [L5M8, PE1, L6M8, L8M6, PE2, L9M6, L10M3]
+  boost: [theory, improv, chords, ear]
+  projects:
+    - {title: Giai điệu tám ô, what: "Viết câu hỏi và câu đáp, sau đó chọn hợp âm cho từng ô.", level: 4}
+    - {title: Bài hát 16 ô, what: "Hoàn thành một bài có phần A và B, xuất ra MIDI và ghi âm.", level: 5}
+    - {title: Bộ ba tiểu phẩm, what: "Ba tác phẩm ngắn có chung một động cơ.", level: 8}
+  exercises: [{gen: transpose, params: {level: 5}, n: 4}, {gen: earProgression, params: {level: 5}, n: 4}]
+- id: F
+  title: [Nhạc lý và cảm âm, Theory and ear training]
+  summary: Nghe ra và gọi tên được những gì đang vang lên.
+  from: 3
+  modules: [L3M2, L3M8, L4M3, PF1, L5M4, L5M6, L7M3, PF2, L8M7]
+  boost: [theory, ear, notes]
+  projects:
+    - {title: Nhật ký quãng, what: "Mỗi tuần tìm ba bài hát bắt đầu bằng một quãng đã học.", level: 3}
+    - {title: Chép một bài dân ca, what: "Nghe và ghi lại trọn giai điệu một bài đơn giản.", level: 4}
+    - {title: Bản đồ hòa âm, what: "Phân tích bằng chữ số La Mã hợp âm của ba bài hát bạn thích.", level: 5}
+  exercises: [{gen: earInterval, params: {level: 4}, n: 8}, {gen: inversionId, params: {level: 3}, n: 6}]
+- id: G
+  title: [Luyện thi, Examination preparation]
+  summary: Chuẩn bị có lịch trình cho kỳ thi thực hành. Luôn đối chiếu đề cương chính thức của đơn vị tổ chức.
+  from: 4
+  modules: [PG1, L4M1, L5M1, L5M9, L7M7, L7M8, PG2]
+  boost: [scales, sight, ear, repertoire]
+  projects:
+    - {title: Thi thử tại nhà, what: "Chơi âm giai, thị tấu và một bài trong một lượt, không làm lại.", level: 4}
+    - {title: Chương trình ba bài, what: "Ba tác phẩm khác phong cách, ghi hình liền mạch.", level: 5}
+    - {title: Thi thử trước người nghe, what: "Mời ít nhất một người nghe và xin nhận xét bằng chữ.", level: 6}
+  exercises: [{gen: scalePlay, params: {level: 5}, n: 3}, {gen: sightReading, params: {level: 5}, n: 2}]
+- id: H
+  title: [Toàn diện, Comprehensive piano education]
+  summary: Cân bằng giữa đọc, nghe, kỹ thuật, sáng tạo và biểu diễn.
+  from: 3
+  modules: [L3M9, L4M5, L5M6, L5M7, PH1, L6M5, L7M6, L8M8, L10M5]
+  boost: [reading, ear, technique, improv]
+  projects:
+    - {title: Buổi diễn gia đình, what: "Một bài cổ điển, một bài hát có đệm và một đoạn ngẫu hứng.", level: 3}
+    - {title: Một giai điệu ba phong cách, what: "Chơi cùng giai điệu kiểu minuet, ballad và blues.", level: 5}
+    - {title: Album của năm, what: "Ghi sáu bản thu trong năm và viết nhận xét về sự thay đổi.", level: 6}
+  exercises: [{gen: coordination, params: {level: 3}, n: 2}, {gen: earMelody, params: {level: 3}, n: 4}]

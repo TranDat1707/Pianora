@@ -1,0 +1,396 @@
+L0M1:
+  - id: L0M1-1
+    title: [Cây đàn piano và âm thanh của nó, The piano and its sound]
+    min: 10
+    comps: [keyboard, ear]
+    learn: [Biết phím trái cho âm trầm và phím phải cho âm cao, Nghe và phân biệt được hai âm cao thấp, Chơi được tiếng đàn to nhỏ theo ý mình]
+    why: Mọi bản nhạc đều dựa trên việc đi lên và đi xuống trên bàn phím. Nắm được hướng đi, bạn sẽ không bị lạc.
+    know: Chưa cần biết gì cả. Đây là bài đầu tiên.
+    idea: |
+      Hãy tưởng tượng bàn phím là một cầu thang nằm ngang. Càng bước sang **phải**, âm càng cao, giống tiếng chim hót. Càng bước sang **trái**, âm càng trầm, giống tiếng sấm ở xa.
+
+      Khi bạn nhấn phím, một chiếc búa bọc nỉ bên trong đàn gõ vào dây. Nhấn nhanh thì búa bay nhanh và tiếng to. Nhấn chậm thì tiếng nhỏ. Vì vậy to hay nhỏ phụ thuộc vào **tốc độ nhấn phím**, không phải vào việc bạn đè mạnh bao lâu.
+    theory: |
+      Độ cao thấp của âm gọi là **cao độ (pitch)**. Mỗi phím có một cao độ riêng. Dây dài và nặng rung chậm, tạo âm trầm. Dây ngắn và nhẹ rung nhanh, tạo âm cao.
+
+      Một cây piano đầy đủ có **88 phím**: 52 phím trắng và 36 phím đen. Đàn 61 hoặc 49 phím vẫn đủ cho vài năm đầu vì bài cho người mới nằm ở vùng giữa.
+    see: {cap: "Ba phím ở ba vùng: trầm, giữa và cao.", keys: [C2, C4, C6]}
+    hear: {cap: "Nghe năm nốt đi lên rồi đi xuống.", score: {tempo: 80, rh: "C4:q D4 E4 F4 | G4:h F4:q E4 | D4:q C4:h."}}
+    guide:
+      - {say: "Nhấn một phím thật trầm rồi một phím thật cao. Ở đây hãy dùng hai phím được đánh dấu.", press: [C3, C5]}
+      - {say: "Bây giờ đi từng bước sang phải. Để ý âm cao dần.", press: [C4, D4, E4, F4, G4]}
+      - {say: "Đi ngược về bên trái. Âm trầm dần.", press: [G4, F4, E4, D4, C4]}
+    solo:
+      - {say: "Nghe hai nốt và cho biết nốt sau cao hơn hay thấp hơn.", drill: {gen: earHighLow, params: {level: 0}, n: 5}}
+    mistakes:
+      - ["Cố đè phím thật mạnh sau khi tiếng đã vang.", "Tiếng đàn được quyết định ngay lúc búa gõ dây. Sau đó chỉ cần giữ phím nhẹ nhàng."]
+      - ["Nhầm bên trái là cao vì nó nằm đầu tiên.", "Nhớ câu: phải cao, trái trầm. Thử nhấn hai đầu bàn phím mỗi khi quên."]
+    quiz:
+      - {q: "Đi sang bên phải bàn phím thì âm thế nào?", o: [Cao dần, Trầm dần, Không đổi], a: 0, why: "Dây đàn phía phải ngắn hơn, rung nhanh hơn nên âm cao hơn."}
+      - {q: "Điều gì làm tiếng đàn to hơn?", o: [Giữ phím lâu hơn, Nhấn phím nhanh hơn, Nhấn bằng ngón cái], a: 1, why: "Phím xuống nhanh thì búa gõ dây nhanh, tạo tiếng to."}
+      - {q: "Đàn piano tiêu chuẩn có bao nhiêu phím?", o: ["61", "76", "88"], a: 2, why: "52 phím trắng cộng 36 phím đen là 88."}
+    test: {say: "Nghe và trả lời 6 câu về cao thấp. Cần đúng từ 80%.", drill: {gen: earHighLow, params: {level: 0}, n: 6}, pass: 80}
+    sum: ["Phải cao, trái trầm.", "Tốc độ nhấn phím quyết định to nhỏ.", "Cao độ là độ cao thấp của âm."]
+  - id: L0M1-2
+    title: [Nhóm hai và nhóm ba phím đen, Groups of two and three black keys]
+    min: 10
+    pre: [L0M1-1]
+    comps: [keyboard]
+    learn: [Nhìn ra quy luật 2–3 của phím đen, Dùng phím đen làm cột mốc để tìm đường]
+    why: 88 phím trông giống nhau sẽ rất rối. Phím đen chính là biển chỉ đường giúp bạn tìm mọi nốt mà không phải đếm.
+    know: Bạn đã biết bên phải cao hơn bên trái.
+    recall: {q: "Phím bên trái cho âm trầm hay cao?", o: [Trầm, Cao], a: 0, why: "Trái trầm, phải cao.", from: L0M1-1}
+    idea: |
+      Nhìn vào các phím đen, bạn sẽ thấy chúng không rải đều. Chúng đứng thành nhóm: **hai phím**, rồi **ba phím**, rồi lại hai, lại ba, lặp mãi đến hết đàn.
+
+      Giống như các cột đèn trên một con phố dài: cứ thấy cụm hai cột là bạn biết mình đang ở góc phố nào.
+    theory: |
+      Một chu kỳ gồm 7 phím trắng và 5 phím đen, tổng cộng **12 phím**, rồi lặp lại. Bốn phím trắng ở giữa hai nhóm đen không có phím đen xen vào tại hai chỗ: giữa Mi–Fa và giữa Si–Đô.
+
+      Quy luật này giống nhau trên mọi đàn piano, organ và keyboard.
+    see: {cap: "Nhóm hai phím đen và nhóm ba phím đen ở vùng giữa đàn.", keys: [C#4, D#4, F#4, G#4, A#4]}
+    hear: {cap: "Nghe nhóm hai rồi nhóm ba phím đen.", score: {tempo: 72, rh: "C#4:q D#4:h. | F#4:q G#4 A#4:h"}}
+    guide:
+      - {say: "Nhấn hai phím đen của một nhóm hai.", press: [C#4, D#4]}
+      - {say: "Nhấn ba phím đen của nhóm ba.", press: [F#4, G#4, A#4]}
+      - {say: "Sang phải một chu kỳ: nhóm hai tiếp theo.", press: [C#5, D#5]}
+      - {say: "Trên đàn thật, hãy nhắm mắt và sờ tìm.", do: ["Sờ thấy một nhóm hai phím đen", "Sờ thấy một nhóm ba phím đen", "Đếm được đàn của mình có bao nhiêu nhóm hai"]}
+    solo:
+      - {say: "Tìm nhóm ba ở vùng trầm rồi nhóm hai ở vùng trầm.", press: [F#3, G#3, A#3, C#3, D#3]}
+    mistakes:
+      - ["Đếm phím từ đầu đàn để tìm nốt.", "Đừng đếm. Tìm nhóm phím đen gần nhất rồi nhìn vị trí tương đối."]
+      - ["Nghĩ giữa hai phím trắng nào cũng có phím đen.", "Có hai cặp không có: Mi–Fa và Si–Đô. Nhìn kỹ hai khe trống đó."]
+    quiz:
+      - {q: "Sau một nhóm hai phím đen, đi sang phải sẽ gặp nhóm mấy phím?", o: [Nhóm hai, Nhóm ba, Nhóm bốn], a: 1, why: "Hai kiểu nhóm luôn xen kẽ nhau."}
+      - {q: "Một chu kỳ lặp của bàn phím có bao nhiêu phím tính cả đen và trắng?", o: ["7", "10", "12"], a: 2, why: "7 phím trắng cộng 5 phím đen."}
+      - {q: "Vì sao không nên đếm phím từ đầu đàn?", o: [Vì đàn có số phím khác nhau và rất chậm, Vì phím đầu không có âm, Vì chỉ giáo viên mới được đếm], a: 0, why: "Nhóm phím đen thì giống nhau trên mọi cây đàn."}
+    test: {say: "Nhấn lần lượt: nhóm hai ở giữa, nhóm ba ở giữa, rồi nhóm hai cao hơn.", press: [C#4, D#4, F#4, G#4, A#4, C#5, D#5], pass: 80}
+    sum: ["Phím đen đứng thành nhóm 2 và 3, xen kẽ nhau.", "Mỗi chu kỳ có 12 phím rồi lặp lại."]
+  - id: L0M1-3
+    title: [Tìm nốt Đô và Đô giữa, Finding C and middle C]
+    min: 12
+    pre: [L0M1-2]
+    comps: [keyboard, notes]
+    learn: [Tìm mọi nốt Đô trong vài giây, Biết Đô giữa (C4) nằm ở đâu, Hiểu quãng tám là gì]
+    why: Đô giữa là "nhà" của người học piano. Hai tay, hai khóa nhạc và hầu hết bài đầu tiên đều xuất phát quanh đây.
+    know: Bạn cần nhận ra nhóm hai phím đen.
+    recall: {q: "Nhóm phím đen nào đứng cạnh nhóm ba?", o: [Nhóm hai, Nhóm bốn], a: 0, why: "Nhóm hai và nhóm ba xen kẽ nhau.", from: L0M1-2}
+    idea: |
+      Tìm một nhóm **hai phím đen**. Phím trắng nằm **ngay bên trái** nhóm đó là nốt **Đô (C)**. Ở đâu có nhóm hai, ở đó có Đô.
+
+      Nhấn vài nốt Đô khác nhau. Chúng nghe rất giống nhau, chỉ khác cao hay trầm, như cùng một câu do người lớn và trẻ con nói.
+    theory: |
+      Khoảng cách từ một nốt Đô đến nốt Đô kế tiếp gọi là **quãng tám (octave)**. Âm ở trên rung nhanh gấp đôi âm ở dưới, nên tai ta nghe chúng như "cùng một nốt".
+
+      Để phân biệt, người ta đánh số. Nốt Đô gần giữa đàn nhất là **Đô giữa, ký hiệu C4 (Middle C)**. Trên đàn 88 phím, đó là nốt Đô thứ tư tính từ bên trái.
+    see: {cap: "Các nốt Đô từ trầm đến cao. Đô giữa là C4.", keys: [C3, C4, C5]}
+    hear: {cap: "Ba nốt Đô cách nhau từng quãng tám.", score: {tempo: 66, lh: "C3:w | r:w | r:w", rh: "r:w | C4:w | C5:w"}}
+    guide:
+      - {say: "Nhấn Đô giữa, ngay bên trái nhóm hai phím đen ở giữa.", press: [C4]}
+      - {say: "Nhấn Đô cao hơn một quãng tám.", press: [C5]}
+      - {say: "Nhấn Đô thấp hơn Đô giữa một quãng tám.", press: [C3]}
+      - {say: "Nhảy giữa các nốt Đô.", press: [C3, C4, C5, C4, C3]}
+    solo:
+      - {say: "Nhấn một nốt Đô bất kỳ mà không dùng nhãn trên phím. Lặp lại vài lần ở các vùng khác nhau.", drill: {gen: findKey, params: {level: 0, pool: [C]}, n: 3}}
+    mistakes:
+      - ["Nhầm Đô với Fa vì cả hai đều nằm bên trái một nhóm phím đen.", "Đô ở cạnh nhóm hai, Fa ở cạnh nhóm ba. Đếm số phím đen trước khi nhấn."]
+      - ["Ngồi lệch nên tưởng Đô giữa nằm ở chỗ khác.", "Ngồi sao cho rốn thẳng với vùng giữa đàn, gần Đô giữa."]
+    quiz:
+      - {q: "Đô nằm ở đâu?", o: [Ngay bên trái nhóm hai phím đen, Ngay bên phải nhóm hai phím đen, Ngay bên trái nhóm ba phím đen], a: 0, why: "Bên trái nhóm ba là Fa, còn bên phải nhóm hai là Mi."}
+      - {q: "C4 là gì?", o: [Nốt Đô cao nhất, Đô giữa, Bốn nốt Đô chơi cùng lúc], a: 1, why: "Số 4 chỉ vị trí quãng tám."}
+      - {q: "Hai nốt Đô liền nhau cách nhau một khoảng gọi là gì?", o: [Nửa cung, Hợp âm, Quãng tám], a: 2, why: "Âm trên rung nhanh gấp đôi âm dưới."}
+    test: {say: "Chơi lần lượt Đô giữa, Đô cao, Đô giữa, Đô trầm.", press: [C4, C5, C4, C3], pass: 75}
+    sum: ["Đô ở ngay bên trái nhóm hai phím đen.", "C4 là Đô giữa.", "Từ Đô đến Đô là một quãng tám."]
+  - id: L0M1-4
+    title: [Bảy tên nốt nhạc, The seven note names]
+    min: 15
+    pre: [L0M1-3]
+    comps: [keyboard, notes]
+    learn: [Gọi tên bảy phím trắng bằng cả hai hệ, Tìm bất kỳ phím trắng nào dựa vào phím đen]
+    why: Tên nốt là bảng chữ cái của âm nhạc. Sách quốc tế dùng C D E, còn người Việt quen Đô Rê Mi, nên bạn cần cả hai.
+    know: Bạn cần tìm được nốt Đô.
+    recall: {q: "Nốt nằm ngay bên trái nhóm hai phím đen là gì?", o: [Đô, Fa, La], a: 0, why: "Đó chính là Đô (C).", from: L0M1-3}
+    idea: |
+      Chỉ có **bảy** tên cho phím trắng: Đô, Rê, Mi, Fa, Sol, La, Si. Hết Si lại quay về Đô. Hệ quốc tế dùng chữ cái: **C D E F G A B**.
+
+      Đừng học thuộc từ trái sang phải. Hãy gắn mỗi nốt với phím đen: Rê **lọt giữa** nhóm hai, Đô và Mi ôm hai bên nhóm hai; Fa và Si ôm hai bên nhóm ba, còn Sol và La lọt ở giữa nhóm ba.
+    theory: |
+      | Việt | Quốc tế | Vị trí |
+      |---|---|---|
+      | Đô | C | trái nhóm hai |
+      | Rê | D | giữa nhóm hai |
+      | Mi | E | phải nhóm hai |
+      | Fa | F | trái nhóm ba |
+      | Sol | G | giữa nhóm ba, lệch trái |
+      | La | A | giữa nhóm ba, lệch phải |
+      | Si | B | phải nhóm ba |
+
+      Bảng chữ cái quốc tế bắt đầu từ A, nhưng người học piano bắt đầu từ C vì âm giai Đô trưởng toàn phím trắng.
+    see: {cap: "Bảy phím trắng từ Đô đến Si.", keys: [C4, D4, E4, F4, G4, A4, B4]}
+    hear: {cap: "Bảy nốt rồi trở về Đô.", score: {tempo: 84, rh: "C4:q D4 E4 F4 | G4 A4 B4 C5"}}
+    guide:
+      - {say: "Ba nốt quanh nhóm hai: Đô, Rê, Mi.", press: [C4, D4, E4]}
+      - {say: "Bốn nốt quanh nhóm ba: Fa, Sol, La, Si.", press: [F4, G4, A4, B4]}
+      - {say: "Nối lại và kết ở Đô cao.", press: [C4, D4, E4, F4, G4, A4, B4, C5]}
+    solo:
+      - {say: "Ứng dụng gọi tên, bạn tìm phím. Quãng tám nào cũng được.", drill: {gen: findKey, params: {level: 0}, n: 8}}
+    mistakes:
+      - ["Luôn đếm lại từ Đô để tìm La.", "Nhìn nhóm ba phím đen: La nằm giữa phím đen thứ hai và thứ ba."]
+      - ["Lẫn B với Đô vì nghĩ chữ cái phải bắt đầu ở đó.", "B là Si, nằm ngay bên phải nhóm ba, sát bên trái Đô kế tiếp."]
+    quiz:
+      - {q: "Chữ G là nốt nào?", o: [Fa, Sol, La], a: 1, why: "C Đô, D Rê, E Mi, F Fa, G Sol."}
+      - {q: "Nốt nào nằm giữa hai phím đen của nhóm hai?", o: [Rê, Đô, Mi], a: 0, why: "Rê (D) lọt giữa nhóm hai."}
+      - {q: "Sau Si đi sang phải là nốt gì?", o: [La, Rê, Đô], a: 2, why: "Bảy tên lặp lại từ đầu."}
+      - {q: "La viết bằng chữ cái nào?", o: [L, A, B], a: 1, why: "La là A."}
+    test: {say: "Tìm đúng 8 phím theo tên. Cần đúng từ 85%.", drill: {gen: findKey, params: {level: 0}, n: 8}, pass: 85}
+    sum: ["C D E F G A B là Đô Rê Mi Fa Sol La Si.", "Gắn mỗi nốt với nhóm phím đen để tìm tức thì."]
+L0M2:
+  - id: L0M2-1
+    title: [Ngồi đúng và thả lỏng, Sitting well and staying relaxed]
+    min: 10
+    pre: [L0M1-1]
+    comps: [technique]
+    learn: [Chỉnh ghế và khoảng cách phù hợp với cơ thể, Nhận ra và buông bỏ căng cứng ở vai và cổ tay]
+    why: Tư thế tốt giúp bạn tập lâu không đau và tạo ra tiếng đàn đẹp. Sửa từ ngày đầu dễ hơn sửa sau một năm.
+    know: Không cần kiến thức trước. Hãy ngồi vào đàn hoặc bàn học.
+    recall: {q: "Tiếng đàn to hơn nhờ đâu?", o: [Nhấn phím nhanh hơn, Gồng vai], a: 0, why: "Gồng vai chỉ làm bạn mỏi.", from: L0M1-1}
+    idea: |
+      Thử hai cách nhấc tay: lần đầu gồng cứng cả cánh tay, lần sau để tay rơi tự do lên đùi. Cảm giác nặng và mềm ở lần hai chính là cảm giác cần có khi chơi piano.
+
+      Cơ thể giống một cây cầu: hông vững trên ghế, lưng dài tự nhiên, còn cánh tay **treo** thoải mái từ vai xuống bàn phím.
+    theory: |
+      - **Ghế:** ngồi ở nửa trước của ghế, hai bàn chân đặt phẳng trên sàn.
+      - **Độ cao:** khi đặt ngón lên phím, khuỷu tay ngang hoặc cao hơn mặt phím một chút.
+      - **Khoảng cách:** duỗi hai tay, nắm tay chạm nhẹ nắp đàn là vừa. Khuỷu tay hơi ở phía trước thân.
+      - **Vai:** thả xuống, không nhún lên tai. **Cổ tay:** mềm, ngang với mu bàn tay.
+
+      Nếu thấy **đau**, hãy dừng lại. Mỏi nhẹ có thể bình thường, nhưng đau thì không. Ứng dụng không nhìn thấy bạn, nên phần này dựa vào tự quan sát. Quay video từ bên hông là cách kiểm tra tốt.
+    see: {cap: "Đặt thân người đối diện vùng này, quanh Đô giữa.", keys: [C4, D4, E4, F4, G4]}
+    hear: {cap: "Hít vào hai nhịp, thở ra hai nhịp theo tiếng đàn.", score: {tempo: 50, rh: "[C4 G4]:h [D4 G4]:h | [C4 G4]:w", lh: "C3:w | C3:w"}}
+    guide:
+      - {say: "Chỉnh chỗ ngồi theo từng mục.", do: ["Ngồi nửa trước của ghế, chân chạm sàn", "Khuỷu tay ngang hoặc hơi cao hơn phím", "Có khoảng trống giữa khuỷu tay và thân người"]}
+      - {say: "Bài tập thả rơi: nhấc cẳng tay lên rồi để nó rơi xuống đùi, ba lần.", do: ["Vai không nhún lên", "Tay rơi như vật nặng, không hãm lại", "Cổ tay mềm khi chạm đùi"]}
+      - {say: "Nhấn năm phím thật chậm. Sau mỗi nốt, kiểm tra vai.", press: [C4, D4, E4, F4, G4]}
+    solo:
+      - {say: "Quay một đoạn video 10 giây từ bên hông, hoặc nhìn gương.", do: ["Lưng dài tự nhiên, không gù", "Vai thả, cổ không rướn về phía trước", "Cổ tay không gập xuống dưới mép phím"]}
+    mistakes:
+      - ["Nhún vai khi tập trung.", "Cứ sau mỗi đoạn, thở ra và thả vai. Đặt báo hiệu bằng một mẩu giấy dán trước mặt."]
+      - ["Ngồi quá gần nên khuỷu tay bị kẹt.", "Lùi ghế đến khi khuỷu tay di chuyển tự do trước bụng."]
+      - ["Ngồi trên ghế quá thấp nên cổ tay gập.", "Kê thêm đệm cứng cho đến khi cẳng tay song song với sàn."]
+    quiz:
+      - {q: "Nên ngồi thế nào trên ghế?", o: [Nửa trước của ghế và chân chạm sàn, Tựa hẳn ra sau, Sát mép đàn nhất có thể], a: 0, why: "Ngồi nửa trước giúp thân người linh hoạt khi vươn sang hai đầu đàn."}
+      - {q: "Khi thấy đau ở cổ tay, bạn nên làm gì?", o: [Tập tiếp cho quen, Dừng lại nghỉ và kiểm tra tư thế, Nhấn mạnh hơn], a: 1, why: "Đau là tín hiệu cảnh báo. Nếu kéo dài, hãy gặp người có chuyên môn."}
+      - {q: "Ứng dụng có biết tư thế của bạn đúng hay sai không?", o: [Có, Không], a: 1, why: "Ứng dụng chỉ nhận nốt nhạc. Tư thế cần bạn tự quan sát hoặc nhờ giáo viên."}
+    test: {say: "Chơi năm nốt bất kỳ, rồi tự đánh giá thật lòng.", do: ["Vai tôi vẫn thả suốt năm nốt", "Tôi thở bình thường, không nín thở", "Cổ tay tôi không bị gập hay cứng", "Tôi không thấy đau ở đâu"], pass: 75, real: true}
+    sum: ["Ngồi nửa trước ghế, chân chạm sàn, khuỷu tay ngang phím.", "Cánh tay treo tự nhiên, vai thả.", "Đau thì dừng."]
+  - id: L0M2-2
+    title: [Số ngón tay, Finger numbers]
+    min: 8
+    pre: [L0M1-4]
+    comps: [fingers, keyboard]
+    learn: [Nhớ số từ 1 đến 5 của cả hai tay, Nhấn đúng ngón theo số ghi trên bản nhạc]
+    why: Số nhỏ trên bản nhạc cho biết nên dùng ngón nào. Dùng ngón hợp lý giúp các đoạn khó trở nên dễ.
+    know: Bạn cần biết tên các phím từ Đô đến Sol.
+    recall: {q: "Nốt sau Mi khi đi sang phải là gì?", o: [Fa, Sol, Rê], a: 0, why: "Đô Rê Mi Fa Sol.", from: L0M1-4}
+    idea: |
+      Chụm hai lòng bàn tay vào nhau. Ngón cái chạm ngón cái, ngón út chạm ngón út. Hai ngón chạm nhau luôn có **cùng một số**.
+
+      Ngón cái là 1, trỏ là 2, giữa là 3, áp út là 4, út là 5. Hai tay đối xứng như soi gương.
+    theory: |
+      **Số ngón (fingering)** áp dụng cho cả hai tay: 1 là ngón cái, 5 là ngón út.
+
+      Vì hai tay đối xứng, khi đi từ trái sang phải trên phím thì tay phải dùng 1-2-3-4-5, còn tay trái dùng 5-4-3-2-1. Đây là chỗ người mới hay nhầm nhất.
+    see: {cap: "Tay phải đặt năm ngón lên năm phím liền nhau.", keys: [C4, D4, E4, F4, G4], fingers: [1, 2, 3, 4, 5]}
+    hear: {cap: "Tay phải 1 đến 5, rồi tay trái 5 đến 1.", score: {tempo: 76, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:w@5 | r:w | r:w", lh: "r:w | r:w | C3:q@5 D3@4 E3@3 F3@2 | G3:w@1"}}
+    guide:
+      - {say: "Tay phải: ngón 1 ở Đô giữa. Chơi lần lượt 1-2-3-4-5.", play: {tempo: 60, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:w@5"}}
+      - {say: "Tay trái: ngón 5 ở Đô trầm. Chơi 5-4-3-2-1.", play: {tempo: 60, lh: "C3:q@5 D3@4 E3@3 F3@2 | G3:w@1"}}
+      - {say: "Không đàn: gõ từng ngón xuống bàn khi đọc to số.", do: ["Gõ ngón 1, 3, 5 tay phải", "Gõ ngón 2, 4 tay trái", "Gõ ngón 3 cả hai tay cùng lúc"]}
+    solo:
+      - {say: "Chơi theo số: 1-3-2-4-3-5 tay phải.", play: {tempo: 56, rh: "C4:q@1 E4@3 D4@2 F4@4 | E4:h@3 G4:h@5"}}
+    mistakes:
+      - ["Đếm ngón tay trái từ ngón út là 1.", "Ngón cái luôn là 1 ở cả hai tay. Chụm hai tay lại để kiểm tra."]
+      - ["Dùng ngón trỏ cho mọi nốt.", "Giữ cả năm ngón nằm sẵn trên phím, mỗi ngón một phím."]
+    quiz:
+      - {q: "Ngón giữa là số mấy?", o: ["2", "3", "4"], a: 1, why: "Cái 1, trỏ 2, giữa 3."}
+      - {q: "Ngón 5 tay trái là ngón nào?", o: [Ngón út, Ngón cái], a: 0, why: "Cả hai tay đều tính ngón cái là 1."}
+      - {q: "Tay trái đi từ trái sang phải trên năm phím thì thứ tự ngón là gì?", o: [1-2-3-4-5, 5-4-3-2-1], a: 1, why: "Ngón út tay trái nằm ngoài cùng bên trái."}
+    test: {say: "Chơi theo đúng số ngón ghi trên nốt. Ứng dụng chấm nốt, còn bạn tự kiểm tra ngón.", play: {tempo: 56, rh: "C4:q@1 D4@2 E4:h@3 | G4:q@5 F4@4 E4:h@3"}, pass: 80}
+    sum: ["Ngón cái 1, ngón út 5, cả hai tay.", "Hai tay đối xứng nên thứ tự ngón ngược nhau."]
+  - id: L0M2-3
+    title: [Dáng bàn tay và cách tạo tiếng, Hand shape and producing sound]
+    min: 12
+    pre: [L0M2-1, L0M2-2]
+    comps: [technique, fingers]
+    learn: [Giữ dáng tay cong tự nhiên, Dùng sức nặng cánh tay thay vì chọc ngón, Chơi năm nốt với tiếng đều nhau]
+    why: Hai người nhấn cùng một phím có thể cho hai tiếng rất khác nhau. Sự khác biệt nằm ở cách dùng trọng lượng.
+    know: Bạn cần biết số ngón và cách ngồi thả lỏng.
+    recall: {q: "Ngón áp út là số mấy?", o: ["3", "4", "5"], a: 1, why: "Ngón cái bắt đầu từ 1.", from: L0M2-2}
+    idea: |
+      Buông tay dọc thân người rồi nhìn bàn tay: nó tự cong nhẹ. Giữ nguyên dáng đó và đặt lên phím. Bạn có thể tưởng tượng đang úp tay lên một quả cam nhỏ.
+
+      Khi chơi, đừng chọc ngón xuống. Hãy để **sức nặng cánh tay** dồn qua ngón vào phím, như dựa nhẹ người vào tay vịn. Chuyển sang nốt khác giống như bước đi: sức nặng chuyển từ ngón này sang ngón kia.
+    theory: |
+      - Chạm phím bằng **phần thịt gần đầu ngón**. Ngón cái chạm bằng cạnh bên, gần góc móng.
+      - Các khớp ngón giữ vững, không sụp vào trong. Bàn tay tạo thành vòm.
+      - Nhấn đến **đáy phím** rồi ngừng ấn. Chỉ giữ đủ sức để phím không bật lên.
+      - Ngón chưa chơi nằm gần phím, không duỗi lên trời.
+    see: {cap: "Năm ngón nghỉ trên năm phím, kể cả khi chưa chơi.", keys: [C4, D4, E4, F4, G4], fingers: [1, 2, 3, 4, 5]}
+    hear: {cap: "Năm nốt đều nhau, nối liền như bước đi.", score: {tempo: 60, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:q@5 F4@4 E4@3 D4@2 | C4:w@1"}}
+    guide:
+      - {say: "Đặt tay và kiểm tra.", do: ["Bàn tay có vòm, không dẹt", "Khớp đầu ngón không gập ngược", "Ngón cái đặt nghiêng, không thò hẳn ra ngoài phím"]}
+      - {say: "Từng nốt một: nhấn, nghe đến khi yên, thả lỏng, rồi sang nốt kế.", play: {tempo: 50, rh: "C4:h@1 D4@2 | E4:h@3 F4@4 | G4:w@5"}}
+      - {say: "Tay trái với cùng cảm giác.", play: {tempo: 50, lh: "G3:h@1 F3@2 | E3:h@3 D3@4 | C3:w@5"}}
+    solo:
+      - {say: "Đi lên rồi đi xuống. Nghe xem ngón 4 và 5 có yếu hơn không.", play: {tempo: 60, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:q@5 F4@4 E4@3 D4@2 | C4:w@1"}}
+    mistakes:
+      - ["Ngón út nằm bẹp cả cạnh xuống phím.", "Nhấc nhẹ cạnh ngoài bàn tay để ngón út đứng trên đầu ngón."]
+      - ["Ấn tiếp sau khi phím đã chạm đáy.", "Sau mỗi nốt hãy thử lắc nhẹ cổ tay. Nếu không lắc được nghĩa là đang gồng."]
+    quiz:
+      - {q: "Sức nhấn phím nên đến chủ yếu từ đâu?", o: [Cánh tay thả lỏng dồn qua ngón, Gồng riêng ngón tay, Vai nhún lên], a: 0, why: "Trọng lượng tự nhiên cho tiếng đầy và ít mỏi."}
+      - {q: "Sau khi phím chạm đáy, bạn nên làm gì?", o: [Ấn mạnh thêm, Chỉ giữ nhẹ, Nhấc ra ngay lập tức], a: 1, why: "Ấn thêm không làm tiếng to hơn mà chỉ gây căng."}
+      - {q: "Ngón cái chạm phím bằng phần nào?", o: [Cạnh bên gần góc móng, Cả đốt ngón nằm bẹp], a: 0, why: "Nằm bẹp khiến cổ tay sụp xuống."}
+    test: {say: "Chơi năm nốt lên xuống với tiếng đều, rồi nghe xem có nốt nào bật to hơn.", play: {tempo: 60, rh: "C4:q@1 D4@2 E4@3 F4@4 | G4:q@5 F4@4 E4@3 D4@2 | C4:w@1"}, pass: 80, real: true}
+    sum: ["Bàn tay cong tự nhiên, có vòm.", "Sức nặng chuyển từ ngón sang ngón như bước đi.", "Chạm đáy phím rồi ngừng ấn."]
+L0M3:
+  - id: L0M3-1
+    title: [Nhịp đập đều, The steady beat]
+    min: 10
+    pre: [L0M1-1]
+    comps: [rhythm, timing]
+    learn: [Cảm nhận phách đều như nhịp tim, Gõ đúng cùng máy đếm nhịp, Hiểu BPM]
+    why: Người nghe dễ bỏ qua một nốt sai, nhưng nhận ra ngay khi nhịp bị vấp. Nhịp đều là nền móng của âm nhạc.
+    know: Không cần biết nốt nhạc. Bạn chỉ cần gõ tay.
+    recall: {q: "Nhấn phím nhanh hơn thì tiếng thế nào?", o: [To hơn, Cao hơn], a: 0, why: "Tốc độ nhấn quyết định to nhỏ, còn vị trí phím quyết định cao thấp.", from: L0M1-1}
+    idea: |
+      Khi nghe nhạc, chân bạn tự nhịp theo. Cái nhịp đều đặn đó gọi là **phách (beat)**. Phách giống tiếng tích tắc của đồng hồ: nó cứ trôi, dù bạn có chơi nốt hay không.
+
+      Hãy đi bộ tại chỗ và đếm 1-2-3-4. Bước chân là phách. Bây giờ chỉ cần chuyển cảm giác đó vào ngón tay.
+    theory: |
+      **Nhịp độ (tempo)** là tốc độ của phách, đo bằng **BPM (beats per minute)**, tức số phách trong một phút. 60 BPM là mỗi giây một phách. 120 BPM nhanh gấp đôi.
+
+      **Máy đếm nhịp (metronome)** phát ra tiếng gõ đều. Tiếng đầu tiên của mỗi nhóm thường vang hơn để bạn biết đang ở phách 1.
+    see: {cap: "Bốn phách đều nhau. Mỗi nốt ứng với một tiếng gõ.", score: {rh: "B4:q B4 B4 B4"}}
+    hear: {cap: "Một nốt trên mỗi phách.", score: {tempo: 72, rh: "C4:q C4 C4 C4 | C4:q C4 C4 C4"}}
+    guide:
+      - {say: "Gõ cùng tiếng đếm, 60 BPM. Bấm phím cách, chạm nút gõ hoặc nhấn bất kỳ phím đàn nào.", tap: {tempo: 60, rh: "B4:q B4 B4 B4 | B4:q B4 B4 B4"}}
+      - {say: "Nhanh hơn một chút, 80 BPM.", tap: {tempo: 80, rh: "B4:q B4 B4 B4 | B4:q B4 B4 B4"}}
+    solo:
+      - {say: "Chậm khó hơn bạn tưởng. Thử 50 BPM và đếm thầm giữa các phách.", tap: {tempo: 50, rh: "B4:q B4 B4 B4 | B4:q B4 B4 B4"}}
+    mistakes:
+      - ["Chờ nghe tiếng gõ rồi mới nhấn, nên luôn chậm.", "Hãy đoán trước tiếng gõ như khi bạn nhảy dây, nhấn cùng lúc chứ không phản ứng theo."]
+      - ["Càng chơi càng nhanh.", "Đếm thành tiếng và thở đều. Thử ở tốc độ chậm trước."]
+    quiz:
+      - {q: "60 BPM nghĩa là gì?", o: [60 nốt trong bài, 60 phách mỗi phút, 60 ô nhịp], a: 1, why: "BPM là beats per minute."}
+      - {q: "Phách có dừng lại khi bạn không chơi nốt nào không?", o: [Có, Không], a: 1, why: "Phách luôn trôi đều, kể cả lúc im lặng."}
+      - {q: "Muốn vào đúng tiếng gõ, bạn nên làm gì?", o: [Đợi nghe rồi nhấn, Cảm nhận và nhấn cùng lúc], a: 1, why: "Phản xạ sau khi nghe luôn trễ khoảng một phần năm giây."}
+    test: {say: "Gõ 8 phách ở 70 BPM.", tap: {tempo: 70, rh: "B4:q B4 B4 B4 | B4:q B4 B4 B4"}, pass: 70}
+    sum: ["Phách là nhịp đập đều đặn của bản nhạc.", "Tempo đo bằng BPM.", "Đoán trước tiếng gõ, đừng chờ."]
+  - id: L0M3-2
+    title: [Nốt dài và nốt ngắn, Long and short notes]
+    min: 12
+    pre: [L0M3-1]
+    comps: [rhythm, timing]
+    learn: [Giữ nốt đúng 1 phách, 2 phách và 4 phách, Gõ được tiết tấu kết hợp]
+    why: Giai điệu không chỉ là cao thấp. "Mừng sinh nhật" mà mọi nốt dài bằng nhau thì sẽ không ai nhận ra.
+    know: Bạn cần gõ được phách đều.
+    recall: {q: "Tempo đo bằng đơn vị nào?", o: [BPM, Quãng tám], a: 0, why: "BPM là số phách mỗi phút.", from: L0M3-1}
+    idea: |
+      Nói câu "Con mèo … ngủ …" và vỗ tay. Có tiếng nhanh, có tiếng ngân. **Phách** vẫn đều, nhưng mỗi **nốt** có thể kéo dài qua một hay nhiều phách.
+
+      Ví dụ với bốn phách: bạn có thể chơi bốn nốt ngắn, hai nốt vừa, hoặc một nốt thật dài.
+    theory: |
+      Độ dài của nốt gọi là **trường độ (note duration)**.
+
+      | Nốt | Hình | Số phách |
+      |---|---|---|
+      | Nốt tròn (whole) | rỗng, không đuôi | 4 |
+      | Nốt trắng (half) | rỗng, có đuôi | 2 |
+      | Nốt đen (quarter) | đặc, có đuôi | 1 |
+
+      Mỗi loại dài bằng một nửa loại đứng trước nó. Khi giữ nốt dài, bạn vẫn đếm đủ phách trong đầu.
+    see: {cap: "Nốt đen, nốt trắng và nốt tròn.", score: {rh: "B4:q B4 B4 B4 | B4:h B4 | B4:w"}}
+    hear: {cap: "Nghe bốn nốt đen, hai nốt trắng rồi một nốt tròn.", score: {tempo: 76, rh: "C4:q C4 C4 C4 | C4:h C4 | C4:w"}}
+    guide:
+      - {say: "Nốt đen: đếm 1-2-3-4, gõ mỗi phách.", tap: {tempo: 66, rh: "B4:q B4 B4 B4 | B4:q B4 B4 B4"}}
+      - {say: "Nốt trắng: gõ ở phách 1 và 3, đếm đủ cả phách 2 và 4.", tap: {tempo: 66, rh: "B4:h B4 | B4:h B4"}}
+      - {say: "Kết hợp: ngắn, ngắn, dài.", tap: {tempo: 66, rh: "B4:q B4 B4:h | B4:q B4 B4:h"}}
+    solo:
+      - {say: "Gõ các tiết tấu mới do ứng dụng tạo.", drill: {gen: rhythmTap, params: {level: 0, time: "4/4", measures: 2, tempo: 66}, n: 3}}
+    mistakes:
+      - ["Bỏ nốt dài sớm vì sốt ruột.", "Đếm thành tiếng cho hết: nốt trắng là một-hai, nốt tròn là một-hai-ba-bốn."]
+      - ["Nốt dài thì gõ mạnh hơn.", "Dài không có nghĩa là to. Chỉ thời gian thay đổi."]
+    quiz:
+      - {q: "Nốt trắng dài bao nhiêu phách?", o: ["1", "2", "4"], a: 1, why: "Nốt trắng bằng hai nốt đen."}
+      - {q: "Nốt nào rỗng và không có đuôi?", o: [Nốt tròn, Nốt đen, Nốt trắng], a: 0, why: "Nốt tròn là hình bầu dục rỗng, không có đuôi."}
+      - {q: "Bốn nốt đen dài bằng mấy nốt trắng?", o: [Một, Hai, Bốn], a: 1, why: "4 phách chia cho 2."}
+    test: {say: "Gõ tiết tấu: ngắn ngắn dài, dài dài, rồi một nốt tròn.", tap: {tempo: 66, rh: "B4:q B4 B4:h | B4:h B4 | B4:w"}, pass: 70}
+    sum: ["Tròn 4, trắng 2, đen 1 phách.", "Nốt thay đổi nhưng phách luôn đều."]
+  - id: L0M3-3
+    title: [Bản nhạc đầu tiên, Your first piece]
+    min: 15
+    pre: [L0M3-2, L0M2-2, L0M1-4]
+    comps: [rhythm, fingers, repertoire]
+    learn: [Chơi một giai điệu trọn vẹn bằng ba nốt, Kết hợp đúng nốt và đúng nhịp]
+    why: Đây là lúc các mảnh ghép thành âm nhạc thật sự. Ba nốt là đủ để tạo một giai điệu có mở đầu và kết thúc.
+    know: Bạn cần biết Đô Rê Mi, số ngón và ba loại trường độ.
+    recall: {q: "Nốt đen kéo dài mấy phách?", o: ["1", "2", "4"], a: 0, why: "Một phách.", from: L0M3-2}
+    idea: |
+      Bài "Ba bậc thềm" chỉ dùng Mi, Rê, Đô. Hãy hình dung đang bước xuống ba bậc thềm: Mi, Rê, Đô… rồi đứng lại nghỉ.
+
+      Khi học bài mới, hãy tách việc: trước hết **đọc tên nốt**, rồi **gõ tiết tấu**, cuối cùng mới ghép cả hai. Chia nhỏ luôn nhanh hơn cố chơi cả bài ngay.
+    theory: |
+      Bài chia thành những ô nhỏ bằng vạch đứng. Mỗi ô là một **ô nhịp (measure)**, ở đây có 4 phách.
+
+      Ô 1 và ô 2 giống hệt nhau. Nhận ra chỗ lặp nghĩa là bạn chỉ phải học một nửa. Nốt cuối là Đô và ngân dài, tạo cảm giác "về nhà".
+    see: {cap: "Ba bậc thềm: bốn ô nhịp, ba nốt.", score: {rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}}
+    hear: {cap: "Nghe trọn bài một lần.", score: {tempo: 80, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}}
+    guide:
+      - {say: "Gõ riêng tiết tấu của bài.", tap: {tempo: 66, rh: "B4:q B4 B4:h | B4:q B4 B4:h | B4:q B4 B4 B4 | B4:q B4 B4:h"}}
+      - {say: "Ô 1 và 2: bước xuống bậc thềm.", play: {tempo: 60, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1"}}
+      - {say: "Ô 3: hai nốt Đô, hai nốt Rê.", play: {tempo: 60, rh: "C4:q@1 C4 D4@2 D4"}}
+    solo:
+      - {say: "Ghép cả bài ở tốc độ chậm.", play: {tempo: 60, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}}
+    mistakes:
+      - ["Dừng lại sửa ngay khi bấm sai.", "Khi tập thì sửa từng đoạn, nhưng khi chơi cả bài thì đi tiếp. Nhịp quan trọng hơn một nốt lẻ."]
+      - ["Nhấn hai nốt Đô liền nhau dính thành một.", "Nhấc ngón vừa đủ để phím bật lên rồi nhấn lại."]
+    quiz:
+      - {q: "Ô nhịp nào giống ô 1?", o: [Ô 2 và ô 4, Chỉ ô 3, Không ô nào], a: 0, why: "Ba trong bốn ô dùng chung mẫu Mi Rê Đô."}
+      - {q: "Khi học bài mới nên làm gì trước?", o: [Chơi cả bài thật nhanh, Chia nhỏ nốt và tiết tấu, Học thuộc lòng ngay], a: 1, why: "Não xử lý từng việc một tốt hơn."}
+      - {q: "Nếu bấm sai khi đang biểu diễn cả bài?", o: [Quay lại từ đầu, Đi tiếp giữ nhịp], a: 1, why: "Giữ dòng chảy là một kỹ năng riêng cần luyện."}
+    test: {say: "Chơi cả bài theo nhịp ở 66 BPM.", play: {tempo: 66, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}, pass: 75}
+    sum: ["Tách nốt và tiết tấu rồi mới ghép.", "Tìm chỗ lặp để học ít hơn.", "Khi biểu diễn, giữ nhịp và đi tiếp."]
+  - id: L0M3-4
+    title: [Tay trái cũng biết hát, The left hand sings too]
+    min: 15
+    pre: [L0M3-3, L0M2-3]
+    comps: [fingers, rhythm, repertoire]
+    learn: [Chơi giai điệu bằng tay trái, Chuyển giai điệu từ tay này sang tay kia mà không đứt nhịp]
+    why: Tay trái thường yếu hơn vì ít được dùng. Cho nó hát từ sớm sẽ giúp phối hợp hai tay dễ hơn nhiều ở Level 2.
+    know: Bạn cần chơi được Ba bậc thềm bằng tay phải.
+    recall: {q: "Trong bài Ba bậc thềm, nốt kết là gì?", o: [Mi, Đô, Rê], a: 1, why: "Đô tạo cảm giác về nhà.", from: L0M3-3}
+    idea: |
+      Cùng một câu nhạc, tay trái chơi thấp hơn một quãng tám, như một người giọng trầm hát lại câu bạn vừa hát.
+
+      Vì hai tay đối xứng, ngón sẽ khác: tay phải chơi Đô bằng ngón 1, còn tay trái chơi Đô bằng ngón 5.
+    theory: |
+      Khi hai bè đáp lại nhau, ta gọi là **hỏi – đáp (call and response)**. Bí quyết để nối liền: **chuẩn bị tay** từ trước. Trong lúc tay phải ngân nốt dài, tay trái đã nằm sẵn trên phím.
+
+      Trên bản nhạc, dòng dưới dành cho tay trái và dòng trên dành cho tay phải. Bạn sẽ học đọc kỹ hơn ở Level 1.
+    see: {cap: "Vị trí tay trái: ngón 5 ở Đô trầm (C3).", keys: [C3, D3, E3, F3, G3], fingers: [5, 4, 3, 2, 1]}
+    hear: {cap: "Tay phải hỏi, tay trái đáp.", score: {tempo: 72, rh: "E4:q@3 D4@2 C4:h@1 | r:w | C4:q@1 D4@2 E4:h@3 | r:w", lh: "r:w | E3:q@3 D3@4 C3:h@5 | r:w | E3:q@3 D3@4 C3:h@5"}}
+    guide:
+      - {say: "Tay trái bước xuống bậc thềm.", play: {tempo: 56, lh: "E3:q@3 D3@4 C3:h@5 | E3:q@3 D3@4 C3:h@5"}}
+      - {say: "Tay trái đi hết năm ngón.", play: {tempo: 56, lh: "C3:q@5 D3@4 E3@3 F3@2 | G3:w@1"}}
+      - {say: "Hỏi và đáp, thật chậm.", play: {tempo: 54, rh: "E4:q@3 D4@2 C4:h@1 | r:w", lh: "r:w | E3:q@3 D3@4 C3:h@5"}}
+    solo:
+      - {say: "Cả bài hỏi đáp.", play: {tempo: 60, rh: "E4:q@3 D4@2 C4:h@1 | r:w | C4:q@1 D4@2 E4:h@3 | r:w", lh: "r:w | E3:q@3 D3@4 C3:h@5 | r:w | E3:q@3 D3@4 C3:h@5"}}
+    mistakes:
+      - ["Chờ tay phải xong mới đi tìm phím cho tay trái.", "Đặt tay trái vào vị trí trước khi bắt đầu bài và để yên ở đó."]
+      - ["Tay nghỉ bị căng cứng trên không.", "Để tay nghỉ nằm nhẹ trên phím mà không nhấn."]
+    quiz:
+      - {q: "Tay trái chơi Đô trầm bằng ngón nào trong bài này?", o: [Ngón 1, Ngón 3, Ngón 5], a: 2, why: "Ngón út tay trái nằm ngoài cùng bên trái."}
+      - {q: "Tay trái nên chuẩn bị khi nào?", o: [Trong lúc tay phải còn đang chơi, Sau khi tay phải dừng], a: 0, why: "Chuẩn bị sớm giúp nhịp không đứt."}
+      - {q: "Dòng nhạc phía dưới thường dành cho tay nào?", o: [Tay phải, Tay trái], a: 1, why: "Tay trái chơi phần trầm, được viết ở dòng dưới."}
+    test: {say: "Chơi cả bài hỏi đáp ở 66 BPM.", play: {tempo: 66, rh: "E4:q@3 D4@2 C4:h@1 | r:w | C4:q@1 D4@2 E4:h@3 | r:w", lh: "r:w | E3:q@3 D3@4 C3:h@5 | r:w | E3:q@3 D3@4 C3:h@5"}, pass: 75}
+    sum: ["Tay trái có thể chơi mọi giai điệu tay phải chơi.", "Chuẩn bị tay trước khi cần.", "Bạn đã hoàn thành phần làm quen. Level 1 sẽ dạy đọc nốt."]

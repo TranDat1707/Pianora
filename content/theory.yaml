@@ -1,0 +1,513 @@
+- id: notation
+  title:
+    - Ký hiệu âm nhạc
+    - Musical notation
+  level: 1
+  body: |-
+    Bản nhạc là một biểu đồ. **Trục dọc** là cao độ, **trục ngang** là thời gian. Mỗi dòng và khe của khuông ứng với một phím trắng.
+
+    Khóa nhạc là điểm neo: khóa Sol đặt G4 ở dòng 2, khóa Fa đặt F3 ở dòng 4. Mọi nốt khác được suy ra từ điểm neo đó.
+
+    Người đọc tốt không gọi tên từng nốt. Họ nhìn **hình dạng**: đi lên, đi xuống, bước hay nhảy.
+  hear:
+    rh: G4:q A4 G4 F4 | G4:w
+  drill:
+    gen: noteId
+    params:
+      level: 2
+    n: 6
+  tryIt: Chọn một bài trong thư viện và khoanh mọi chỗ giai điệu nhảy thay vì bước.
+- id: notes-rests
+  title:
+    - Nốt và dấu lặng
+    - Notes and rests
+  level: 1
+  body: |-
+    Mỗi giá trị dài gấp đôi giá trị kế tiếp: tròn = 2 trắng = 4 đen = 8 móc đơn = 16 móc kép. Dấu lặng có cùng hệ thống.
+
+    Dấu chấm cạnh nốt thêm **một nửa** độ dài: trắng chấm dôi là 2 + 1 = 3 phách, đen chấm dôi là 1 + ½.
+
+    Dấu nối cộng độ dài của hai nốt cùng cao độ, kể cả khi đi qua vạch nhịp.
+  hear:
+    rh: C4:w | C4:h D4 | C4:q D4 E4 F4 | G4:e F4 E4 D4 C4:h
+  drill:
+    gen: rhythmTap
+    params:
+      level: 1
+      time: 4/4
+    n: 3
+  tool: rhythm
+  tryIt: Gõ bốn phách đều bằng chân, rồi vỗ tay lần lượt từng loại nốt.
+- id: rhythm
+  title:
+    - Tiết tấu
+    - Rhythm
+  level: 1
+  body: |-
+    **Phách** đều như nhịp tim. **Tiết tấu** là cách các nốt dài ngắn nằm trên phách đó. Hai thứ này khác nhau: phách không đổi, tiết tấu thì luôn đổi.
+
+    Đếm "một và hai và" cho móc đơn, "một-i-và-a" cho móc kép. Khi gặp đoạn khó, chia nhỏ mọi thứ về giá trị ngắn nhất trong đoạn rồi đếm theo nó.
+
+    Đảo phách là khi nốt nhấn rơi vào chỗ yếu. Nó chỉ hay khi phách nền vẫn rõ.
+  hear:
+    rh: C4:q C4:e C4 C4:q C4 | C4:e C4:q C4:e C4:h
+  drill:
+    gen: rhythmTap
+    params:
+      level: 3
+    n: 3
+  tool: rhythm
+  tryIt: Nói to số đếm trong khi gõ. Nếu không nói được, đoạn đó còn quá nhanh.
+- id: tempo
+  title:
+    - Nhịp độ
+    - Tempo
+  level: 1
+  body: |-
+    Nhịp độ đo bằng **BPM**. Một số từ tiếng Ý thường gặp: *Largo* rất chậm, *Andante* thong thả như đi bộ, *Moderato* vừa phải, *Allegro* nhanh, *Presto* rất nhanh. Các khoảng BPM chỉ là gần đúng vì còn tùy bài và thời kỳ.
+
+    *Ritardando* là chậm dần, *accelerando* là nhanh dần, *a tempo* là trở về tốc độ cũ.
+
+    Khi tập, tốc độ đúng là tốc độ mà bạn chơi chính xác và thả lỏng.
+  hear:
+    tempo: 66
+    rh: C4:q E4 G4 E4 | F4:q D4 C4:h
+  drill:
+    gen: rhythmTap
+    params:
+      level: 1
+      tempo: 60
+    n: 2
+  tool: metronome
+  tryIt: Dùng nút gõ tempo trong máy đếm nhịp để đo tốc độ một bài hát bạn đang nghe.
+- id: meter
+  title:
+    - Số chỉ nhịp
+    - Time signatures
+  level: 1
+  body: |-
+    Số trên cho biết **bao nhiêu**, số dưới cho biết **loại nốt nào**. 4/4 là bốn nốt đen, 3/4 là ba nốt đen.
+
+    **Nhịp đơn** chia phách thành hai (2/4, 3/4, 4/4). **Nhịp kép** chia phách thành ba: 6/8 có sáu móc đơn nhưng chỉ **hai phách**, mỗi phách là một nốt đen chấm dôi.
+
+    3/4 và 6/8 có cùng tổng độ dài nhưng cảm giác khác hẳn: **một** hai ba so với **một** hai ba **bốn** năm sáu.
+  hear:
+    time: 6/8
+    tempo: 80
+    rh: C4:e E4 G4 C5 G4 E4 | F4:q. G4
+  drill:
+    gen: rhythmTap
+    params:
+      level: 4
+      time: 6/8
+    n: 3
+  tool: metronome
+  tryIt: Bật máy đếm nhịp 3/4 rồi 6/8 và bước chân theo để cảm nhận sự khác nhau.
+- id: intervals
+  title:
+    - Quãng
+    - Intervals
+  level: 2
+  body: |-
+    Quãng có **độ lớn** (đếm tên nốt, tính cả hai đầu) và **tính chất** (đếm nửa cung).
+
+    - Quãng 1, 4, 5, 8 có loại **đúng**, tăng hoặc giảm nửa cung thành **tăng**, **giảm**.
+    - Quãng 2, 3, 6, 7 có **trưởng** và **thứ**, chênh nhau nửa cung.
+
+    Đảo một quãng thì hai số cộng lại bằng 9: quãng 3 thành quãng 6, và trưởng đổi thành thứ.
+  hear:
+    rh: C4:q E4 [C4 E4]:h | C4:q G4 [C4 G4]:h | E4:q C5 [E4 C5]:h
+  drill:
+    gen: earInterval
+    params:
+      level: 3
+    n: 6
+  tool: interval
+  tryIt: Tìm một bài hát bạn thuộc bắt đầu bằng quãng 4 đúng và dùng nó làm mốc nhớ.
+- id: scales
+  title:
+    - Âm giai
+    - Scales
+  level: 2
+  body: |-
+    Âm giai là bảng màu của bài nhạc. **Trưởng**: 1-1-½-1-1-1-½. **Thứ tự nhiên**: 1-½-1-1-½-1-1.
+
+    Thứ hòa thanh nâng bậc 7 để hợp âm V có lực kéo về chủ. Thứ giai điệu nâng cả bậc 6 và 7 khi đi lên để tránh khoảng cách quá rộng.
+
+    Mỗi giọng trưởng có một giọng **thứ song song** dùng chung hóa biểu, thấp hơn một quãng 3 thứ: Đô trưởng và La thứ.
+  hear:
+    rh: C4:q D4 E4 F4 | G4 A4 B4 C5 | A3:q B3 C4 D4 | E4 F4 G#4 A4
+  drill:
+    gen: scaleBuild
+    params:
+      level: 3
+    n: 3
+  tool: scale
+  tryIt: Chơi La thứ tự nhiên rồi hòa thanh, và nghe xem nốt nào đổi cảm giác ở cuối.
+- id: modes
+  title:
+    - Điệu thức
+    - Modes
+  level: 6
+  body: |-
+    Lấy bảy nốt của Đô trưởng nhưng coi nốt khác là nhà, bạn có bảy điệu thức: Ionian (C), Dorian (D), Phrygian (E), Lydian (F), Mixolydian (G), Aeolian (A), Locrian (B).
+
+    Cách nhớ dễ hơn là so với trưởng hoặc thứ: Lydian là trưởng với bậc 4 **nâng**, Mixolydian là trưởng với bậc 7 **hạ**, Dorian là thứ với bậc 6 **nâng**, Phrygian là thứ với bậc 2 **hạ**.
+
+    Điệu thức chỉ nghe rõ khi bè trầm nhấn mạnh nốt nhà của nó.
+  hear:
+    rh: D4:q E4 F4 G4 | A4 B4 C5 D5
+    lh: "[D3 A3]:w | [D3 A3]:w"
+  drill:
+    gen: earScale
+    params:
+      level: 6
+    n: 5
+  tool: scale
+  tryIt: Giữ Rê và La ở tay trái, tay phải ngẫu hứng toàn phím trắng. Đó là Dorian.
+- id: key-signatures
+  title:
+    - Hóa biểu
+    - Key signatures
+  level: 3
+  body: |-
+    Thứ tự dấu thăng: **Fa Đô Sol Rê La Mi Si**. Thứ tự dấu giáng thì ngược lại.
+
+    Mẹo đọc nhanh: với **dấu thăng**, chủ âm trưởng nằm trên dấu thăng cuối cùng nửa cung. Với **dấu giáng**, chủ âm trưởng là dấu giáng áp chót. Riêng một dấu giáng là Fa trưởng.
+
+    Cùng một hóa biểu có thể là trưởng hoặc thứ. Nhìn nốt cuối bài và nốt trầm để biết.
+  hear:
+    key: D
+    rh: D4:q E4 F#4 G4 | A4 B4 C#5 D5
+  drill:
+    gen: keySigId
+    params:
+      level: 4
+    n: 6
+  tool: circle
+  tryIt: Mở vòng quãng năm và nói tên giọng thứ song song của năm giọng trưởng.
+- id: circle
+  title:
+    - Vòng quãng năm
+    - Circle of fifths
+  level: 3
+  body: |-
+    Đi lên mỗi quãng 5 đúng, hóa biểu thêm một dấu thăng. Đi xuống mỗi quãng 5 đúng, thêm một dấu giáng. Sau 12 bước, bạn trở lại nơi xuất phát.
+
+    Các giọng **cạnh nhau** trên vòng chỉ khác nhau một nốt, nên chuyển giọng giữa chúng nghe tự nhiên.
+
+    Ba hợp âm I, IV, V của một giọng luôn nằm cạnh nhau trên vòng: với Đô là Fa – Đô – Sol.
+  hear:
+    rh: "[C4 E4 G4]:h [B3 D4 G4] | [A3 D4 F#4]:h [A3 C#4 E4]"
+    lh: C3:h G2 | D3:h A2
+  drill:
+    gen: keySigId
+    params:
+      level: 3
+    n: 5
+  tool: circle
+  tryIt: Chọn một giọng trên vòng và chơi ba hợp âm nằm cạnh nhau.
+- id: chords
+  title:
+    - Hợp âm
+    - Chords
+  level: 2
+  body: |-
+    Hợp âm ba xếp bằng hai quãng 3. Bốn loại khác nhau ở cách xếp:
+
+    - **Trưởng:** 4 + 3 nửa cung.
+    - **Thứ:** 3 + 4.
+    - **Giảm:** 3 + 3.
+    - **Tăng:** 4 + 4.
+
+    Thêm một quãng 3 nữa là hợp âm bảy. Trong một giọng trưởng, các hợp âm ba tự nhiên là I ii iii IV V vi vii°: ba trưởng, ba thứ và một giảm.
+  hear:
+    rh: "[C4 E4 G4]:h [C4 Eb4 G4] | [C4 Eb4 Gb4]:h [C4 E4 G#4]"
+  drill:
+    gen: chordBuild
+    params:
+      level: 3
+    n: 6
+  tool: chord
+  tryIt: Dựng cả bảy hợp âm ba trên âm giai Đô trưởng và gọi tên từng cái.
+- id: inversions
+  title:
+    - Thể đảo
+    - Chord inversions
+  level: 3
+  body: |-
+    Hợp âm giữ nguyên tên dù nốt nào ở dưới cùng. **Thể gốc**: nốt gốc ở dưới. **Đảo 1**: bậc 3 ở dưới. **Đảo 2**: bậc 5 ở dưới.
+
+    Ký hiệu gạch chéo cho biết nốt trầm: **C/E** là hợp âm Đô với Mi ở dưới.
+
+    Thể đảo giúp tay đi **đường ngắn nhất** giữa các hợp âm và tạo bè trầm mượt mà.
+  hear:
+    rh: "[C4 E4 G4]:h [E4 G4 C5] | [G4 C5 E5]:h [C5 E5 G5]"
+  drill:
+    gen: inversionId
+    params:
+      level: 3
+    n: 6
+  tool: chord
+  tryIt: Chơi C – F – G – C sao cho không ngón nào phải di chuyển quá hai phím trắng.
+- id: extensions
+  title:
+    - Hợp âm mở rộng
+    - Chord extensions
+  level: 5
+  body: |-
+    Tiếp tục xếp quãng 3 lên hợp âm bảy, bạn có bậc **9, 11, 13**. Chúng chính là bậc 2, 4, 6 ở quãng tám trên.
+
+    Bàn tay không đủ cho bảy nốt, nên người chơi **bỏ bớt**: bậc 5 thường bỏ trước, gốc có thể nhường cho bass. Bậc 3 và 7 cần giữ vì chúng cho biết loại hợp âm.
+
+    **add9** khác **9**: add9 không có bậc 7.
+  hear:
+    rh: "[E4 G4 B4 D5]:w | [F4 A4 C5 E5]:w | [F4 B4 E5]:w | [E4 B4 D5]:w"
+    lh: C3:w | D3:w | G2:w | C3:w
+  drill:
+    gen: chordBuild
+    params:
+      level: 5
+    n: 6
+  tool: chord
+  tryIt: Chơi Cmaj7, thêm Rê ở trên, rồi bỏ Sol. Nghe xem hợp âm có mất bản sắc không.
+- id: progressions
+  title:
+    - Vòng hòa âm
+    - Chord progressions
+  level: 3
+  body: |-
+    Một số vòng xuất hiện rất nhiều:
+
+    - **I – V – vi – IV:** pop hiện đại.
+    - **I – vi – IV – V:** ballad thập niên 50.
+    - **ii – V – I:** jazz.
+    - **I – IV – V:** dân ca, blues, rock.
+
+    Viết bằng số La Mã giúp bạn mang cùng một vòng sang giọng bất kỳ. Vòng hòa âm không thuộc bản quyền của riêng ai. Điều làm nên bài hát là giai điệu, tiết tấu và cách phối.
+  hear:
+    rh: "[C4 E4 G4]:w | [B3 D4 G4]:w | [C4 E4 A4]:w | [C4 F4 A4]:w"
+    lh: C3:w | G2:w | A2:w | F2:w
+    chords: C | G | Am | F
+  drill:
+    gen: earProgression
+    params:
+      level: 4
+    n: 5
+  tool: progression
+  tryIt: Dùng phòng thí nghiệm hòa âm để nghe một vòng ở ba giọng khác nhau.
+- id: function
+  title:
+    - Hòa âm chức năng
+    - Functional harmony
+  level: 4
+  body: |-
+    Các hợp âm đóng ba vai:
+
+    - **Chủ (T):** I, vi, iii. Nghỉ ngơi.
+    - **Hạ át (S):** IV, ii. Rời nhà.
+    - **Át (D):** V, vii°. Căng và muốn về.
+
+    Dòng chảy cơ bản là T → S → D → T. Hợp âm cùng vai có thể thay cho nhau, đó là điểm khởi đầu của tái hòa âm.
+
+    Lực của V7 đến từ quãng ba cung giữa bậc 7 và bậc 4, hai nốt này muốn đi về bậc 1 và bậc 3.
+  hear:
+    rh: "[C4 E4 G4]:w | [C4 F4 A4]:w | [B3 F4 G4]:w | [C4 E4 G4]:w"
+    lh: C3:w | F2:w | G2:w | C3:w
+    chords: C | F | G7 | C
+  drill:
+    gen: earProgression
+    params:
+      level: 4
+    n: 4
+  tool: progression
+  tryIt: Thay IV bằng ii trong vòng I – IV – V – I và nghe sự khác nhau.
+- id: voice-leading
+  title:
+    - Dẫn bè
+    - Voice leading
+  level: 6
+  body: |-
+    Hãy nghe hợp âm như bốn người hát. Mỗi người muốn đi **quãng ngắn nhất** tới nốt tiếp theo.
+
+    Bốn nguyên tắc thực dụng:
+
+    1. Giữ nốt chung.
+    2. Các bè còn lại đi bước nhỏ.
+    3. Bậc 7 hợp âm thường đi **xuống** một bậc.
+    4. Âm dẫn thường đi **lên** chủ âm.
+
+    Trong phong cách cổ điển, hai bè tránh đi song song quãng 5 hoặc 8 vì khi đó chúng mất sự độc lập. Trong rock và pop điều này lại rất phổ biến.
+  hear:
+    rh: "[F4 A4 C5]:w | [F4 G4 B4]:w | [E4 G4 B4]:w"
+    lh: D3:w | G2:w | C3:w
+    chords: Dm7 | G7 | Cmaj7
+  drill:
+    gen: inversionPlay
+    params:
+      level: 4
+    n: 2
+  tool: progression
+  tryIt: Chơi ii – V – I và hát riêng đường đi của bậc 7.
+- id: cadences
+  title:
+    - Kết câu
+    - Cadences
+  level: 4
+  body: |-
+    Kết câu giống dấu chấm câu:
+
+    - **Kết trọn (V – I):** dấu chấm.
+    - **Kết nửa (… – V):** dấu phẩy, còn chờ.
+    - **Kết biến cách (IV – I):** nhẹ nhàng, hay gặp ở chữ Amen.
+    - **Kết lừa (V – vi):** tưởng hết mà chưa hết.
+
+    Người biểu diễn dùng kết câu để quyết định chỗ thở, chỗ chậm lại và chỗ đi tiếp.
+  hear:
+    rh: "[B3 D4 G4]:h [C4 E4 G4] | [C4 F4 A4]:h [C4 E4 G4] | [B3 D4 G4]:h [C4 E4 A4]"
+    lh: G2:h C3 | F2:h C3 | G2:h A2
+    chords: G C | F C | G Am
+  drill:
+    gen: earProgression
+    params:
+      level: 4
+    n: 4
+  tool: progression
+  tryIt: Tìm các kết câu trong bài Khúc hoan ca của thư viện.
+- id: modulation
+  title:
+    - Chuyển giọng
+    - Modulation
+  level: 5
+  body: |-
+    Chuyển giọng là dời nhà. Cách êm nhất là dùng **hợp âm trục**, tức hợp âm thuộc cả hai giọng. Từ Đô sang Sol trưởng: Am là vi của Đô và cũng là ii của Sol. Sau đó D7 rồi G xác nhận nhà mới.
+
+    Cách trực tiếp là nhảy thẳng lên nửa cung hoặc một cung, thường gặp ở điệp khúc cuối của nhạc pop.
+
+    Một hợp âm lạ chưa phải là chuyển giọng. Chỉ khi nhà mới được xác nhận bằng kết câu thì mới tính.
+  hear:
+    rh: "[C4 E4 G4]:w | [C4 E4 A4]:w | [C4 D4 F#4 A4]:w | [B3 D4 G4]:w"
+    lh: C3:w | A2:w | D3:w | G2:w
+    chords: C | Am | D7 | G
+  drill:
+    gen: transpose
+    params:
+      level: 5
+    n: 4
+  tool: transpose
+  tryIt: Chơi Khúc hoan ca ở Đô rồi ở Sol bằng công cụ dịch giọng.
+- id: counterpoint
+  title:
+    - Đối vị
+    - Counterpoint
+  level: 7
+  body: |-
+    Đối vị là nghệ thuật để nhiều giai điệu cùng hay, vừa độc lập vừa hợp nhau.
+
+    Ba kiểu chuyển động giữa hai bè: **ngược chiều** (độc lập nhất), **xiên** (một bè đứng yên), **cùng chiều** (dùng cẩn thận).
+
+    Trong loài một, mỗi nốt của bè này đi với một nốt của bè kia. Bắt đầu và kết bằng quãng thuận hoàn toàn, ở giữa ưu tiên quãng 3 và 6.
+  hear:
+    rh: E4:w | F4:w | D4:w | E4:w
+    lh: C3:w | A2:w | B2:w | C3:w
+  drill:
+    gen: intervalId
+    params:
+      level: 4
+    n: 6
+  tryIt: Chơi bài Hai giọng trò chuyện, hát một bè trong khi chơi bè còn lại.
+- id: form
+  title:
+    - Hình thức âm nhạc
+    - Musical form
+  level: 4
+  body: |-
+    Hình thức là bản đồ của tác phẩm. Đặt chữ cái cho các phần:
+
+    - **AB:** hai đoạn, thường gặp ở điệu múa Baroque.
+    - **ABA:** ba đoạn, rời đi rồi trở về.
+    - **AABA:** 32 ô, nhiều jazz standard.
+    - **Verse – Chorus – Bridge:** pop.
+    - **Sonata:** trình bày, phát triển, tái hiện.
+
+    Tai nhận ra hình thức nhờ **lặp lại** và **tương phản**. Biết bản đồ giúp học thuộc nhanh và diễn có hướng.
+  hear:
+    rh: C4:q C4 G4 G4 | A4 A4 G4:h | G4:q G4 F4 F4 | E4 E4 D4:h
+  tryIt: Ghi sơ đồ chữ cái cho một bài hát bạn nghe hôm nay.
+- id: improvisation
+  title:
+    - Ngẫu hứng
+    - Improvisation
+  level: 5
+  body: |-
+    Ngẫu hứng giống nói chuyện: bạn dùng từ vựng đã biết để nói điều mới.
+
+    Bốn bước:
+
+    1. Giới hạn: chọn **ba đến năm nốt**.
+    2. Tạo một câu ngắn có tiết tấu rõ.
+    3. **Lặp lại** nó, rồi đổi một chi tiết.
+    4. Chừa chỗ im lặng.
+
+    Ngũ cung là điểm xuất phát tốt vì không có nửa cung nên ít va chạm với hợp âm. Ở phách mạnh, hãy nhắm vào nốt của hợp âm.
+  hear:
+    rh: C4:q D4 E4 G4 | A4:h G4:q E4 | C4:q D4 E4 G4 | D4:h C4
+    lh: "[C3 G3]:w | [A2 E3]:w | [F2 C3]:w | [G2 D3]:h [C3 G3]"
+  drill:
+    gen: earMelody
+    params:
+      level: 2
+    n: 4
+  tool: progression
+  tryIt: Bật một vòng hòa âm trong phòng thí nghiệm và ngẫu hứng chỉ với Đô Rê Mi Sol La.
+- id: composition
+  title:
+    - Sáng tác
+    - Composition
+  level: 5
+  body: |-
+    Bắt đầu từ thứ nhỏ: một **động cơ** hai đến bốn nốt. Phát triển nó bằng cách lặp, dời cao độ, đảo chiều, kéo dài hoặc rút ngắn.
+
+    Một khung tám ô dễ dùng:
+
+    - Ô 1–2: ý chính.
+    - Ô 3–4: lặp lại, kết ở V.
+    - Ô 5–6: thay đổi, đi xa hơn.
+    - Ô 7–8: trở về, kết ở I.
+
+    Viết xong bản nháp trước khi chỉnh. Giới hạn giúp bạn hoàn thành.
+  hear:
+    rh: E4:q G4 A4:h | G4:q E4 D4:h | E4:q G4 A4 C5 | G4:q D4 C4:h
+    lh: C3:w | G2:w | F2:w | G2:h C3
+  drill:
+    gen: transpose
+    params:
+      level: 4
+    n: 3
+  tool: progression
+  tryIt: Viết động cơ ba nốt, chơi ở hai độ cao khác nhau rồi ghi âm.
+- id: analysis
+  title:
+    - Phân tích âm nhạc
+    - Musical analysis
+  level: 6
+  body: |-
+    Phân tích trả lời câu hỏi "vì sao đoạn này có tác dụng như vậy?". Đi từ lớn đến nhỏ:
+
+    1. **Hình thức:** chia phần.
+    2. **Giọng và kết câu:** nhà ở đâu, dời khi nào.
+    3. **Hòa âm:** chữ số La Mã.
+    4. **Giai điệu:** động cơ, đỉnh câu.
+    5. **Kết cấu và cường độ.**
+
+    Kết thúc bằng một quyết định diễn tấu. Nếu phân tích không thay đổi cách bạn chơi hoặc nghe, hãy hỏi lại câu hỏi.
+  hear:
+    rh: E4:q E4 F4 G4 | G4 F4 E4 D4 | C4 C4 D4 E4 | D4:q. C4:e C4:h
+    lh: C3:w | G2:w | C3:w | G2:h C3
+    chords: C | G | C | G C
+  drill:
+    gen: chordId
+    params:
+      level: 4
+    n: 6
+  tryIt: Chọn một bài trong thư viện, ghi hình thức, đỉnh câu và một quyết định diễn tấu vào nhật ký.

@@ -1,0 +1,101 @@
+# Kiểm kê nội dung (Content inventory)
+
+Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không sửa tay.
+
+| Level | Tên | Module đã soạn | Bài đã soạn | Bài còn trong kế hoạch | Trạng thái |
+|---|---|---|---|---|---|
+| 0 | Làm quen với piano | 3/3 | 11 | 0 | Đã soạn đầy đủ |
+| 1 | Nhập môn | 6/6 | 17 | 0 | Đã soạn đầy đủ |
+| 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
+| 3 | Cơ bản nâng cao | 0/11 | 0 | 41 | Mới có khung, chưa soạn bài |
+| 4 | Tiền trung cấp | 0/12 | 0 | 43 | Mới có khung, chưa soạn bài |
+| 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
+| 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
+| 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
+| 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
+| 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
+| 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
+
+- Tổng bài học đã soạn đầy đủ: **47**; đã lên khung nhưng chưa soạn: **273**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 235; câu hỏi lý thuyết: 144.
+- Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
+- Tác phẩm trong thư viện: 10. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+
+## Bài đã soạn
+
+### L0M1 Khám phá bàn phím
+- `L0M1-1` Cây đàn piano và âm thanh của nó
+- `L0M1-2` Nhóm hai và nhóm ba phím đen
+- `L0M1-3` Tìm nốt Đô và Đô giữa
+- `L0M1-4` Bảy tên nốt nhạc
+
+### L0M2 Cơ thể và bàn tay
+- `L0M2-1` Ngồi đúng và thả lỏng
+- `L0M2-2` Số ngón tay
+- `L0M2-3` Dáng bàn tay và cách tạo tiếng
+
+### L0M3 Nhịp và giai điệu đầu tiên
+- `L0M3-1` Nhịp đập đều
+- `L0M3-2` Nốt dài và nốt ngắn
+- `L0M3-3` Bản nhạc đầu tiên
+- `L0M3-4` Tay trái cũng biết hát
+
+### L1M1 Đọc khuông nhạc
+- `L1M1-1` Khuông nhạc và khóa Sol
+- `L1M1-2` Từ Đô đến Sol trên khóa Sol
+- `L1M1-3` Khóa Fa và tay trái
+- `L1M1-4` Khuông nhạc lớn cho hai tay
+
+### L1M2 Trường độ và nhịp
+- `L1M2-1` Ô nhịp và số chỉ nhịp
+- `L1M2-2` Dấu lặng
+- `L1M2-3` Móc đơn
+
+### L1M3 Tay phải đọc và hát
+- `L1M3-1` Tay phải ở thế Đô
+- `L1M3-2` Bước và nhảy
+- `L1M3-3` Khúc hoan ca
+
+### L1M4 Tay trái vào cuộc
+- `L1M4-1` Tay trái ở thế Đô
+- `L1M4-2` Hai tay thay phiên nhau
+
+### L1M5 Cách chạm phím
+- `L1M5-1` Legato – nối liền
+- `L1M5-2` Staccato – ngắt gọn
+
+### L1M6 Mở rộng và tổng kết
+- `L1M6-1` Mở rộng đến La, Si và Đô cao
+- `L1M6-2` Câu nhạc hỏi và đáp
+- `L1M6-3` Ngôi sao nhỏ
+
+### L2M1 Hai tay cùng chơi
+- `L2M1-1` Hai tay cùng một lúc
+- `L2M1-2` Tay phải hát, tay trái ngân
+- `L2M1-3` Hai tay hai tiết tấu
+
+### L2M2 Cung và dấu hóa
+- `L2M2-1` Nửa cung và một cung
+- `L2M2-2` Dấu thăng và dấu giáng
+- `L2M2-3` Công thức âm giai trưởng
+
+### L2M3 Ba âm giai đầu tiên
+- `L2M3-1` Luồn ngón cái trong Đô trưởng
+- `L2M3-2` Đô trưởng tay trái
+- `L2M3-3` Sol trưởng và hóa biểu
+- `L2M3-4` Fa trưởng và ngón 4
+
+### L2M4 Quãng và hợp âm
+- `L2M4-1` Quãng – khoảng cách giữa hai nốt
+- `L2M4-2` Hợp âm trưởng
+- `L2M4-3` Hợp âm thứ
+- `L2M4-4` Ba hợp âm C F G
+
+### L2M5 Đệm đơn giản
+- `L2M5-1` Giai điệu trên nền hợp âm
+- `L2M5-2` Hai kiểu đệm đầu tiên
+
+### L2M6 Chơi có cảm xúc
+- `L2M6-1` Cường độ – to và nhỏ
+- `L2M6-2` Câu nhạc và hơi thở
+- `L2M6-3` Làm quen pedal vang
