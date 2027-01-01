@@ -9,15 +9,15 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
 | 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
 | 4 | Tiền trung cấp | 12/12 | 43 | 0 | Đã soạn đầy đủ |
-| 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
+| 5 | Trung cấp | 4/11 | 16 | 26 | Đang soạn |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
 | 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
 | 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **131**; đã lên khung nhưng chưa soạn: **189**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 602; câu hỏi lý thuyết: 396.
+- Tổng bài học đã soạn đầy đủ: **147**; đã lên khung nhưng chưa soạn: **173**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 672; câu hỏi lý thuyết: 444.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
 - Tác phẩm trong thư viện: 15. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
@@ -229,3 +229,27 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `PG1-1` Đọc đề cương chính thức
 - `PG1-2` Lịch 12 tuần
 - `PG1-3` Thi thử
+
+### L5M1 Mọi giọng
+- `L5M1-1` Nhóm phím đen
+- `L5M1-2` Lịch luân phiên 24 giọng
+- `L5M1-3` Hợp âm rải hai quãng tám
+- `L5M1-4` Âm giai ngược chiều
+
+### L5M2 Kỹ thuật mở rộng
+- `L5M2-1` Cách dùng Hanon thông minh
+- `L5M2-2` Chọn bài Czerny
+- `L5M2-3` Lặp nốt và trill chậm
+- `L5M2-4` Nhận biết dấu hiệu quá tải
+
+### L5M3 Hợp âm mở rộng
+- `L5M3-1` Hợp âm 9
+- `L5M3-2` Hợp âm 11 và sus
+- `L5M3-3` Hợp âm 13
+- `L5M3-4` Bỏ nốt nào
+
+### L5M4 Át phụ và chuyển giọng
+- `L5M4-1` V của V
+- `L5M4-2` Át phụ tới vi và ii
+- `L5M4-3` Hợp âm trục
+- `L5M4-4` Chuyển sang giọng quãng năm
