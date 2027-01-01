@@ -8,7 +8,7 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 1 | Nhập môn | 6/6 | 17 | 0 | Đã soạn đầy đủ |
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
 | 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
-| 4 | Tiền trung cấp | 3/12 | 13 | 30 | Đang soạn |
+| 4 | Tiền trung cấp | 6/12 | 23 | 20 | Đang soạn |
 | 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
 | 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
@@ -16,8 +16,8 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **101**; đã lên khung nhưng chưa soạn: **219**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 476; câu hỏi lý thuyết: 306.
+- Tổng bài học đã soạn đầy đủ: **111**; đã lên khung nhưng chưa soạn: **209**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 517; câu hỏi lý thuyết: 336.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
 - Tác phẩm trong thư viện: 14. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
@@ -181,3 +181,19 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L4M3-2` Chữ số La Mã
 - `L4M3-3` Kết trọn và kết nửa
 - `L4M3-4` Kết biến cách và kết lừa
+
+### L4M4 Nhịp kép và liên ba
+- `L4M4-1` Nhịp 6/8
+- `L4M4-2` Liên ba móc đơn
+- `L4M4-3` Chuyển giữa hai và ba
+- `L4M4-4` Nhịp 9/8 và 12/8
+
+### L4M5 Cân bằng âm thanh
+- `L4M5-1` Làm nổi nốt trên cùng
+- `L4M5-2` Giai điệu ở tay trái
+- `L4M5-3` Lớp giữa thật nhẹ
+
+### L4M6 Pedal có chủ ý
+- `L4M6-1` Pedal nhịp
+- `L4M6-2` Pedal trễ nâng cao
+- `L4M6-3` Nghe và làm sạch
