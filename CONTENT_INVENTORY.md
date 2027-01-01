@@ -11,13 +11,13 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 4 | Tiền trung cấp | 12/12 | 43 | 0 | Đã soạn đầy đủ |
 | 5 | Trung cấp | 11/11 | 42 | 0 | Đã soạn đầy đủ |
 | 6 | Trung cấp cao | 10/10 | 38 | 0 | Đã soạn đầy đủ |
-| 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
+| 7 | Nâng cao | 5/12 | 18 | 22 | Đang soạn |
 | 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **211**; đã lên khung nhưng chưa soạn: **109**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 951; câu hỏi lý thuyết: 636.
+- Tổng bài học đã soạn đầy đủ: **229**; đã lên khung nhưng chưa soạn: **91**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 1025; câu hỏi lý thuyết: 690.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
 - Tác phẩm trong thư viện: 21. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
@@ -351,3 +351,31 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `PB2-1` Bè giữa
 - `PB2-2` Tái hòa âm nhẹ
 - `PB2-3` Chuyển giọng ở điệp khúc cuối
+
+### L7M1 Kiểm soát kỹ thuật
+- `L7M1-1` Tập nhóm nhanh
+- `L7M1-2` Bước nhảy xa
+- `L7M1-3` Âm sắc và tốc độ phím
+- `L7M1-4` Chẩn đoán đoạn khó
+
+### L7M2 Đa tiết tấu
+- `L7M2-1` Hai chống ba
+- `L7M2-2` Ba chống bốn
+- `L7M2-3` Đa tiết tấu trong Chopin
+- `L7M2-4` Nhịp lẻ
+
+### L7M3 Hòa âm biến âm
+- `L7M3-1` Hợp âm vay mượn
+- `L7M3-2` Hợp âm Napoli
+- `L7M3-3` Quãng sáu tăng
+- `L7M3-4` Chuyển giọng xa
+
+### L7M4 Voicing nâng cao
+- `L7M4-1` Voicing không gốc
+- `L7M4-2` Voicing quãng bốn
+- `L7M4-3` Cấu trúc tầng trên
+
+### L7M5 Đối vị
+- `L7M5-1` Loài một đến ba
+- `L7M5-2` Chủ đề và đáp
+- `L7M5-3` Fugue ba bè
