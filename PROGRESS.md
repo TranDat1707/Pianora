@@ -16,7 +16,8 @@
 - Mất tiếng trên Safari: thêm cách phát dự phòng (`src/audio/backup.ts`), nút "Không nghe thấy tiếng?" và bản mới tự thay bản cũ ở lần tải lại. Nguyên nhân theo lời người dùng: sang ứng dụng khác rồi quay lại thì Safari im. Giờ trên WebKit, lần bấm đầu tiên sau khi quay lại mở AudioContext mới (`tired` trong `engine.ts`). Chờ người dùng xác nhận.
 - Soạn đủ 35 bài Level 8, gồm phần hai các hướng D, E và G. Thêm 3 tác phẩm gốc: Sarabande nhỏ, Waltz nhỏ La thứ, Thư chưa gửi.
 - Soạn đủ 21 bài Level 9. Thêm Ballade nhỏ và Amazing Grace bản phối ba lớp. Sửa câu 3 của bản Amazing Grace dễ cho đúng giai điệu.
+- Soạn đủ 13 bài Level 10 và tác phẩm Ba bức ảnh. Giáo trình hết bài trong kế hoạch: 320 bài, 31 tác phẩm.
 
 ## Làm tiếp từ đâu
 1. Đọc KNOWN_LIMITATIONS.md và IMPLEMENTATION_PLAN.md.
-2. Việc lớn nhất: soạn Level 10 trong `content/lessons/L10.yaml`, theo tên bài ở mục `planned` của `content/curriculum.yaml`.
+2. Không còn bài nào trong kế hoạch. Việc lớn nhất: thử thiết bị thật, nhờ giáo viên duyệt, thêm tác phẩm đầy đủ cho level cao.

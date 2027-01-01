@@ -14,12 +14,12 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 7 | Nâng cao | 12/12 | 40 | 0 | Đã soạn đầy đủ |
 | 8 | Nhạc công nâng cao | 11/11 | 35 | 0 | Đã soạn đầy đủ |
 | 9 | Làm chủ biểu diễn | 7/7 | 21 | 0 | Đã soạn đầy đủ |
-| 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
+| 10 | Nhạc công độc lập | 5/5 | 13 | 0 | Đã soạn đầy đủ |
 
-- Tổng bài học đã soạn đầy đủ: **307**; đã lên khung nhưng chưa soạn: **13**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 1356; câu hỏi lý thuyết: 924.
+- Tổng bài học đã soạn đầy đủ: **320**; đã lên khung nhưng chưa soạn: **0**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 1413; câu hỏi lý thuyết: 963.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 30. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 31. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -507,3 +507,26 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L9M7-1` Danh mục ba tầng
 - `L9M7-2` Xem lại theo quý
 - `L9M7-3` Làm việc với giáo viên
+
+### L10M1 Tự học độc lập
+- `L10M1-1` Đặt câu hỏi nghiên cứu
+- `L10M1-2` Tìm nguồn đáng tin
+- `L10M1-3` Kế hoạch năm
+
+### L10M2 Quản lý danh mục
+- `L10M2-1` Chu kỳ ôn
+- `L10M2-2` Xây chương trình
+
+### L10M3 Sáng tác nâng cao
+- `L10M3-1` Ngôn ngữ cá nhân
+- `L10M3-2` Tác phẩm nhiều phần
+- `L10M3-3` Bản phối gốc
+
+### L10M4 Duy trì kỹ thuật
+- `L10M4-1` Chương trình 20 phút
+- `L10M4-2` Tuổi tác và cơ thể
+
+### L10M5 Danh mục và bản sắc
+- `L10M5-1` Bản thu giới thiệu
+- `L10M5-2` Kể câu chuyện của chương trình
+- `L10M5-3` Phát triển lâu dài

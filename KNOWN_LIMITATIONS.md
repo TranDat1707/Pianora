@@ -1,9 +1,10 @@
 # Giới hạn đã biết
 
 **Nội dung**
-- Level 10 chưa có bài học chi tiết (13 bài). Ứng dụng hiện rõ điều này.
+- Mọi level đã có bài học, nhưng từ Level 7 trở đi nhiều mục dựa vào tự đánh giá: diễn tấu, hòa tấu, sáng tác và sức khỏe không đo được bằng ứng dụng. Cần giáo viên thật.
+- Trích đoạn ở level cao là bài gốc ngắn hoặc bản giản lược, chưa phải tác phẩm đầy đủ ở trình độ đó.
 - Bài học chỉ có tiếng Việt.
-- Thư viện có 30 tác phẩm ngắn. Bản soạn chưa được giáo viên piano duyệt hay đối chiếu với ấn bản.
+- Thư viện có 31 tác phẩm ngắn. Bản soạn chưa được giáo viên piano duyệt hay đối chiếu với ấn bản.
 
 **Nhận diện**
 - Micro chỉ nhận một nốt mỗi lúc; kết quả phụ thuộc phòng, đàn và thiết bị.

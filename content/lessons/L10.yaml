@@ -1,0 +1,563 @@
+L10M1:
+  - id: L10M1-1
+    title: ["Đặt câu hỏi nghiên cứu", "Framing a question"]
+    min: 14
+    pre: [L9M7-3]
+    comps: [theory, memory]
+    learn: ["Biến sự tò mò thành câu hỏi trả lời được", "Thiết kế một thí nghiệm nhỏ trên đàn"]
+    why: "Không còn ai đưa giáo trình cho bạn nữa. Từ đây, câu hỏi tốt chính là giáo trình."
+    know: "Bạn cần biết tự xem lại và chuẩn bị câu hỏi cho giáo viên."
+    recall: {q: "Câu hỏi tốt cho một buổi học có đặc điểm gì?", o: ["Số ô và điều đã thử", "Thật chung chung"], a: 0, why: "Cụ thể thì có câu trả lời.", from: L9M7-3}
+    idea: |
+      "Biển có gì?" thì không ai trả lời nổi. "**Con cua này đào hang lúc mấy giờ?**" thì một buổi chiều ngồi trên bãi cát là biết. Câu hỏi nhỏ mở ra cánh cửa thật.
+    theory: |
+      **Thu nhỏ câu hỏi qua ba bước:**
+
+      1. Rộng: "Làm sao chơi Lãng mạn hay hơn?"
+      2. Hẹp: "Rubato trong waltz nằm ở đâu?"
+      3. Trả lời được: "Trong bốn bản thu của waltz này, phách nào thường bị kéo dài?"
+
+      **Câu hỏi tốt có:** một đối tượng, một cách đo, một thời hạn (hai tới bốn tuần), và **có thể cho kết quả ngược với mong đợi**.
+
+      **Ba kiểu nghiên cứu cho nhạc công:**
+
+      - **Nghe:** so sánh bản thu
+      - **Đọc:** bản nhạc, thư từ, sách về thời kỳ
+      - **Thử:** hai cách tập trên hai đoạn giống nhau
+
+      Viết ra điều bạn **đoán** trước khi bắt đầu. Học được nhiều nhất là khi đoán sai.
+    see: {cap: "Hai đoạn khó ngang nhau để thử hai cách tập.", score: {rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3", chords: "Am | F | Dm | E"}}
+    hear: {cap: "Nghe waltz và đặt một câu hỏi đo được.", score: {key: Am, time: "3/4", tempo: 108, rh: "E5:h@5 D5:q@4 | C5:q.@3 B4:e@2 A4:q@1 | D5:h@5 C5:q@4 | B4:q.@3 A4:e@2 G#4:q@1 | E5:h@5 D5:q@4 | C5:q.@3 D5:e@4 E5:q@5 | D5:q@4 B4@2 G#4@1 | A4:h.@2", lh: "A2:q@5 [C3 E3]@3,1 [C3 E3]@3,1 | A2:q@5 [C3 E3]@3,1 [C3 E3]@3,1 | D3:q@5 [F3 A3]@3,1 [F3 A3]@3,1 | E2:q@5 [D3 G#3]@2,1 [D3 G#3]@2,1 | A2:q@5 [C3 E3]@3,1 [C3 E3]@3,1 | C3:q@5 [E3 A3]@3,1 [E3 A3]@3,1 | E2:q@5 [D3 G#3]@2,1 [D3 G#3]@2,1 | A2:h.@5"}}
+    guide:
+      - {say: "Đoạn 1: tập chậm rồi tăng dần.", play: {tempo: 72, rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3"}}
+      - {say: "Đoạn 2: tập bằng biến tiết tấu rồi chơi đều.", play: {tempo: 72, rh: "[C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5", lh: "[C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1"}}
+      - {say: "Viết câu hỏi của bạn.", do: ["Tôi thu nhỏ câu hỏi qua ba bước", "Tôi viết ra dự đoán", "Tôi biết sẽ đo bằng gì và trong bao lâu"]}
+    solo:
+      - {say: "Một nghiên cứu hai tuần.", do: ["Tôi chỉ đổi một yếu tố", "Tôi ghi kết quả kể cả khi trái dự đoán", "Tôi viết kết luận ba câu"]}
+    mistakes:
+      - ["Câu hỏi kiểu \"cái nào hay nhất\".", "Hỏi cái nào tạo ra tác dụng gì."]
+      - ["Kết luận từ một lần thử.", "Lặp lại vào ngày khác trước khi tin."]
+    quiz:
+      - {q: "Câu hỏi nào trả lời được trong hai tuần?", o: ["Âm nhạc là gì?", "Chopin có hay không?", "Trong bốn bản thu, phách nào bị kéo dài?"], a: 2, why: "Có đối tượng và cách đo."}
+      - {q: "Vì sao viết dự đoán trước?", o: ["Để nhận ra khi mình đoán sai", "Để chứng minh mình đúng", "Cho đủ trang"], a: 0, why: "Chỗ sai là chỗ học."}
+      - {q: "Khi so hai cách tập, nên đổi mấy yếu tố?", o: ["Càng nhiều càng tốt", "Một", "Không yếu tố nào"], a: 1, why: "Để biết điều gì gây ra khác biệt."}
+    test: {say: "Kiểm tra nghiên cứu nhỏ.", do: ["Câu hỏi có đối tượng, cách đo và thời hạn", "Tôi có dữ liệu từ ít nhất hai ngày khác nhau", "Kết luận nói rõ điều chưa chắc"], pass: 75}
+    sum: ["Hỏi về con cua, đừng hỏi về biển.", "Đoán trước, đo sau.", "Một yếu tố mỗi lần."]
+  - id: L10M1-2
+    title: ["Tìm nguồn đáng tin", "Finding reliable sources"]
+    min: 14
+    pre: [L10M1-1]
+    comps: [theory]
+    learn: ["Xếp hạng nguồn theo khoảng cách tới sự thật", "Chọn ấn bản nhạc phù hợp"]
+    why: "Mạng đầy bản nhạc sai nốt và câu chuyện bịa về nhà soạn nhạc. Biết lọc nguồn giúp bạn khỏi phải học lại."
+    know: "Bạn cần có một câu hỏi nghiên cứu cụ thể."
+    recall: {q: "Trước khi bắt đầu một nghiên cứu nhỏ, nên viết gì?", o: ["Dự đoán", "Lời cảm ơn"], a: 0, why: "Để biết khi mình sai.", from: L10M1-1}
+    idea: |
+      Nghe kể về một vụ va xe: người **đứng ngay đó**, người nghe anh đó kể, và người đọc bình luận trên mạng. Ai cũng nói chắc nịch. Bạn hỏi ai trước?
+    theory: |
+      **Ba lớp nguồn:**
+
+      1. **Gốc:** bản thảo, ấn bản đầu, thư của nhà soạn nhạc
+      2. **Nghiên cứu:** ấn bản phê bình, sách và bài báo có trích nguồn
+      3. **Kể lại:** blog, video, chú thích đĩa. Hữu ích để bắt đầu, chưa đủ để kết luận.
+
+      **Ấn bản nhạc:**
+
+      | Loại | Đặc điểm |
+      |---|---|
+      | **Urtext** | cố gắng gần nguồn gốc, ghi chú chỗ không chắc |
+      | **Biên tập** | thêm ngón, cường độ của người biên tập |
+      | **Chép tay trên mạng** | chất lượng rất không đều |
+
+      Dấu *p* trong bản biên tập có thể **không phải** của tác giả. Hãy đọc lời nói đầu.
+
+      **Thư viện nhạc công cộng** như IMSLP có nhiều bản quét cũ. Tình trạng bản quyền khác nhau theo từng nước.
+
+      **Quy tắc hai nguồn:** sự kiện quan trọng cần hai nguồn **độc lập**.
+
+      Câu trả lời của AI, kể cả gia sư trong ứng dụng này, thuộc lớp 3. Hãy kiểm tra lại.
+    see: {cap: "Bản này là giản lược của Pianora. Nguồn gốc ghi rõ nên bạn biết nó thuộc lớp nào.", score: {key: G, time: "3/4", rh: "G4:e@1 D5@3 G5@5 D5@3 B4@2 G4@1 | B4:e@1 D5@2 G5@5 D5@2 A4@1 D5@3 | G4:e@1 C5@2 E5@4 C5@2 E4@1 C5@4 | D4:e@1 G4@2 B4@3 G4@2 D4:q@1", lh: "G2:q@5 D3:h@1 | G2:q@5 D3:h@1 | C2:q@5 C3:h@1 | G2:q@5 D3:h@1"}}
+    hear: {cap: "Giai điệu New Britain. Bạn sẽ kiểm tra lịch sử của nó ở đâu?", score: {key: G, time: "3/4", tempo: 72, rh: "G4:e@1 D5@3 G5@5 D5@3 B4@2 G4@1 | B4:e@1 D5@2 G5@5 D5@2 A4@1 D5@3 | G4:e@1 C5@2 E5@4 C5@2 E4@1 C5@4 | D4:e@1 G4@2 B4@3 G4@2 D4:q@1 | G4:e@1 D5@3 G5@5 D5@3 B4@2 G4@1 | B4:e@1 D5@2 G5@5 D5@2 A4@1 D5@3 | D5:e@1 F#5@2 A5@4 F#5@2 D5@1 F#5@2 | D5:e@1 F#5@2 A5@4 F#5@2 B4:q@1 | D5:q.@3 B4:e@1 D5@3 B4@1 | G4:e@1 B4@2 D5@4 B4@2 D4:q@1 | E4:q.@1 G4:e@3 G4@3 E4@1 | D4:e@1 G4@2 B4@3 G4@2 D4:q@1 | G4:e@1 D5@3 G5@5 D5@3 B4@2 G4@1 | B4:e@1 D5@2 G5@5 D5@2 A4@1 D5@3 | G4:e@1 B4@2 D5@3 G5@5 D5@3 B4@2 | G4:h.@1", lh: "G2:q@5 D3:h@1 | G2:q@5 D3:h@1 | C2:q@5 C3:h@1 | G2:q@5 D3:h@1 | G2:q@5 D3:h@1 | E2:q@5 E3:h@1 | D2:q@5 D3:h@1 | D2:q@5 D3:h@1 | G2:q@5 D3:h@1 | E2:q@5 E3:h@1 | C2:q@5 C3:h@1 | G2:q@5 D3:h@1 | G2:q@5 D3:h@1 | D2:q@5 D3:h@1 | G2:q@5 D3:h@1 | [G2 D3]:h.@5,2"}}
+    guide:
+      - {say: "Chơi câu đầu, rồi so với một bản in khác.", play: {key: G, time: "3/4", tempo: 60, rh: "G4:e@1 D5@3 G5@5 D5@3 B4@2 G4@1 | B4:e@1 D5@2 G5@5 D5@2 A4@1 D5@3 | G4:e@1 C5@2 E5@4 C5@2 E4@1 C5@4 | D4:e@1 G4@2 B4@3 G4@2 D4:q@1", lh: "G2:q@5 D3:h@1 | G2:q@5 D3:h@1 | C2:q@5 C3:h@1 | G2:q@5 D3:h@1"}}
+      - {say: "So hai ấn bản của một tác phẩm bạn đang chơi.", do: ["Tôi đọc lời nói đầu của cả hai", "Tôi tìm được ba chỗ khác nhau", "Tôi biết chỗ nào là của tác giả, chỗ nào của người biên tập"]}
+    solo:
+      - {say: "Kiểm tra một sự kiện.", do: ["Tôi chọn một câu chuyện nổi tiếng về một tác phẩm", "Tôi tìm hai nguồn độc lập", "Tôi viết kết luận: đúng, sai hoặc chưa rõ"]}
+    mistakes:
+      - ["Ba trang web cùng chép một bài là ba nguồn.", "Đó vẫn là một nguồn. Tìm gốc của nó."]
+      - ["Urtext nghĩa là không có lỗi.", "Nó vẫn có phán đoán của người biên tập. Đọc ghi chú."]
+    quiz:
+      - {q: "Nguồn nào gần sự thật nhất?", o: ["Bản thảo và thư của tác giả", "Video tóm tắt", "Bình luận"], a: 0, why: "Người đứng ngay tại đó."}
+      - {q: "Hai trang web chép lời nhau được tính là mấy nguồn?", o: ["Hai", "Một", "Không nguồn nào"], a: 1, why: "Chúng không độc lập."}
+      - {q: "Dấu cường độ trong bản biên tập cần xem thế nào?", o: ["Luôn bỏ", "Luôn là của tác giả", "Kiểm tra xem của ai"], a: 2, why: "Lời nói đầu thường nói rõ."}
+    test: {say: "Kiểm tra nguồn.", do: ["Tôi có hai nguồn độc lập cho một sự kiện", "Tôi biết ấn bản mình dùng thuộc loại nào", "Tôi đã sửa ít nhất một điều từng tin sai hoặc xác nhận nó đúng"], pass: 75}
+    sum: ["Hỏi người đứng gần nhất.", "Đọc lời nói đầu.", "Hai nguồn độc lập."]
+  - id: L10M1-3
+    title: ["Kế hoạch năm", "A yearly plan"]
+    min: 14
+    pre: [L10M1-2, L9M7-2]
+    comps: [memory, repertoire]
+    learn: ["Dựng một năm quanh ba mùa và một chủ đề", "Để chỗ cho việc bất ngờ và nghỉ"]
+    why: "Một tuần quá ngắn để đổi con người bạn. Một năm thì đủ, nếu nó có hướng."
+    know: "Bạn cần đã làm ít nhất một buổi xem lại quý."
+    recall: {q: "Ba trang web chép cùng một bài là mấy nguồn?", o: ["Một", "Ba"], a: 0, why: "Cần nguồn độc lập.", from: L10M1-2}
+    idea: |
+      Người trồng vườn không viết "ngày 14 tháng 8 hoa nở". Họ biết **mùa nào gieo, mùa nào cắt**, và mỗi tuần nhìn trời rồi quyết. Kế hoạch năm là lịch mùa, không phải thời khóa biểu.
+    theory: |
+      **Một trang cho cả năm:**
+
+      1. **Chủ đề:** một câu, ví dụ "Năm của âm thanh nhỏ"
+      2. **Ba kết quả** thấy được: một buổi diễn, một bản thu, một sáng tác
+      3. **Mùa:** học mới, mài giũa, trình bày, **nghỉ**
+      4. **Bốn ngày xem lại** đã có trên lịch
+
+      **Chia thời gian gợi ý:** 50% tác phẩm, 20% kỹ thuật, 15% sáng tạo, 15% đọc và nghe. Đổi theo mùa.
+
+      **Luôn có một thứ ngoài vùng quen:** thể loại mới, hòa tấu, hoặc dạy một người bạn.
+
+      **Kế hoạch tối thiểu** cho tuần tệ nhất: 10 phút, một bài tầng A. Năm của bạn được giữ bởi những tuần tệ không bị bỏ trống.
+    see: {cap: "Bài tối thiểu cho ngày bận: tám ô yên.", score: {rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1", chords: "C | F | C | G | C | Am | F | C"}}
+    hear: {cap: "Mười phút như thế này vẫn là một ngày có đàn.", score: {tempo: 80, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1"}}
+    guide:
+      - {say: "Chơi bài tối thiểu.", play: {tempo: 72, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1"}}
+      - {say: "Viết trang kế hoạch.", do: ["Chủ đề dài một câu", "Ba kết quả mà người khác nhìn hoặc nghe được", "Bốn ngày xem lại đã có trên lịch"]}
+    solo:
+      - {say: "Chạy thử tháng đầu.", do: ["Tôi theo tỉ lệ thời gian gần đúng", "Tôi dùng kế hoạch tối thiểu khi cần", "Cuối tháng tôi sửa kế hoạch một lần"]}
+    mistakes:
+      - ["Mười hai mục tiêu.", "Ba kết quả và một chủ đề."]
+      - ["Không có mùa nghỉ.", "Ghi nó vào lịch như một việc thật."]
+    quiz:
+      - {q: "Kế hoạch tối thiểu dùng khi nào?", o: ["Ngày rảnh nhất", "Tuần tệ nhất", "Trước buổi diễn"], a: 1, why: "Để không đứt mạch."}
+      - {q: "Kết quả năm nào viết tốt?", o: ["Một buổi diễn 30 phút vào tháng 11", "Chơi hay hơn", "Chăm hơn"], a: 0, why: "Người khác thấy được nó có xảy ra hay không."}
+      - {q: "Một năm nên có gì ngoài học và diễn?", o: ["Chỉ thêm kỹ thuật", "Không gì khác", "Mùa nghỉ"], a: 2, why: "Đất cũng cần nghỉ."}
+    test: {say: "Kiểm tra kế hoạch.", do: ["Kế hoạch nằm gọn trong một trang", "Tôi đã theo nó ít nhất một tháng", "Tôi đã sửa nó ít nhất một lần dựa trên thực tế"], pass: 75}
+    sum: ["Lịch mùa, không phải thời khóa biểu.", "Một chủ đề, ba kết quả.", "Mười phút cho tuần tệ nhất."]
+L10M2:
+  - id: L10M2-1
+    title: ["Chu kỳ ôn", "Maintenance cycles"]
+    min: 14
+    pre: [L10M1-3, L9M7-1]
+    comps: [repertoire, memory]
+    learn: ["Xếp lịch ôn 60 phút nhạc theo khoảng cách tăng dần", "Phát hiện bài đang mòn trước khi nó hỏng"]
+    why: "Danh mục 60 phút không thể ôn hết mỗi ngày. Nhưng nó có thể tự giữ mình nếu bạn ghé đúng lúc."
+    know: "Bạn cần có danh mục ba tầng."
+    recall: {q: "Kế hoạch tối thiểu cho tuần tệ nhất là gì?", o: ["Mười phút, một bài quen", "Bỏ cả tuần"], a: 0, why: "Giữ mạch là chính.", from: L10M1-3}
+    idea: |
+      Tưới nhiều chậu cây: cây mới trồng tưới **mỗi ngày**, cây đã bén rễ tưới **mỗi tuần**, cây lớn chỉ cần mưa. Tưới tất cả như nhau thì cây úng, cây khô.
+    theory: |
+      **Khoảng cách tăng dần sau khi xong bài:** 1 ngày, 3 ngày, 1 tuần, 2 tuần, 1 tháng, 2 tháng.
+
+      **Mỗi lần ghé:** một lượt chậm với bản nhạc hoặc một lượt thuộc, **không cả hai**. Chấm:
+
+      - **Xanh:** trôi chảy. Tăng khoảng cách.
+      - **Vàng:** một hai chỗ ngập ngừng. Giữ khoảng cách.
+      - **Đỏ:** dừng lại. Quay về 3 ngày.
+
+      **Dấu hiệu mòn sớm:** tempo nhanh dần, cường độ phẳng, chơi mà nghĩ việc khác.
+
+      **Một tuần mẫu cho 60 phút nhạc:** mỗi ngày hai bài, khoảng 20 phút, ngày cuối rút thăm một bài bất kỳ.
+
+      Phần ôn tập trong Pianora cũng dùng ý tưởng giãn cách này cho kỹ năng nhỏ.
+    see: {cap: "Chỗ hay mòn: nốt trong trong mẫu đệm đều đều.", score: {rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3"}}
+    hear: {cap: "Lượt ghé thăm chậm, tay trái dẫn.", score: {tempo: 66, rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | [A4 C5 E5]:w@1,2,4", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | E3:h@4 G#3@2 | A2:w@5"}}
+    guide:
+      - {say: "Ghé thăm: một lượt chậm.", play: {tempo: 60, rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | [A4 C5 E5]:w@1,2,4", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | E3:h@4 G#3@2 | A2:w@5"}}
+      - {say: "Lập bảng xanh vàng đỏ.", do: ["Mỗi bài có màu và ngày ghé tiếp theo", "Tôi ghé bài đỏ trước", "Không ngày nào quá ba bài"]}
+    solo:
+      - {say: "Bốn tuần.", do: ["Tôi theo bảng ít nhất hai mươi ngày", "Số bài đỏ giảm", "Tôi rút thăm bốn lần và chơi được ít nhất ba"]}
+    mistakes:
+      - ["Ôn bài mình thích nhất mỗi ngày.", "Màu của bài quyết định, không phải sở thích."]
+      - ["Chơi nhanh một lượt rồi đánh dấu xanh.", "Xanh nghĩa là nghe trọn vẹn và không ngập ngừng."]
+    quiz:
+      - {q: "Bài màu đỏ nên ghé lại khi nào?", o: ["Hai tháng sau", "Năm sau", "Khoảng 3 ngày"], a: 2, why: "Cây vừa héo cần nước sớm."}
+      - {q: "Dấu hiệu mòn sớm là gì?", o: ["Cường độ phẳng dần", "Nhớ số ô", "Chơi chậm được"], a: 0, why: "Chi tiết mất trước nốt."}
+      - {q: "Bài xanh ba lần liền thì sao?", o: ["Ôn mỗi ngày", "Giãn khoảng cách", "Xóa khỏi danh mục"], a: 1, why: "Nó đã bén rễ."}
+    test: {say: "Kiểm tra chu kỳ.", do: ["Danh mục của tôi dài ít nhất 60 phút", "Ít nhất tám trên mười bài màu xanh", "Rút thăm một bài, tôi chơi được trong năm phút"], pass: 75, real: true}
+    sum: ["Mỗi cây một lịch tưới.", "Xanh, vàng, đỏ.", "Chi tiết mất trước nốt."]
+  - id: L10M2-2
+    title: ["Xây chương trình", "Programming a recital"]
+    min: 15
+    pre: [L10M2-1, PA2-3]
+    comps: [repertoire, expression]
+    learn: ["Xếp thứ tự bài theo giọng, năng lượng và hơi thở", "Thiết kế cả những khoảng lặng giữa các bài"]
+    why: "Năm bài hay đặt sai thứ tự nghe như năm bài rời. Đặt đúng, chúng trở thành một tác phẩm lớn."
+    know: "Bạn cần có danh mục sẵn sàng khoảng 60 phút."
+    recall: {q: "Bài màu đỏ nên quay lại khi nào?", o: ["Khoảng 3 ngày", "Hai tháng"], a: 0, why: "Cần nước sớm.", from: L10M2-1}
+    idea: |
+      Dựng một bữa tối năm món: súp nhẹ mở vị, món đậm ở giữa, **miếng gừng** để làm sạch lưỡi, rồi món chính. Năm món đều ngon mà toàn món chiên thì khách bỏ dở.
+    theory: |
+      **Bốn sợi dây để nối các bài:**
+
+      - **Giọng:** liền giọng, hoặc cách quãng năm, hoặc cách quãng ba cho bất ngờ
+      - **Năng lượng:** vẽ đường từ 1 tới 10 cho cả buổi
+      - **Chủ đề:** một câu chuyện, một thành phố, một vũ điệu
+      - **Cơ thể bạn:** bài nặng cách nhau ít nhất một bài nhẹ
+
+      **Mở đầu:** bài bạn chơi chắc khi tay còn lạnh. **Trước kết:** bài yên nhất. **Kết:** bài có câu cuối rõ.
+
+      **Khoảng lặng:** đứng dậy sau nhóm nào, giữ im lặng mấy giây, nói ở đâu.
+
+      **Thời lượng:** nhạc cộng khoảng 15% cho vỗ tay, nghỉ và lời nói.
+
+      **Encore:** ngắn, quen, khác tính với bài kết.
+    see: {cap: "Nối bằng giọng: La thứ kết, Đô trưởng mở.", score: {rh: "[G#4 B4 E5]:w@1,2,5 | [A4 C5 E5]:w@1,2,4 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "E3:h@4 G#3@2 | A2:w@5 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1", chords: "E | Am | C F | C"}}
+    hear: {cap: "Một chương trình thu nhỏ: ba bức tranh liền nhau.", score: {tempo: 84, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | [A4 C5 E5]:w@1,2,4 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [G4 C5 E5]:w@1,3,5 | [F4 A4 D5]:h@1,2,5 [D4 G4 B4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | E3:h@4 G#3@2 | A2:w@5 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:w@5,1"}}
+    guide:
+      - {say: "Tập chỗ chuyển giữa hai bài.", play: {tempo: 66, rh: "[G#4 B4 E5]:w@1,2,5 | [A4 C5 E5]:w@1,2,4 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "E3:h@4 G#3@2 | A2:w@5 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1"}}
+      - {say: "Hai phương án thứ tự.", do: ["Tôi vẽ đường năng lượng cho cả hai", "Tôi ghi giọng của từng bài", "Tôi nghe liền đoạn cuối bài này và đầu bài kia"]}
+    solo:
+      - {say: "Diễn thử trọn chương trình.", do: ["Tôi chơi đúng thứ tự, có cả khoảng lặng", "Tổng thời gian khớp dự tính", "Một người nghe kể lại được đường đi của buổi diễn"]}
+    mistakes:
+      - ["Xếp theo năm sáng tác cho chắc.", "Được, nhưng hãy kiểm tra đường năng lượng trước."]
+      - ["Đặt bài khó nhất ở đầu.", "Tay lạnh và hồi hộp. Mở bằng bài chắc."]
+    quiz:
+      - {q: "Bài mở đầu nên thế nào?", o: ["Khó nhất", "Chắc chắn nhất", "Dài nhất"], a: 1, why: "Để bạn và phòng làm quen nhau."}
+      - {q: "Ba bài liền cùng năng lượng 9 gây ra gì?", o: ["Người nghe mệt", "Cao trào mạnh hơn", "Không sao"], a: 0, why: "Không có thung lũng thì không thấy núi."}
+      - {q: "40 phút nhạc cần khoảng bao nhiêu phút tổng?", o: ["40", "90", "46"], a: 2, why: "Thêm khoảng 15% cho vỗ tay và nghỉ."}
+    test: {say: "Kiểm tra chương trình.", do: ["Mỗi chỗ nối có lý do", "Tôi đã diễn trọn ít nhất một lần cho người nghe", "Tôi có encore"], pass: 75, real: true}
+    sum: ["Bữa tối năm món.", "Giọng, năng lượng, chủ đề, cơ thể.", "Thiết kế cả im lặng."]
+L10M3:
+  - id: L10M3-1
+    title: ["Ngôn ngữ cá nhân", "A personal language"]
+    min: 16
+    pre: [L10M2-2, PE2-3]
+    comps: [improv, theory]
+    learn: ["Tìm những thói quen lặp lại trong nhạc của mình", "Viết có chủ ý bằng vốn từ riêng"]
+    why: "Phong cách không phải thứ bạn nghĩ ra. Nó là thứ bạn **đã làm nhiều lần** mà chưa để ý."
+    know: "Bạn cần có ít nhất ba tác phẩm hoàn thành."
+    recall: {q: "Bài mở đầu một chương trình nên thế nào?", o: ["Chắc chắn nhất", "Khó nhất"], a: 0, why: "Tay còn lạnh.", from: L10M2-2}
+    idea: |
+      Nhìn lại chữ viết tay của mình trong mười năm: nét chữ **g** luôn có cái đuôi ấy. Bạn chưa từng quyết định nó. Nhưng người quen nhìn là biết ai viết.
+    theory: |
+      **Khảo cổ chính mình:** lấy năm bản nháp hoặc bản ngẫu hứng đã thu, tìm:
+
+      - Quãng hay mở đầu câu
+      - Hợp âm bạn luôn quay về
+      - Tiết tấu quen tay
+      - Cách kết câu
+      - Điều bạn **không bao giờ** làm
+
+      **Viết bảng vốn từ** một trang: hai hợp âm, hai quãng, một tiết tấu, một kiểu đệm.
+
+      **Hai bài tập ngược nhau:**
+
+      1. Viết tám ô **chỉ** dùng vốn từ đó
+      2. Viết tám ô **cấm** dùng vốn từ đó
+
+      Bài 1 làm bạn rõ hơn. Bài 2 làm vốn từ lớn lên.
+
+      **Ảnh hưởng** là bình thường. Chép phong cách để học, ghi rõ nguồn khi mượn vật liệu thật.
+    see: {cap: "Vốn từ của bài này: Sol La Đô, quãng năm mở, kết bằng nốt dài.", score: {rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1", chords: "C | F | C | G"}}
+    hear: {cap: "Cùng vốn từ đi trọn tám ô.", score: {tempo: 84, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1"}}
+    guide:
+      - {say: "Chơi câu mẫu và gọi tên vốn từ.", play: {tempo: 76, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1"}}
+      - {say: "Khảo cổ.", do: ["Tôi nghe lại năm bản thu cũ của mình", "Tôi tìm được ba thói quen lặp lại", "Tôi viết bảng vốn từ một trang"]}
+    solo:
+      - {say: "Hai bài tám ô.", do: ["Bài 1 chỉ dùng vốn từ", "Bài 2 tránh hết vốn từ", "Người quen đoán đúng bài nào giống tôi hơn"]}
+    mistakes:
+      - ["Cố viết thật lạ để có phong cách.", "Viết thật, rồi nhìn lại xem điều gì lặp."]
+      - ["Sợ giống người khác.", "Ai cũng bắt đầu bằng cách nói lại. Chỉ cần trung thực về nguồn."]
+    quiz:
+      - {q: "Phong cách cá nhân thường lộ ra ở đâu?", o: ["Thói quen lặp lại", "Nốt khó nhất", "Tên tác phẩm"], a: 0, why: "Giống nét chữ viết tay."}
+      - {q: "Bài tập cấm dùng vốn từ quen giúp gì?", o: ["Xóa phong cách", "Không gì cả", "Mở rộng vốn từ"], a: 2, why: "Bạn buộc phải tìm lối mới."}
+      - {q: "Mượn vật liệu thật của người khác thì cần gì?", o: ["Đổi vài nốt", "Ghi nguồn và kiểm tra quyền", "Im lặng"], a: 1, why: "Trung thực và đúng luật."}
+    test: {say: "Kiểm tra vốn từ.", do: ["Bảng vốn từ có bằng chứng từ ít nhất ba bản thu", "Tôi có hai bài tám ô đã thu", "Tôi nêu được một từ mới muốn thêm vào"], pass: 75}
+    sum: ["Nét chữ của bạn đã có sẵn.", "Khảo cổ rồi mới viết.", "Dùng nó, rồi cấm nó."]
+  - id: L10M3-2
+    title: ["Tác phẩm nhiều phần", "Multi-section works"]
+    min: 17
+    pre: [L10M3-1, PE2-1]
+    comps: [theory, improv, repertoire]
+    learn: ["Nối ba phần tương phản bằng một động cơ", "Lập kế hoạch giọng và tempo cho cả bộ"]
+    why: "Một bộ ba khúc nhỏ dễ viết hơn một khúc dài, mà vẫn cho người nghe một hành trình trọn vẹn."
+    know: "Bạn cần có vốn từ riêng và biết phát triển dài."
+    recall: {q: "Muốn tìm phong cách của mình, nên làm gì?", o: ["Nghe lại bản thu cũ và tìm điều lặp lại", "Viết thật lạ"], a: 0, why: "Nét chữ đã có sẵn.", from: L10M3-1}
+    idea: |
+      Ba tấm ảnh chụp cùng một cái sân: sáng sớm, lúc mưa, lúc cả nhà về. Người xem nhận ra **cái sân** dù ánh sáng khác hẳn. Động cơ của bạn là cái sân đó.
+    theory: |
+      **Ba bức ảnh** dùng đúng một động cơ: **Sol La Đô** (lên bậc, rồi nhảy).
+
+      | Phần | Giọng | Động cơ ở đâu |
+      |---|---|---|
+      | I. Sáng | Đô trưởng | tay phải, nguyên dạng |
+      | II. Mưa | La thứ | **tay trái**, đổi quãng: Mi Sol La |
+      | III. Về | Đô trưởng | hợp âm, nhịp dài gấp đôi |
+
+      **Kế hoạch:** mỗi phần khác nhau về ít nhất **hai** trong số: giọng, kết cấu, tempo, âm vực.
+
+      **Liền hay ngắt?** *Attacca* nghĩa là chơi tiếp ngay. Ngắt thì mỗi phần phải tự kết được.
+
+      **Kiểm tra độ dài:** phần giữa thường nên ngắn nhất hoặc đậm nhất, ít khi cả hai.
+    see: {cap: "Phần II: động cơ nằm ở tay trái, tay phải là mưa.", score: {rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3", chords: "Am | F | Dm | E"}}
+    hear: {cap: "Cả bộ. Giơ tay mỗi khi nghe ra động cơ.", score: {tempo: 88, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | [A4 C5 E5]:w@1,2,4 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [G4 C5 E5]:w@1,3,5 | [F4 A4 D5]:h@1,2,5 [D4 G4 B4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | E3:h@4 G#3@2 | A2:w@5 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:w@5,1", chords: "C | F | C | G | C | Am | F | C | Am | F | Dm | E | Am | F | E | Am | C F | C | Dm Am | Dm | C F | C | Dm G | C"}}
+    guide:
+      - {say: "I. Sáng.", play: {tempo: 76, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1"}}
+      - {say: "II. Mưa, tay trái hát.", play: {tempo: 72, rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | [A4 C5 E5]:w@1,2,4", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | E3:h@4 G#3@2 | A2:w@5"}}
+      - {say: "III. Về, đầy đặn.", play: {tempo: 66, rh: "[C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [G4 C5 E5]:w@1,3,5 | [F4 A4 D5]:h@1,2,5 [D4 G4 B4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "[C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:w@5,1"}}
+    solo:
+      - {say: "Bộ ba của bạn.", do: ["Một động cơ có mặt trong cả ba phần", "Mỗi phần khác nhau ở ít nhất hai yếu tố", "Tôi có bản nhạc viết tay hoặc khắc máy"]}
+    mistakes:
+      - ["Ba phần như ba bài của ba người.", "Tìm chỗ giấu động cơ, dù chỉ ở bass."]
+      - ["Ba phần cùng tempo và âm vực.", "Đổi kết cấu trước, rồi mới đổi giọng."]
+    quiz:
+      - {q: "Trong phần Mưa, động cơ nằm ở đâu?", o: ["Tay phải", "Tay trái", "Không có"], a: 1, why: "Mưa ở trên, bài hát ở dưới."}
+      - {q: "*Attacca* nghĩa là gì?", o: ["Chơi tiếp ngay", "Chơi thật to", "Nghỉ dài"], a: 0, why: "Không ngắt giữa hai phần."}
+      - {q: "Các phần nên khác nhau ở ít nhất mấy yếu tố?", o: ["Không", "Một", "Hai"], a: 2, why: "Đủ để nghe ra cảnh mới."}
+    test: {say: "Trọn bộ ở 80 BPM.", play: {tempo: 80, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4 | G4:q@1 A4@2 C5:h@4 | E5:q@5 D5@4 C5:h@3 | A4:q@2 C5@4 D5@5 A4@2 | C5:w@4 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | [A4 C5 E5]:w@1,2,4 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [G4 C5 E5]:w@1,3,5 | [F4 A4 D5]:h@1,2,5 [D4 G4 B4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1 | C3:q@5 G3@2 C4:h@1 | A2:q@5 E3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | [C3 G3]:w@5,1 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | E3:h@4 G#3@2 | A2:w@5 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:w@5,1"}, pass: 84, real: true}
+    sum: ["Cùng một cái sân.", "Ba cảnh, một động cơ.", "Khác ít nhất hai điều."]
+  - id: L10M3-3
+    title: ["Bản phối gốc", "Original arrangements"]
+    min: 16
+    pre: [L10M3-2, L9M6-3]
+    comps: [improv, theory, repertoire]
+    learn: ["Đưa giọng nói riêng vào một giai điệu có sẵn", "Ghi công và quyền một cách rõ ràng"]
+    why: "Phối một giai điệu ai cũng biết là cách nhanh nhất để người nghe nhận ra **bạn**. Họ đã biết bài, nên họ nghe thấy cách bạn nói."
+    know: "Bạn cần phối được nhiều lượt và có vốn từ riêng."
+    recall: {q: "Ba phần của một bộ được nối bằng gì?", o: ["Một động cơ", "Cùng âm lượng"], a: 0, why: "Cái sân chung.", from: L10M3-2}
+    idea: |
+      Món thịt kho nhà nào cũng có, mà nhà nào cũng khác. Ăn một miếng là biết **tay ai nấu**. Giai điệu là thịt kho. Bản phối là bàn tay.
+    theory: |
+      **Chọn giai điệu:** dân ca hoặc nhạc đã hết bản quyền, đơn giản, nhiều khoảng trống.
+
+      **Hỏi trước khi viết:** "Mình muốn nói gì **về** bài này?" Ví dụ: "Một lời ru nhìn từ người đã lớn."
+
+      **Ba mức can thiệp:**
+
+      1. **Tô màu:** hòa âm và voicing mới
+      2. **Đổi cảnh:** nhịp, giọng thứ, kết cấu
+      3. **Viết lại:** thêm mở đầu, gian tấu, coda từ động cơ của bài
+
+      **Thử nghiệm nhận ra:** người quen bài phải gọi tên được trong tám ô, **hoặc** bạn cố tình giấu và biết vì sao.
+
+      **Ghi công rõ:** "Giai điệu: dân ca... Phối: tên bạn, năm." Nếu lấy từ một bản ký âm của người sưu tầm, ghi cả tên họ và kiểm tra quyền của **bản ký âm** đó.
+    see: {cap: "Mức 2: ngôi sao nhỏ với bass đi xuống từng bậc.", score: {rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1", lh: "C3:h@1 B2@2 | A2:h@3 G2@4 | F2:h@5 E2@3 | D2:h@4 C2@5", chords: "C G/B | F/A C/G | F C/E | Dm7 C"}}
+    hear: {cap: "Cùng một câu: mộc, rồi hòa âm mới, rồi hòa âm phụ.", score: {tempo: 88, rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1 | C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1 | C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1", lh: "[C3 G3]:h@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [C3 G3]@5,1 | [F2 C3]:h@5,1 [C3 G3]@5,1 | [G2 F3]:h@5,1 [C3 G3]@5,1 | C3:h@1 B2@2 | A2:h@3 G2@4 | F2:h@5 E2@3 | D2:h@4 C2@5 | [C3 G3]:h@5,1 [C3 Bb3]@5,1 | [F2 C3]:h@5,1 [A2 C#3 G3]@5,3,1 | [D3 A3]:h@5,1 [C3 G3]@5,1 | [D3 C4]:q@5,1 [G2 F3]@5,1 [C3 G3]:h@5,1"}}
+    guide:
+      - {say: "Bass đi xuống.", play: {tempo: 76, rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1", lh: "C3:h@1 B2@2 | A2:h@3 G2@4 | F2:h@5 E2@3 | D2:h@4 C2@5", chords: "C G/B | F/A C/G | F C/E | Dm7 C"}}
+      - {say: "Hợp âm bảy phụ.", play: {tempo: 66, rh: "C4:q@1 C4 G4@4 G4 | A4:q@5 A4 G4:h@4 | F4:q@4 F4 E4@3 E4 | D4:q@2 D4 C4:h@1", lh: "[C3 G3]:h@5,1 [C3 Bb3]@5,1 | [F2 C3]:h@5,1 [A2 C#3 G3]@5,3,1 | [D3 A3]:h@5,1 [C3 G3]@5,1 | [D3 C4]:q@5,1 [G2 F3]@5,1 [C3 G3]:h@5,1", chords: "C C7 | F A7 | Dm C | D7 G7 C"}}
+    solo:
+      - {say: "Bản phối của bạn.", do: ["Tôi viết một câu nói điều mình muốn nói về bài", "Tôi dùng cả ba mức can thiệp ở các lượt khác nhau", "Bản nhạc có ghi công đầy đủ"]}
+    mistakes:
+      - ["Chọn bài quá dày sẵn.", "Giai điệu thưa cho bạn nhiều đất hơn."]
+      - ["Cho rằng dân ca nào cũng tự do hoàn toàn.", "Giai điệu có thể tự do, bản ký âm hoặc bản phối cụ thể thì chưa chắc."]
+    quiz:
+      - {q: "Thay hòa âm mà giữ nguyên nhịp là mức nào?", o: ["Tô màu", "Viết lại", "Đổi cảnh"], a: 0, why: "Khung không đổi, chỉ đổi màu."}
+      - {q: "Ghi công một bản phối dân ca cần gì?", o: ["Chỉ tên bạn", "Không cần gì", "Nguồn giai điệu và tên người phối"], a: 2, why: "Cả hai đều có phần."}
+      - {q: "Câu hỏi đầu tiên trước khi phối?", o: ["Làm sao cho khó?", "Mình muốn nói gì về bài này?", "Bao nhiêu nốt?"], a: 1, why: "Nó quyết định mọi lựa chọn sau."}
+    test: {say: "Kiểm tra bản phối gốc.", do: ["Người nghe nhận ra bài và nhận ra nét riêng của tôi", "Có bản nhạc, bản thu và ghi công", "Tôi đã trình diễn nó ít nhất một lần"], pass: 78, real: true}
+    sum: ["Cùng món, khác bàn tay.", "Biết mình muốn nói gì.", "Ghi công cho mọi người."]
+L10M4:
+  - id: L10M4-1
+    title: ["Chương trình 20 phút", "A 20-minute routine"]
+    min: 20
+    pre: [L10M3-3, L9M2-3]
+    comps: [technique, scales]
+    learn: ["Giữ phong độ bằng hai mươi phút có cấu trúc", "Xoay nội dung để phủ hết trong bốn tuần"]
+    why: "Bạn không cần hai tiếng kỹ thuật mỗi ngày để giữ tay. Bạn cần hai mươi phút **không bỏ sót** nhóm nào."
+    know: "Bạn cần có bảng kiểm kê kỹ thuật."
+    recall: {q: "Khi phối dân ca, cần ghi công ai?", o: ["Nguồn giai điệu và người phối", "Không ai"], a: 0, why: "Cả hai đều có phần.", from: L10M3-3}
+    idea: |
+      Giữ nhà sạch: không ai tổng vệ sinh mỗi ngày. Người nhà gọn **quét mỗi ngày một ít**, xoay vòng từng phòng. Một tháng sau, phòng nào cũng đã được ghé.
+    theory: |
+      | Phút | Việc |
+      |---|---|
+      | 0–3 | Khởi động: cử chỉ lớn, chậm, *p* |
+      | 3–8 | Gam và rải: hai giọng mỗi ngày |
+      | 8–13 | Nhóm xoay vòng |
+      | 13–17 | Một đoạn khó từ tác phẩm đang giữ |
+      | 17–20 | Âm thanh: vài hợp âm, cân giọng, thật chậm |
+
+      **Nhóm xoay vòng theo thứ:** hai: quãng ba; ba: quãng tám; tư: trill; năm: hợp âm lặp và bước nhảy; sáu: đa nhịp; bảy: **nghỉ hoặc chơi cho vui**.
+
+      **12 giọng trưởng và 12 thứ** với hai giọng mỗi ngày: khoảng hai tuần một vòng.
+
+      **Giữ ở 80% tốc độ tối đa.** Mỗi tháng một lần thử 100%.
+
+      Ngày bận: chỉ phút 0–3 và 17–20.
+    see: {cap: "Năm phút thứ ba: quãng ba, rồi quãng tám.", score: {rh: "[C4 E4]:q@1,3 [D4 F4]@2,4 [E4 G4]@3,5 [D4 F4]@2,4 | [C4 E4]:h@1,3 [C4 E4]@1,3 | [C4 C5]:q@1,5 [D4 D5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [B3 B4]@1,5 [C4 C5]:h@1,5", lh: "[C3 E3]:q@5,3 [D3 F3]@4,2 [E3 G3]@3,1 [D3 F3]@4,2 | [C3 E3]:h@5,3 [C3 E3]@5,3 | [C2 C3]:q@5,1 [D2 D3]@5,1 [E2 E3]@5,1 [D2 D3]@5,1 | [C2 C3]@5,1 [B1 B2]@5,1 [C2 C3]:h@5,1"}}
+    hear: {cap: "Phần âm thanh: hợp âm thật chậm, nghe tới khi tắt.", score: {tempo: 50, rh: "[C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5", lh: "[C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1"}}
+    guide:
+      - {say: "Gam hai tay.", drill: {gen: scalePlay, params: {level: 9, hand: B, octaves: 4}, n: 2}}
+      - {say: "Rải hai tay.", drill: {gen: arpeggioPlay, params: {level: 9, hand: B}, n: 1}}
+      - {say: "Nhóm xoay vòng hôm nay: quãng tám.", play: {tempo: 80, rh: "[E4 E5]:q@1,5 [E4 E5]@1,5 [F4 F5]@1,5 [G4 G5]@1,5 | [G4 G5]@1,5 [F4 F5]@1,5 [E4 E5]@1,5 [D4 D5]@1,5 | [C4 C5]@1,5 [C4 C5]@1,5 [D4 D5]@1,5 [E4 E5]@1,5 | [D4 D5]:h@1,5 [D4 D5]@1,5", lh: "C3:h@5 G3@1 | G2:h@5 B2@3 | C3:h@5 G3@1 | G2:w@5"}}
+      - {say: "Kết bằng âm thanh.", play: {tempo: 50, rh: "[C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5", lh: "[C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1"}}
+    solo:
+      - {say: "Bốn tuần.", do: ["Tôi làm ít nhất hai mươi buổi", "Mọi nhóm đều được ghé", "Gắng sức không tăng trong bảng kiểm kê"]}
+    mistakes:
+      - ["Ngày nào cũng thử tốc độ tối đa.", "80% để giữ, 100% mỗi tháng một lần."]
+      - ["Bỏ phần âm thanh vì hết giờ.", "Đó là phần cuối cùng nên bỏ."]
+    quiz:
+      - {q: "Nên giữ kỹ thuật ở khoảng bao nhiêu tốc độ tối đa?", o: ["40%", "80%", "120%"], a: 1, why: "Đủ kích thích mà không mòn."}
+      - {q: "Ngày rất bận nên giữ phần nào?", o: ["Khởi động và âm thanh", "Chỉ quãng tám", "Không phần nào"], a: 0, why: "Sáu phút vẫn giữ được tay và tai."}
+      - {q: "Vì sao xoay vòng nhóm?", o: ["Cho đỡ chán thôi", "Vì quên", "Để phủ hết mà không quá tải"], a: 2, why: "Mỗi ngày một phòng."}
+    test: {say: "Gam bốn quãng tám, 3 lượt.", drill: {gen: scalePlay, params: {level: 9, hand: B, octaves: 4}, n: 3}, pass: 86, real: true}
+    sum: ["Mỗi ngày một phòng.", "80% để giữ, 100% để thử.", "Kết bằng việc lắng nghe."]
+  - id: L10M4-2
+    title: ["Tuổi tác và cơ thể", "Body over decades"]
+    min: 13
+    pre: [L10M4-1, L9M2-2]
+    comps: [technique]
+    learn: ["Điều chỉnh cách tập theo từng giai đoạn cuộc đời", "Trở lại sau thời gian nghỉ dài một cách an toàn"]
+    why: "Nếu bạn định chơi đàn suốt đời, bạn sẽ chơi bằng nhiều cơ thể khác nhau. Mỗi cơ thể cần một cách tập."
+    know: "Bạn cần nhận ra tín hiệu cảnh báo và có chương trình duy trì."
+    recall: {q: "Ngày bận nên giữ phần nào của chương trình 20 phút?", o: ["Khởi động và âm thanh", "Tốc độ tối đa"], a: 0, why: "Sáu phút vẫn có ích.", from: L10M4-1}
+    idea: |
+      Một con đường quen đi suốt đời: lúc trẻ chạy, sau này đi bộ, có lúc chống gậy. Người đi bộ thường **nhìn thấy nhiều thứ hơn** người chạy. Con đường vẫn là của bạn.
+    theory: |
+      **Điều thường thay đổi theo tuổi** (mỗi người rất khác nhau): cần khởi động lâu hơn, hồi phục chậm hơn, nhìn gần kém đi, nghe cao độ cao kém đi.
+
+      **Điều thường lớn lên:** âm sắc, chọn lọc, hiểu câu nhạc, kiên nhẫn.
+
+      **Điều chỉnh:**
+
+      - Buổi ngắn hơn, nhiều buổi hơn
+      - Bản nhạc in lớn, đèn tốt, kính đúng khoảng cách
+      - Chọn bài theo **âm thanh** hơn là tốc độ
+      - Bỏ nốt hoặc rải hợp âm rộng khi tay cần. Nhiều nghệ sĩ lớn vẫn làm.
+
+      **Trở lại sau thời gian nghỉ dài:** tuần đầu 10 tới 15 phút mỗi lần, tăng dần qua nhiều tuần. Trí nhớ tay về nhanh hơn sức bền, nên cảm giác "chơi được rồi" dễ đánh lừa.
+
+      Sau chấn thương, phẫu thuật hoặc khi có bệnh, **hỏi bác sĩ** trước khi trở lại. Pianora không thay lời khuyên y tế.
+    see: {cap: "Hợp âm rộng có thể rải thay vì với: hai cách viết cùng một âm.", score: {lh: "[C3 G3]:h@5,1 E4@1 | C3:q@5 G3@2 E4:h@1", chords: "C | C"}}
+    hear: {cap: "Bài ít nốt, nhiều âm thanh.", score: {tempo: 63, rh: "[C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [G4 C5 E5]:w@1,3,5 | [F4 A4 D5]:h@1,2,5 [D4 G4 B4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "[C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:w@5,1"}}
+    guide:
+      - {say: "Khởi động dài hơn bạn nghĩ mình cần.", play: {tempo: 60, rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1"}}
+      - {say: "Một bài chọn vì âm thanh.", play: {tempo: 56, rh: "[C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [E4 G4 C5]:w@1,2,5 | [F4 A4 D5]:h@1,2,5 [E4 A4 C5]@1,3,5 | [D4 F4 A4]:w@1,3,5 | [C4 E4 G4]:h@1,2,4 [C4 F4 A4]@1,3,5 | [G4 C5 E5]:w@1,3,5 | [F4 A4 D5]:h@1,2,5 [D4 G4 B4]@1,3,5 | [E4 G4 C5]:w@1,2,5", lh: "[C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [A2 E3]@5,1 | [D3 A3]:w@5,1 | [C3 G3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:w@5,1 | [D3 A3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:w@5,1"}}
+    solo:
+      - {say: "Nhìn lại góc đàn và lịch của bạn.", do: ["Ghế, đèn và khoảng cách đọc đều thoải mái", "Tôi chọn một bài vì âm thanh, không vì tốc độ", "Tôi có kế hoạch trở lại nếu phải nghỉ một tháng"]}
+    mistakes:
+      - ["So tốc độ với chính mình hai mươi năm trước.", "So âm thanh và sự rõ ràng của câu nhạc."]
+      - ["Trở lại sau ba tháng nghỉ với hai tiếng mỗi ngày.", "Sức bền về sau trí nhớ. Tăng dần qua nhiều tuần."]
+    quiz:
+      - {q: "Sau thời gian nghỉ dài, điều gì thường về chậm hơn?", o: ["Tên nốt", "Trí nhớ giai điệu", "Sức bền"], a: 2, why: "Vì vậy dễ tập quá sớm."}
+      - {q: "Hợp âm quá rộng so với tay thì làm gì?", o: ["Rải hoặc bỏ bớt nốt", "Cố với cho tới", "Bỏ tác phẩm"], a: 0, why: "Đó là giải pháp âm nhạc bình thường."}
+      - {q: "Muốn tập lại sau phẫu thuật tay, trước hết nên làm gì?", o: ["Thử ngay", "Hỏi bác sĩ", "Xem video"], a: 1, why: "Chỉ người khám trực tiếp mới biết tình trạng của bạn."}
+    test: {say: "Kiểm tra điều chỉnh.", do: ["Tôi đã điều chỉnh một điều trong góc đàn vì cơ thể", "Lịch tập có nghỉ và khởi động đủ", "Tôi có ít nhất một bài đẹp mà không cần tốc độ"], pass: 75}
+    sum: ["Cùng con đường, khác bước chân.", "Sức bền về sau trí nhớ.", "Chọn âm thanh hơn tốc độ."]
+L10M5:
+  - id: L10M5-1
+    title: ["Bản thu giới thiệu", "Demo recordings"]
+    min: 15
+    pre: [L10M4-2, L8M8-3]
+    comps: [repertoire, expression]
+    learn: ["Chọn và thu ba bài trong mười phút", "Biên tập trung thực"]
+    why: "Người tổ chức, bạn cùng chơi hay học trò tương lai sẽ nghe bạn lần đầu qua một đường link. Hãy để nó nói đúng về bạn."
+    know: "Bạn cần thu được bản rõ và biết nghe phê bình."
+    recall: {q: "Sau thời gian nghỉ dài, điều gì về chậm hơn?", o: ["Sức bền", "Trí nhớ giai điệu"], a: 0, why: "Nên tăng dần.", from: L10M4-2}
+    idea: |
+      Ảnh thẻ bị chỉnh tới mức người gác cổng **không nhận ra bạn** thì ảnh đẹp cũng vô ích. Bản thu giới thiệu nên là một ngày tốt của bạn, không phải một người khác.
+    theory: |
+      **Chọn ba bài, tổng khoảng mười phút:**
+
+      1. Bài mạnh nhất của bạn, **đặt đầu tiên**. Nhiều người chỉ nghe ba mươi giây.
+      2. Bài tương phản
+      3. Bài chỉ bạn có: sáng tác hoặc bản phối
+
+      **Ngày thu:** lên dây đàn trước, thu ba lượt trọn vẹn mỗi bài, nghỉ giữa các bài. Lượt hai thường tốt nhất.
+
+      **Biên tập trung thực:** cắt đầu cuối, chỉnh âm lượng chung: bình thường. Ghép nhiều lượt: **nói rõ nếu được hỏi**. Nhiều cuộc thi và trường yêu cầu một lượt liền không cắt.
+
+      **Gửi kèm:** tên bài, tác giả, ngày thu, hai câu về bạn, cách liên hệ.
+
+      **Trước khi đăng công khai**, kiểm tra quyền của tác phẩm. Bản thu trong Pianora chỉ nằm trên máy bạn cho tới khi **bạn** tự xuất ra.
+    see: {cap: "Ba mươi giây đầu: câu mở phải nói được bạn là ai.", score: {rh: "G4:q@1 A4@2 C5:h@4 | D5:q@5 C5@4 A4:h@2 | G4:q@1 A4@2 E5:h@5 | D5:w@4", lh: "C3:q@5 G3@2 C4:h@1 | F2:q@5 C3@2 A3:h@1 | C3:q@5 G3@2 C4:h@1 | G2:q@5 D3@2 B3:h@1"}}
+    hear: {cap: "Nghe như người lạ: bạn có muốn nghe tiếp không?", score: {key: Am, time: "6/8", tempo: 80, rh: "E5:q.@5 D5:q@4 C5:e@3 | B4:q.@2 A4:q.@1 | C5:q.@3 B4:q@2 A4:e@1 | G#4:h.@2 | E5:q.@4 F5:q@5 E5:e@4 | D5:q.@3 A4:q.@1 | C5:q@4 A4:e@2 B4:q@3 G#4:e@1 | A4:h.@2", lh: "A2:e@5 E3@2 C4@1 E3@2 C4@1 E3@2 | A2:e@5 E3@2 C4@1 E3@2 C4@1 E3@2 | F2:e@5 C3@2 A3@1 C3@2 A3@1 C3@2 | E2:e@5 B2@2 G#3@1 B2@2 G#3@1 B2@2 | A2:e@5 E3@2 C4@1 E3@2 C4@1 E3@2 | D3:e@5 A3@2 F4@1 A3@2 F4@1 A3@2 | E2:e@5 A2@2 E3@1 E2@5 B2@2 D3@1 | A2:e@5 E3@2 C4@1 A2:q.@5"}}
+    guide:
+      - {say: "Thu một lượt liền, không dừng.", play: {key: Am, time: "6/8", tempo: 74, rh: "E5:q.@5 D5:q@4 C5:e@3 | B4:q.@2 A4:q.@1 | C5:q.@3 B4:q@2 A4:e@1 | G#4:h.@2 | E5:q.@4 F5:q@5 E5:e@4 | D5:q.@3 A4:q.@1 | C5:q@4 A4:e@2 B4:q@3 G#4:e@1 | A4:h.@2", lh: "A2:e@5 E3@2 C4@1 E3@2 C4@1 E3@2 | A2:e@5 E3@2 C4@1 E3@2 C4@1 E3@2 | F2:e@5 C3@2 A3@1 C3@2 A3@1 C3@2 | E2:e@5 B2@2 G#3@1 B2@2 G#3@1 B2@2 | A2:e@5 E3@2 C4@1 E3@2 C4@1 E3@2 | D3:e@5 A3@2 F4@1 A3@2 F4@1 A3@2 | E2:e@5 A2@2 E3@1 E2@5 B2@2 D3@1 | A2:e@5 E3@2 C4@1 A2:q.@5"}}
+      - {say: "Chọn lượt.", do: ["Tôi thu ba lượt trọn vẹn", "Tôi đợi một ngày rồi mới chọn", "Tôi chọn lượt có sức sống, không chỉ lượt ít lỗi"]}
+    solo:
+      - {say: "Bộ giới thiệu hoàn chỉnh.", do: ["Ba bài, khoảng mười phút", "Mỗi bài có thông tin đầy đủ", "Một người chưa từng nghe tôi chơi đã góp ý"]}
+    mistakes:
+      - ["Mở đầu bằng hai mươi giây im lặng và chỉnh ghế.", "Cắt gọn. Âm nhạc bắt đầu sau một hai giây."]
+      - ["Thu lượt thứ bốn mươi lúc nửa đêm.", "Dừng sau vài lượt. Hẹn ngày khác."]
+    quiz:
+      - {q: "Bài mạnh nhất nên đặt ở đâu?", o: ["Cuối cùng", "Đầu tiên", "Giữa"], a: 1, why: "Nhiều người chỉ nghe đoạn đầu."}
+      - {q: "Cuộc thi yêu cầu một lượt liền, bạn có bản ghép. Nên làm gì?", o: ["Thu lại một lượt liền", "Gửi và im lặng", "Gửi và mong họ không biết"], a: 0, why: "Trung thực bảo vệ tên bạn."}
+      - {q: "Nên chọn lượt nào?", o: ["Luôn là lượt cuối", "Lượt nhanh nhất", "Lượt có sức sống"], a: 2, why: "Người nghe nhớ âm nhạc, ít khi nhớ một nốt lỡ."}
+    test: {say: "Kiểm tra bộ giới thiệu.", do: ["Người lạ nghe hết bài đầu", "Thông tin chính xác và đầy đủ", "Trên sân khấu tôi chơi được đúng như bản thu"], pass: 78, real: true}
+    sum: ["Ảnh thẻ phải nhận ra người.", "Mạnh nhất đặt đầu.", "Một ngày tốt, thật."]
+  - id: L10M5-2
+    title: ["Kể câu chuyện của chương trình", "Telling a story"]
+    min: 14
+    pre: [L10M5-1, L10M2-2]
+    comps: [expression, repertoire]
+    learn: ["Nói chín mươi giây làm người nghe lắng tai hơn", "Để âm nhạc tự nói khi cần"]
+    why: "Nhiều người ngồi trong phòng chưa từng nghe recital. Một câu nói đúng lúc mở cửa cho họ bước vào."
+    know: "Bạn cần có chương trình đã xếp thứ tự."
+    recall: {q: "Bản thu giới thiệu nên mở bằng bài nào?", o: ["Bài mạnh nhất", "Bài dài nhất"], a: 0, why: "Ba mươi giây đầu quyết định.", from: L10M5-1}
+    idea: |
+      Người dẫn đường giỏi trong bảo tàng không đọc bảng thông tin. Họ nói: "**Nhìn bàn tay người phụ nữ này.** Tay kia đang giấu gì?" Rồi họ **im lặng** để bạn nhìn.
+    theory: |
+      **Chín mươi giây gồm:**
+
+      1. **Một hình ảnh hoặc sự việc thật** (30 giây)
+      2. **Một điều để nghe:** "Hãy để ý tay trái ở giữa bài" và chơi thử hai ô (30 giây)
+      3. **Vì sao bài này ở đây** trong buổi tối (20 giây)
+      4. **Im lặng**, rồi chơi
+
+      **Nói cho tai, không cho mắt:** câu ngắn, không thuật ngữ, nhìn vào một người cụ thể.
+
+      **Đừng kể:** mình tập khổ thế nào, chỗ nào sẽ sai, và mọi thứ có trong tờ chương trình.
+
+      **Không phải bài nào cũng cần lời.** Hai hoặc ba lần nói cho một buổi 45 phút là đủ.
+
+      Chỉ kể điều đã kiểm chứng. Nếu là giai thoại, nói rõ: "Người ta kể rằng...".
+    see: {cap: "Điều để nghe: tay trái giấu động cơ trong phần Mưa.", score: {rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3"}}
+    hear: {cap: "Nghe tay trái một mình, rồi cả hai tay.", score: {tempo: 76, rh: "r:w | r:w | r:w | r:w | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3"}}
+    guide:
+      - {say: "Chơi minh họa tay trái.", play: {tempo: 76, lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3"}}
+      - {say: "Rồi cả đoạn.", play: {tempo: 76, rh: "A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | A4:e@1 D5@3 F5@5 D5@3 A4:e@1 D5@3 F5@5 D5@3 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | A4:e@1 C5@2 E5@4 C5@2 A4:e@1 C5@2 E5@4 C5@2 | A4:e@1 C5@2 F5@5 C5@2 A4:e@1 C5@2 F5@5 C5@2 | G#4:e@1 B4@2 E5@5 B4@2 G#4:e@1 B4@2 E5@5 B4@2 | [A4 C5 E5]:w@1,2,4", lh: "E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | D3:q@5 F3@3 A3:h@1 | B3:q@1 A3@2 G#3:h@3 | E3:q@4 G3@2 A3:h@1 | A3:q@1 G3@2 F3:h@3 | E3:h@4 G#3@2 | A2:w@5"}}
+      - {say: "Nói và thu âm.", do: ["Tôi nói dưới 90 giây", "Có đúng một điều để nghe", "Tôi để im lặng trước khi chơi"]}
+    solo:
+      - {say: "Buổi diễn có lời dẫn.", do: ["Tôi nói hai hoặc ba lần trong cả buổi", "Sau buổi, một người nhắc lại điều tôi bảo họ nghe", "Mọi sự kiện tôi kể đều có nguồn"]}
+    mistakes:
+      - ["Xin lỗi trước khi chơi.", "Người nghe chưa thấy gì sai. Đừng chỉ cho họ."]
+      - ["Giải thích hết cảm xúc của bài.", "Chỉ một chỗ để nghe, phần còn lại thuộc về họ."]
+    quiz:
+      - {q: "Lời dẫn nên cho người nghe điều gì?", o: ["Tiểu sử đầy đủ", "Danh sách giải thưởng", "Một điều để nghe"], a: 2, why: "Nó làm họ lắng tai."}
+      - {q: "Một giai thoại chưa chắc đúng nên kể thế nào?", o: ["Nói rõ đó là lời kể", "Kể như sự thật", "Thêm chi tiết cho hay"], a: 0, why: "Trung thực mà vẫn hấp dẫn."}
+      - {q: "Ngay sau lời dẫn nên có gì?", o: ["Tiếng cười", "Khoảng lặng", "Lời xin lỗi"], a: 1, why: "Để tai chuyển từ lời sang nhạc."}
+    test: {say: "Kiểm tra lời dẫn.", do: ["Ba lời dẫn, mỗi lời dưới 90 giây, không giấy", "Người nghe nhớ điều tôi chỉ", "Tôi đã dùng chúng trước khán giả thật"], pass: 75, real: true}
+    sum: ["Chỉ vào một bàn tay.", "Một điều để nghe.", "Rồi im lặng."]
+  - id: L10M5-3
+    title: ["Phát triển lâu dài", "Lifelong growth"]
+    min: 14
+    pre: [L10M5-2]
+    comps: [repertoire, memory, expression]
+    learn: ["Xây vòng tròn người giúp mình tiến bộ", "Viết lý do chơi đàn của riêng mình"]
+    why: "Đây là bài cuối trong lộ trình, và là bài duy nhất không có lúc hoàn thành."
+    know: "Bạn cần đã đi qua phần lớn Level 10."
+    recall: {q: "Lời dẫn tốt cho người nghe điều gì?", o: ["Một điều để nghe", "Cả tiểu sử"], a: 0, why: "Rồi để âm nhạc nói.", from: L10M5-2}
+    idea: |
+      Ngọn lửa trại không cháy mãi nhờ khúc củi đầu tiên. Nó cháy nhờ **có người thêm củi**, và nhờ người ta ngồi quanh nó. Đàn một mình mãi thì lửa nhỏ dần.
+    theory: |
+      **Bốn người quanh đống lửa:**
+
+      - Một người **đi trước** để hỏi: giáo viên, người thầy
+      - Một người **đi cùng** để chơi chung
+      - Một người **đi sau** để bạn dạy. Giải thích được là hiểu thật.
+      - Một người **chỉ nghe**, và thích nghe bạn
+
+      **Khi chững lại** (sẽ có): đổi thể loại, đổi vai, đổi cây đàn, hoặc nghỉ hẳn một tuần không áy náy.
+
+      **Lá thư lý do:** nửa trang, trả lời "Vì sao tôi chơi đàn?". Đọc lại mỗi năm. Câu trả lời được phép thay đổi.
+
+      Hoàn thành Level 10 **không phải bằng cấp** và không có nghĩa là nghệ sĩ chuyên nghiệp. Nó có nghĩa là bạn biết cách tự đi tiếp.
+
+      Bây giờ, mở lại Level 0 và chơi bài đầu tiên. Nghe xem bạn đã đi bao xa.
+    see: {cap: "Ba bậc thềm: giai điệu đầu tiên trong Pianora. Lần này, hãy làm nó đẹp.", score: {rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}}
+    hear: {cap: "Cùng giai điệu đó, với hòa âm của bạn hôm nay.", score: {tempo: 66, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1", lh: "[A2 E3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:h@5,1 [A2 E3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:h@5,1 [C3 G3]@5,1", chords: "Am F | C Am | F G | C"}}
+    guide:
+      - {say: "Ba nốt đầu tiên, chơi như một nghệ sĩ.", play: {tempo: 60, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1"}}
+      - {say: "Với hòa âm mới.", play: {tempo: 60, rh: "E4:q@3 D4@2 C4:h@1 | E4:q@3 D4@2 C4:h@1 | C4:q@1 C4 D4@2 D4 | E4:q@3 D4@2 C4:h@1", lh: "[A2 E3]:h@5,1 [F2 C3]@5,1 | [C3 G3]:h@5,1 [A2 E3]@5,1 | [F2 C3]:h@5,1 [G2 D3]@5,1 | [C3 G3]:h@5,1 [C3 G3]@5,1"}}
+    solo:
+      - {say: "Thêm củi.", do: ["Tôi kể được tên bốn người quanh đống lửa, hoặc biết sẽ tìm ai", "Tôi viết lá thư lý do", "Tôi dạy một người bài đầu tiên của họ"]}
+    mistakes:
+      - ["Đợi có hứng mới chơi.", "Ngồi xuống trước, hứng thường đến sau vài phút."]
+      - ["Nghĩ rằng mình đã học xong.", "Chọn một điều bạn chưa biết gì và bắt đầu lại từ số không."]
+    quiz:
+      - {q: "Dạy một người mới giúp bạn điều gì?", o: ["Mất thời gian", "Hiểu sâu điều mình biết", "Chơi nhanh hơn ngay"], a: 1, why: "Giải thích được là hiểu thật."}
+      - {q: "Hoàn thành Level 10 nghĩa là gì?", o: ["Biết cách tự đi tiếp", "Có bằng cấp chính thức", "Không cần học nữa"], a: 0, why: "Lộ trình kết thúc, con đường thì không."}
+      - {q: "Khi chững lại, nên thử gì?", o: ["Tập gấp đôi mãi", "Bỏ đàn", "Đổi thể loại, đổi vai hoặc nghỉ ngắn"], a: 2, why: "Lửa cần củi mới và không khí."}
+    test: {say: "Kiểm tra cuối cùng.", do: ["Tôi có kế hoạch cho 12 tháng tới", "Tôi có ít nhất một người cùng chơi hoặc cùng nghe", "Tôi viết được vì sao mình chơi đàn"], pass: 70}
+    sum: ["Lửa cần củi và người ngồi quanh.", "Dạy một người, hiểu hai lần.", "Chơi tiếp."]

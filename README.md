@@ -2,7 +2,7 @@
 
 Ứng dụng học piano cá nhân, từ nốt đầu tiên đến trình độ cao. Tiếng Việt là ngôn ngữ chính, giao diện chuyển được sang tiếng Anh. Mọi dữ liệu nằm trên máy của bạn, không cần tài khoản và không cần API trả phí.
 
-**Tình trạng nội dung:** Level 0 đến 9 có đủ 307 bài học. Level 10 có mục tiêu, học phần, bài kỹ thuật, luyện tai và bài kiểm tra, nhưng **chưa có bài học chi tiết** (13 bài trong kế hoạch). Xem [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md) và [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md).
+**Tình trạng nội dung:** Mọi level từ 0 đến 10 và tám hướng đều đã có bài học, tổng cộng 320 bài và 31 tác phẩm ngắn. Nội dung **chưa được giáo viên piano duyệt**. Xem [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md) và [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md).
 
 ## Cài trên macOS
 
