@@ -23,7 +23,7 @@ export class BackupPiano {
     if (this.unlocked || navigator.userActivation?.isActive === false) return
     this.unlocked = true
     const quiet = this.tone(0, 0.05)
-    for (const s of this.slots) if (s.free) { s.src = s.el.src = quiet; s.el.play().catch(() => { this.unlocked = false }) }
+    for (const s of this.slots) if (s.free) { s.src = s.el.src = quiet; s.el.play().catch((e: Error) => { if (e.name === 'NotAllowedError') this.unlocked = false }) }
   }
   private begin(src: string, volume: number, rate: number): Sounding {
     this.unlock()

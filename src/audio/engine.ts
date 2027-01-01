@@ -14,6 +14,8 @@ export type LoadState = 'idle' | 'loading' | 'ready' | 'error'
 export type Route = 'web' | 'backup'
 const ROUTE = 'pianora-sound-route'
 const saved = (): Route => { try { return localStorage.getItem(ROUTE) === 'backup' ? 'backup' : 'web' } catch { return 'web' } }
+/** Safari on Mac and every browser on iPhone: a context can keep saying "running" and stay silent after a pause. */
+const WEBKIT = typeof navigator !== 'undefined' && /AppleWebKit/.test(navigator.userAgent) && !/Chrom(e|ium)\//.test(navigator.userAgent)
 interface Voice { gain: GainNode; src: AudioScheduledSourceNode; at: number }
 
 class PianoEngine {
@@ -32,6 +34,17 @@ class PianoEngine {
   private waiting = new Map<number, { vel: number; at: number; up?: boolean }>()
   private watching = false
   private troubles = 0
+  /** Added to the context's own clock, so that `now` never jumps back when a context is replaced. */
+  private base = 0
+  private altBase = 0
+  private stale = false
+  /** `now` at which the last planned sound ends. */
+  private quietAt = 0
+  /** Set while the microphone is attached to the current context. */
+  pinned = false
+  /** What happened to the sound lately, shown in the sound check. Never leaves this device. */
+  readonly trail: string[] = []
+  private note(x: string) { this.trail.push(`${new Date().toTimeString().slice(0, 8)} ${x}`); if (this.trail.length > 12) this.trail.shift() }
   /** 'backup' plays through audio elements. Chosen by the learner, or after Web Audio failed twice. */
   route: Route = saved()
   private backup = new BackupPiano()
@@ -46,9 +59,9 @@ class PianoEngine {
   /** Sound has been allowed and can start without another click. */
   get live() { return !!this.ctx && !this.silent }
   setRoute(r: Route, remember = true) {
-    this.stopAll(); this.route = r; this.troubles = 0
+    this.stopAll(); const n = this.now; this.route = r; this.troubles = 0; this.note(`route ${r}`)
     if (remember) try { localStorage.setItem(ROUTE, r) } catch { /* private mode */ }
-    if (r === 'backup') this.backup.unlock(); else this.build()
+    if (r === 'backup') { this.altBase = n - performance.now() / 1000; this.backup.unlock() } else { this.build(); this.base = n }
     this.emit()
   }
   /** Web Audio gave no sound: first try a fresh context, then fall back for this visit. */
@@ -60,6 +73,8 @@ class PianoEngine {
 
   private build() {
     const old = this.ctx, ctx = new AudioContext({ latencyHint: 'interactive' })
+    if (this.route === 'web') this.base = this.now
+    this.stale = false; this.note('new context')
     this.ctx = ctx
     const comp = ctx.createDynamicsCompressor()
     comp.threshold.value = -14; comp.ratio.value = 4
@@ -67,7 +82,7 @@ class PianoEngine {
     this.click = ctx.createGain(); this.click.gain.value = 0.6
     this.master.connect(comp); comp.connect(ctx.destination); this.click.connect(ctx.destination)
     this.held.clear(); this.sustained.clear(); this.scheduled.clear(); this.recordTap = null
-    ctx.onstatechange = () => { if (this.ctx === ctx) this.emit() }
+    ctx.onstatechange = () => { if (this.ctx === ctx) { this.note(ctx.state); this.emit() } }
     if (old && old.state !== 'closed') void old.close().catch(() => {})
   }
   /**
@@ -75,7 +90,7 @@ class PianoEngine {
    * speakers, so every key press, click and return to the page comes through here, not only the first one.
    */
   async start(): Promise<AudioContext> {
-    if (!this.ctx || (this.ctx.state as string) === 'closed') this.build()
+    if (!this.ctx || (this.ctx.state as string) === 'closed' || this.tired) this.build()
     const ctx = this.ctx!
     if (this.route === 'backup') this.backup.unlock()
     if (this.state === 'idle' || this.state === 'error') void this.load()
@@ -85,8 +100,13 @@ class PianoEngine {
     }
     return this.ctx!
   }
+  /** Away from the page, or quiet for long, on WebKit: use a new context for the next sound instead of trusting the old one. */
+  private get tired() {
+    return WEBKIT && this.route === 'web' && !!this.ctx && !this.pinned && !this.recordTap && !this.held.size && (this.stale || this.now > this.quietAt + 45)
+  }
+  away = (why: string) => { if (this.ctx) { this.stale = true; this.note(why) } }
   /** Wake existing audio from any gesture. Does nothing before sound was first used. */
-  wake = () => { if (this.silent) void this.start(); else if (this.route === 'backup') this.backup.unlock() }
+  wake = () => { if (this.silent || this.tired) void this.start(); else if (this.route === 'backup') this.backup.unlock() }
   /** Some systems report "running" while the clock stands still, for example after the output device vanished. */
   private watchClock() {
     const ctx = this.ctx!, t = ctx.currentTime
@@ -98,7 +118,7 @@ class PianoEngine {
       if (ctx.currentTime === t) this.trouble(); else this.troubles = 0
     }, 1200)
   }
-  get now() { return this.route === 'backup' ? performance.now() / 1000 : this.ctx?.currentTime ?? 0 }
+  get now() { return this.route === 'backup' ? performance.now() / 1000 + this.altBase : this.ctx ? this.ctx.currentTime + this.base : 0 }
   get outputLatency() { return this.route === 'web' && this.ctx ? (this.ctx.outputLatency || this.ctx.baseLatency || 0) : 0 }
   setVolume(v: number) { this.volume = v; if (this.ctx) this.master.gain.setTargetAtTime(v, this.ctx.currentTime, 0.02) }
 
@@ -149,7 +169,7 @@ class PianoEngine {
       return
     }
     const first = !this.ctx
-    if (first || this.silent) {
+    if (first || this.silent || this.tired) {
       const woke = this.start() // creates the context at once, so the very first key already sounds
       if (!first) { // paused: play the key as soon as sound is back, but drop keys that are long gone
         this.waiting.set(midi, { vel, at: Date.now() })
@@ -166,8 +186,8 @@ class PianoEngine {
     }
     this.watchClock()
     this.sustained.delete(midi)
-    this.held.get(midi)?.forEach((v) => this.release(v, this.now))
-    this.held.set(midi, [this.voice(midi, vel, this.now)])
+    this.held.get(midi)?.forEach((v) => this.release(v, this.ctx!.currentTime))
+    this.held.set(midi, [this.voice(midi, vel, this.ctx!.currentTime)]); this.quietAt = Math.max(this.quietAt, this.now)
   }
   noteOff(midi: number) {
     if (!this.ctx) return
@@ -188,12 +208,13 @@ class PianoEngine {
   /** Scheduled playback, e.g. demonstrations. */
   play(midi: number, when: number, dur: number, vel = 72) {
     if (this.route === 'backup') return this.later(when, () => { const s = this.backup.note(midi, vel, this.volume); this.later(when + dur, () => { s.stop(); return null }, s); return null })
-    const v = this.voice(midi, vel, Math.max(when, this.now))
-    this.release(v, when + dur); this.scheduled.add(v)
+    const at = when - this.base, v = this.voice(midi, vel, Math.max(at, this.ctx!.currentTime)); this.quietAt = Math.max(this.quietAt, when + dur)
+    this.release(v, at + dur); this.scheduled.add(v)
     v.src.onended = () => this.scheduled.delete(v)
   }
   tick(when: number, accent: 0 | 1 | 2) {
     if (this.route === 'backup') return this.later(when, () => { this.backup.tick(accent); return null })
+    this.quietAt = Math.max(this.quietAt, when); when -= this.base
     const ctx = this.ctx!, o = ctx.createOscillator(), g = ctx.createGain()
     o.frequency.value = accent === 2 ? 1760 : accent === 1 ? 1175 : 880
     g.gain.setValueAtTime(accent === 0 ? 0.18 : 0.5, when); g.gain.exponentialRampToValueAtTime(0.001, when + 0.05)
@@ -203,11 +224,12 @@ class PianoEngine {
     this.timers.forEach((s, id) => { clearTimeout(id); s?.stop() }); this.timers.clear(); this.alt.forEach((s) => s.stop()); this.alt.clear()
     if (!this.ctx) return
     for (const v of this.scheduled) { v.gain.gain.cancelScheduledValues(0); v.gain.gain.setTargetAtTime(0, this.ctx.currentTime, 0.03); try { v.src.stop(this.ctx!.currentTime + 0.2) } catch { /* not started */ } }
+    this.quietAt = Math.min(this.quietAt, this.now)
     this.scheduled.clear(); [...this.held.keys()].forEach((m) => { this.sustained.delete(m); this.held.get(m)?.forEach((v) => this.release(v, this.ctx!.currentTime)); this.held.delete(m) })
   }
   /** Plays a cue and resolves with its length in seconds. */
   async cue(c: Cue[]): Promise<number> {
-    await this.start(); this.stopAll()
+    this.stopAll(); await this.start()
     const t0 = this.now + 0.08
     for (const x of c) for (const m of x.midis) this.play(m, t0 + x.at, x.dur, x.vel ?? 78)
     return Math.max(0, ...c.map((x) => x.at + x.dur)) + 0.3
@@ -218,5 +240,7 @@ class PianoEngine {
 export const engine = new PianoEngine()
 if (typeof document !== 'undefined') {
   for (const e of ['pointerdown', 'pointerup', 'click', 'keydown'] as const) addEventListener(e, engine.wake, { passive: true, capture: true })
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) engine.wake() })
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { engine.away('back to tab'); engine.wake() } })
+  addEventListener('pageshow', (e) => { if (e.persisted) engine.away('back to page') })
+  addEventListener('blur', () => engine.away('left window')) // Safari on Mac goes silent after a visit to another app
 }
