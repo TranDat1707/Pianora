@@ -207,3 +207,89 @@
     rh: "C4:e@1 D4@2 E4@3 F4@4 G4:q@5 C4@1 | B4:e@4 C5@5 B4@4 A4@3 G4:q@2 E4@1 | G4:e@1 A4@2 B4@3 C5@4 D5:q@5 G4@1 | F#4:e@3 G4@4 F#4@3 E4@2 D4:h@1 | A4:e@3 G4@2 F4@1 A4@3 G4@4 F4@3 E4@2 G4@4 | F4:e@4 E4@3 D4@2 F4@4 E4@3 D4@2 C4@1 E4@3 | F4:e@4 G4@5 F4@4 E4@3 D4:q@2 B3@1 | C4:w@1"
     lh: "r:w | C3:e@5 D3@4 E3@3 F3@2 G3:q@1 C3@5 | B2:q@5 D3@3 G2@5 B2@3 | D3:e@5 E3@4 F#3@3 G3@2 A3:q@1 D3@5 | F2:e@5 G2@4 A2@3 F2@5 C3:q@1 C3 | D3:e@3 E3@2 F3@1 D3@3 A2:h@5 | D3:q@2 B2@4 G2@5 G3@1 | C3:w@5"
     chords: "C | C | G | D | F C | Dm Am | Dm G | C"
+- id: home-minuet
+  title: Minuet sân nhà
+  composer: Pianora
+  genre: Cổ điển
+  period: Phỏng Baroque
+  difficulty: 3
+  need: {coordination: 26, reading: 26, rhythm: 25, expression: 22}
+  techniques: [Nhịp 3/4, Legato và staccato, Nốt trầm ngân dài]
+  goals: [Cảm giác nhảy múa trong nhịp 3/4, Nhận ra câu hỏi và câu đáp]
+  why: Bài ngắn, hai câu cân đối và chỉ có sáu ô khác nhau.
+  strategy: ["Học ô 1 đến 4, rồi chỉ học thêm ô 7 và 8.", "Tách nhẹ hai nốt Đô lặp lại.", "Thả trọng lượng ở phách 1, nhẹ ở phách 2 và 3."]
+  hard: Ô 7, tay trái đổi nốt ở phách 2.
+  sections: [{name: Câu hỏi, from: 1, to: 4}, {name: Câu đáp, from: 5, to: 8}]
+  tempos: [63, 76, 92, 108]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score:
+    time: "3/4"
+    tempo: 104
+    rh: "E4:q@3 C4:e@1 D4@2 E4@3 F4@4 | G4:q@5 C4@1' C4@1' | F4:q@4 D4:e@2 E4@3 F4@4 D4@2 | E4:h.@3 | E4:q@3 C4:e@1 D4@2 E4@3 F4@4 | G4:q@5 C4@1' C4@1' | F4:q@4 E4@3 D4@2 | C4:h.@1"
+    lh: "C3:h.@5 | E3:h.@3 | G3:h.@1 | C3:h.@5 | C3:h.@5 | E3:h.@3 | F3:q@2 G3:h@1 | C3:h.@5"
+- id: petzold-minuet
+  title: Minuet Sol trưởng (phần A)
+  composer: Christian Petzold
+  genre: Cổ điển
+  period: Baroque
+  difficulty: 3.5
+  need: {coordination: 32, reading: 32, scales: 28, expression: 26}
+  techniques: [Năm ngón chạy liền, Dời tay, Ngón 2 vắt qua ngón cái]
+  goals: [Chơi trọn 16 ô đầu của một tác phẩm Baroque, Phân biệt nửa kết và kết trọn]
+  why: Tác phẩm có trong sổ nhạc Anna Magdalena Bach, được người học piano khắp nơi yêu thích.
+  strategy: ["Câu sau lặp lại sáu ô đầu, nên học ô 1 đến 8 rồi thêm ô 15 và 16.", "Tập riêng tay phải ở ô 3, 4 khi tay dời lên.", "Tách nhẹ các nốt Sol lặp lại."]
+  hard: Ô 7 và ô 15, ngón 2 vắt xuống Fa thăng.
+  sections: [{name: Câu hỏi, from: 1, to: 8}, {name: Câu đáp, from: 9, to: 16}]
+  tempos: [60, 76, 92, 112]
+  source: BWV Anh. 114, sổ nhạc Anna Magdalena Bach 1725. Bản giản lược tay trái của Pianora, chưa đối chiếu với ấn bản.
+  license: Nguyên tác phạm vi công cộng, bản soạn CC BY 4.0
+  score:
+    key: G
+    time: "3/4"
+    tempo: 108
+    rh: "D5:q@5 G4:e@1 A4@2 B4@3 C5@4 | D5:q@5 G4@1' G4@1' | E5:q@3 C5:e@1 D5@2 E5@3 F#5@4 | G5:q@5 G4@1' G4@1' | C5:q@4 D5:e@5 C5@4 B4@3 A4@2 | B4:q@3 C5:e@4 B4@3 A4@2 G4@1 | F#4:q@2 G4:e@1 A4@2 B4@3 G4@1 | A4:h.@2 | D5:q@5 G4:e@1 A4@2 B4@3 C5@4 | D5:q@5 G4@1' G4@1' | E5:q@3 C5:e@1 D5@2 E5@3 F#5@4 | G5:q@5 G4@1' G4@1' | C5:q@4 D5:e@5 C5@4 B4@3 A4@2 | B4:q@3 C5:e@4 B4@3 A4@2 G4@1 | A4:q@2 B4:e@3 A4@2 G4@1 F#4@2 | G4:h.@1"
+    lh: "[G3 B3]:h.@3,1 | B3:h.@1 | C4:h.@1 | B3:h.@1 | A3:h.@2 | G3:h.@3 | D4:q@1 B3@2 G3@4 | D3:h.@5 | [G3 B3]:h.@3,1 | B3:h.@1 | C4:h.@1 | B3:h.@1 | A3:h.@2 | G3:h.@3 | C4:q@1 D4@1 D3@5 | G3:h.@1"
+- id: river-moon
+  title: Trăng cuối sông
+  composer: Pianora
+  genre: Ballad
+  period: Đương đại
+  difficulty: 3.2
+  need: {arpeggios: 26, coordination: 28, expression: 26, reading: 26}
+  techniques: [Đệm rải 1-5-8, Pedal theo hợp âm, Âm dẫn trong La thứ]
+  goals: [Giữ giai điệu ngân trên nền rải, Kết câu bằng hợp âm E về Am]
+  why: Ít nốt nhưng cần tiếng đàn đẹp, hợp để luyện cân bằng hai tay.
+  strategy: ["Tập tay trái tới khi không cần nhìn.", "Hát giai điệu khi tay trái chơi.", "Thêm pedal sau cùng."]
+  hard: Ô 7, Sol thăng ở cả hòa âm lẫn giai điệu.
+  sections: [{name: Câu 1, from: 1, to: 4}, {name: Câu 2, from: 5, to: 8}]
+  tempos: [50, 58, 66, 76]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score:
+    key: Am
+    tempo: 76
+    rh: "E5:h.@5 D5:q@4 | C5:h@3 A4@1 | G4:h@1 C5:q@3 E5@5 | D5:w@4 | E5:h.@5 D5:q@4 | C5:h@3 A4@1 | B4:h@3 G#4@1 | A4:w@2"
+    lh: "A2:q@5 E3@2 A3@1 E3@2 | F2@5 C3@2 F3@1 C3@2 | C3@5 G3@2 C4@1 G3@2 | G2@5 D3@2 G3@1 D3@2 | A2:q@5 E3@2 A3@1 E3@2 | F2@5 C3@2 F3@1 C3@2 | E2@5 B2@2 E3@1 B2@2 | A2:w@5"
+    chords: "Am | F | C | G | Am | F | E | Am"
+- id: city-lights
+  title: Thành phố lên đèn
+  composer: Pianora
+  genre: Pop ballad
+  period: Đương đại
+  difficulty: 3.4
+  need: {chords: 30, coordination: 30, arpeggios: 27, expression: 26}
+  techniques: [Đổi kiểu đệm, Dời tay phải một quãng tám, Vòng I V vi IV]
+  goals: [Tạo tương phản giữa verse và chorus, Giữ tempo khi đổi kiểu đệm]
+  why: Một bài hát hoàn chỉnh thu nhỏ với verse, chorus và kết.
+  strategy: ["Tập ô 4 và 5 trước tiên.", "Chơi verse thật thưa.", "Đổi pedal theo từng hợp âm."]
+  hard: Chỗ chuyển từ ô 4 sang ô 5.
+  sections: [{name: Verse, from: 1, to: 4}, {name: Chorus, from: 5, to: 8}, {name: Kết, from: 9, to: 9}]
+  tempos: [52, 60, 69, 80]
+  source: Sáng tác gốc cho Pianora.
+  license: CC BY 4.0
+  score:
+    tempo: 80
+    rh: "E4:q@3 E4 D4@2 C4@1 | C4:h@1 E4@3 | F4:q@4 F4 E4@3 D4@2 | D4:h.@2 r:q | G4:h@1 E5:q@5 D5@4 | D5:h.@4 B4:q@2 | C5:h@3 E5:q@5 C5@3 | A4:w@1 | C5:w@3"
+    lh: "C3:w@1 | A2:w@3 | F2:w@5 | G2:w@4 | C3:q@5 G3@2 C4@1 G3@2 | G2@5 D3@2 G3@1 D3@2 | A2@5 E3@2 A3@1 E3@2 | F2@5 C3@2 F3@1 C3@2 | C3:w@5"
+    chords: "C | Am | F | G | C | G | Am | F | C"

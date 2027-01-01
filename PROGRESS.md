@@ -5,6 +5,9 @@
 - Soạn 47 bài Level 0 đến 2, 23 chủ đề nhạc lý, 76 thuật ngữ, 10 tác phẩm, 762 bài kỹ thuật.
 - Kiểm thử: xem TESTING.md.
 
+## 2027-01-02, phiên 1 (tiếp)
+- Soạn đủ 41 bài Level 3, gồm nhập môn hướng A và B. Thêm 4 tác phẩm: Minuet sân nhà, Minuet Sol trưởng của Petzold (giản lược), Trăng cuối sông, Thành phố lên đèn.
+
 ## Làm tiếp từ đâu
 1. Đọc KNOWN_LIMITATIONS.md và IMPLEMENTATION_PLAN.md.
-2. Việc lớn nhất: soạn Level 3 trong `content/lessons/L3.yaml`, theo tên bài ở mục `planned` của `content/curriculum.yaml`.
+2. Việc lớn nhất: soạn Level 4 trong `content/lessons/L4.yaml`, theo tên bài ở mục `planned` của `content/curriculum.yaml`.

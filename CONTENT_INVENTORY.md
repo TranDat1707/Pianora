@@ -7,7 +7,7 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 0 | Làm quen với piano | 3/3 | 11 | 0 | Đã soạn đầy đủ |
 | 1 | Nhập môn | 6/6 | 17 | 0 | Đã soạn đầy đủ |
 | 2 | Sơ cấp | 6/6 | 19 | 0 | Đã soạn đầy đủ |
-| 3 | Cơ bản nâng cao | 5/11 | 21 | 20 | Đang soạn |
+| 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
 | 4 | Tiền trung cấp | 0/12 | 0 | 43 | Mới có khung, chưa soạn bài |
 | 5 | Trung cấp | 0/11 | 0 | 42 | Mới có khung, chưa soạn bài |
 | 6 | Trung cấp cao | 0/10 | 0 | 38 | Mới có khung, chưa soạn bài |
@@ -16,10 +16,10 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **68**; đã lên khung nhưng chưa soạn: **252**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 332; câu hỏi lý thuyết: 207.
+- Tổng bài học đã soạn đầy đủ: **88**; đã lên khung nhưng chưa soạn: **232**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 418; câu hỏi lý thuyết: 267.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 10. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 14. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -130,3 +130,35 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L3M5-2` Móc kép
 - `L3M5-3` Móc đơn chấm dôi
 - `L3M5-4` Đảo phách
+
+### L3M6 Bốn hợp âm
+- `L3M6-1` Hợp âm vi
+- `L3M6-2` Vòng bốn hợp âm
+- `L3M6-3` Đổi giọng cho vòng hòa âm
+- `L3M6-4` Đệm đảo phách nhẹ
+
+### L3M7 Độc lập hai tay
+- `L3M7-1` Legato chống staccato
+- `L3M7-2` To chống nhỏ
+- `L3M7-3` Tay trái rải, tay phải hát
+
+### L3M8 Thị tấu và cảm âm
+- `L3M8-1` Ba mươi giây trước khi đọc
+- `L3M8-2` Đọc theo nhóm
+- `L3M8-3` Nghe âm giai trưởng thứ
+- `L3M8-4` Chép bốn nốt
+
+### L3M9 Tác phẩm Level 3
+- `L3M9-1` Phong cách minuet
+- `L3M9-2` Ballad La thứ
+- `L3M9-3` Chuẩn bị biểu diễn nhỏ
+
+### PA1 Nhập môn cổ điển
+- `PA1-1` Minuet và gavotte
+- `PA1-2` Câu nhạc cân đối
+- `PA1-3` Kế hoạch học một bài cổ điển
+
+### PB1 Nhập môn pop và ballad
+- `PB1-1` Cấu trúc bài hát
+- `PB1-2` Verse nhẹ chorus đầy
+- `PB1-3` Ballad đầu tiên
