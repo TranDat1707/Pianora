@@ -56,7 +56,7 @@ export const Sheet = forwardRef<SheetHandle, Props>(function Sheet({ score, mark
             if (it.code.includes('.')) Dot.buildAndAttach([n], { all: true })
             it.names.forEach((_, i) => {
               if (acc[k]![i]) n.addModifier(new Accidental(acc[k]![i]!), i)
-              if (fingers && it.fingers[i]) n.addModifier(new FretHandFinger(String(it.fingers[i])).setPosition(h === 'R' ? 3 : 4), i)
+              if (fingers && it.fingers[i]) n.addModifier(new FretHandFinger(String(it.fingers[i])).setPosition(it.names.length > 1 ? 1 : h === 'R' ? 3 : 4), i)
               made.push({ id: it.ids[i]!, note: n, i })
             })
             if (it.staccato) n.addModifier(new Articulation('a.').setPosition(3), 0)
@@ -82,7 +82,9 @@ export const Sheet = forwardRef<SheetHandle, Props>(function Sheet({ score, mark
             })
           })
         })
-        if (score.chords[m]) { ctx.save(); ctx.setFont('Be Vietnam Pro', 12, '600'); ctx.fillText(score.chords[m]!.replace(/#/g, '♯').replace(/([A-G])b/g, '$1♭'), startX + 8, y + (Math.max(...ys) > 79 ? 2 : 14)); ctx.restore() }
+        if (score.chords[m]) { ctx.save(); ctx.setFont('Be Vietnam Pro', 12, '600'); const cs = score.chords[m]!.split(/\s+/), q0 = m * score.measureLen, here = anchors.current.filter((a) => a.q >= q0 - 1e-6 && a.q < q0 + score.measureLen - 1e-6)
+          cs.forEach((c, k) => { const q = q0 + (k * score.measureLen) / cs.length, at = k ? here.filter((a) => a.q >= q - 1e-6).sort((a, b) => a.q - b.q)[0] : undefined
+            ctx.fillText(c.replace(/#/g, '♯').replace(/([A-G])b/g, '$1♭').replace(/b5/, '♭5'), at ? at.x / scale - 6 : startX + 8 + (k ? (k * (x + mw - startX)) / cs.length : 0), y + (Math.max(...ys) > 79 ? 2 : 14)) }); ctx.restore() }
         anchors.current.push({ q: m * score.measureLen + score.measureLen - 0.001, x: (x + mw - 4) * scale, y: y * scale, h: (grand ? 200 : 100) * scale })
         rs.push({ m, x: x * scale, y: y * scale, w: mw * scale, h: (grand ? 210 : 105) * scale })
         x += mw
