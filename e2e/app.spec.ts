@@ -9,7 +9,7 @@ test('every screen opens without errors or sideways scrolling @phone', async ({ 
 })
 test('English switch and dark theme persist after reload', async ({ page }) => {
   await onboard(page); await go(page, '/settings'); await page.getByRole('radio', { name: 'English' }).click(); await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
-  await page.getByRole('radio', { name: 'Dark' }).click(); await page.reload(); await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible(); await expect(page.locator('html')).toHaveClass(/dark/)
+  await page.getByRole('radio', { name: 'Dark' }).click(); await expect(page.locator('html')).toHaveClass(/dark/); await page.reload(); await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible(); await expect(page.locator('html')).toHaveClass(/dark/)
 })
 test('guided mode follows the computer keyboard and records a result', async ({ page }) => {
   await onboard(page); await go(page, '/songs/three-steps'); await page.getByRole('button', { name: 'Bắt đầu chơi' }).click(); await expect(page.getByText('Bước 1/13')).toBeVisible()
@@ -27,7 +27,10 @@ test('performance with simulated MIDI is scored, and mistakes are located', asyn
   await page.getByRole('button', { name: 'Chơi lại' }).click(); await playAfterCountIn(page, sec.map((n, i) => (i === 7 ? [65, n[1], n[2]] : n))); await expect(total).toBeVisible({ timeout: 20000 })
   await page.getByRole('button', { name: /^Ô 3:/ }).click(); await expect(page.getByText(/Đã nhấn F4 thay cho nốt cần chơi/)).toBeVisible()
 })
-test('a lesson can be finished, unlocks the next, and survives reload', async ({ page }) => {
+// The ear challenge cannot be passed by guessing, so the test "listens": without samples the engine plays plain tones whose pitch we can read.
+test.describe(() => { test.use({ serviceWorkers: 'block' }); test('a lesson can be finished, unlocks the next, and survives reload', async ({ page }) => {
+  await page.route(/\.(mp3|ogg)$/, (r) => r.abort())
+  await page.addInitScript(() => { const heard: number[] = []; (window as never as Record<string, unknown>).heard = heard; const start = OscillatorNode.prototype.start; OscillatorNode.prototype.start = function (w?: number) { if (this.type === 'triangle') heard.push(this.frequency.value); start.call(this, w) } })
   await onboard(page); await go(page, '/module/L0M1'); await expect(page.getByText('Cần học bài trước').first()).toBeVisible(); await go(page, '/lesson/L0M1-1')
   const main = page.locator('#main'), next = page.getByRole('button', { name: /^(Tiếp tục|Hoàn thành)$/ })
   for (let g = 0; g < 200; g++) {
@@ -40,12 +43,17 @@ test('a lesson can be finished, unlocks the next, and survives reload', async ({
     const box = main.getByRole('checkbox'); if (await box.count()) { for (const b of await box.all()) if (!(await b.isChecked())) await b.check(); continue }
     const show = page.getByRole('button', { name: 'Cho tôi xem phím' })
     if (await show.count()) { const n = await main.locator('[data-midi]').evaluateAll((ks) => ks.length); if (n) { await show.click(); const k = await main.locator('[data-midi]').evaluateAll((ks) => Number((ks as HTMLElement[]).find((x) => x.style.background.includes('--gold'))?.dataset.midi)); const b = (await main.locator(`[data-midi="${k}"]`).boundingBox())!; await page.mouse.click(b.x + b.width / 2, b.y + b.height - 8); continue } }
+    const higher = main.getByRole('button', { name: /Cao hơn/ }), lower = main.getByRole('button', { name: /Thấp hơn/ })
+    if (await higher.count() && await lower.count() && await main.getByText('Nốt thứ hai so với nốt thứ nhất').count()) {
+      await page.evaluate(() => { (window as never as { heard: number[] }).heard.length = 0 }); await main.getByRole('button', { name: 'Nghe' }).click()
+      await page.waitForFunction(() => (window as never as { heard: number[] }).heard.length >= 2); const h = await page.evaluate(() => (window as never as { heard: number[] }).heard); await (h[1]! > h[0]! ? higher : lower).click(); continue
+    }
     // choose an option; the quiz tells which one was right, and a failed quiz can be retried
     const opts = main.locator('section .grid button'); if (await opts.count()) { await opts.nth(g % (await opts.count())).click(); continue }
     await page.waitForTimeout(100)
   }
   await expect(page.getByText('Hoàn thành bài học')).toBeVisible(); await page.reload(); await go(page, '/module/L0M1'); await expect(page.getByText('Đã xong').first()).toBeVisible(); await expect(page.getByText('Sẵn sàng').first()).toBeVisible()
-})
+}) })
 test('daily session: start, pause, skip, finish; state survives reload', async ({ page }) => {
   await onboard(page); await page.getByRole('button', { name: 'Tôi chỉ có 10 phút' }).click(); await page.getByRole('button', { name: 'Bắt đầu' }).click(); await expect(page.getByText(/1\/\d/).first()).toBeVisible()
   await page.getByRole('button', { name: 'Tạm dừng' }).click(); await expect(page.getByText('Đang tạm dừng')).toBeVisible(); await page.getByRole('button', { name: 'Bỏ qua' }).click(); await page.reload(); await expect(page.getByText(/2\/\d/).first()).toBeVisible()

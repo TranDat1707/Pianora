@@ -77,9 +77,9 @@ class PianoEngine {
     } else { // simple tone until samples arrive
       const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = midiToFreq(midi); o.connect(gain); src = o
       gain.gain.setValueAtTime(0.0001, when); gain.gain.linearRampToValueAtTime(0.35 * v, when + 0.008); gain.gain.exponentialRampToValueAtTime(0.001, when + 2.5)
-      o.stop(when + 2.6)
     }
     gain.connect(this.master); src.start(when)
+    if (src instanceof OscillatorNode) src.stop(when + 2.6) // stop() is only legal after start()
     return { gain, src, at: when }
   }
   private release(v: Voice, when: number) {
@@ -88,7 +88,7 @@ class PianoEngine {
     try { v.src.stop(t + 0.7) } catch { /* already stopped */ }
   }
   noteOn(midi: number, vel = 80) {
-    if (!this.ctx) { void this.start(); return }
+    if (!this.ctx) void this.start() // creates the context at once, so the very first key already sounds
     this.sustained.delete(midi)
     this.held.get(midi)?.forEach((v) => this.release(v, this.now))
     this.held.set(midi, [this.voice(midi, vel, this.now)])

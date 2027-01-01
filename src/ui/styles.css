@@ -50,6 +50,7 @@
   .prose-p td, .prose-p th { @apply border-b border-line py-1.5 pr-6 text-left; }
 }
 .sheet svg { display: block; }
+.sheet .vf-stem path, .sheet .vf-stem rect { stroke: var(--ink); }
 .sheet svg * { transition: fill 0.12s, stroke 0.12s; }
 .sheet .nh-rh, .sheet .nh-rh * { fill: var(--rh); } .sheet .nh-lh, .sheet .nh-lh * { fill: var(--lh); }
 .sheet .nh-good, .sheet .nh-good * { fill: var(--accent); } .sheet .nh-bad, .sheet .nh-bad * { fill: var(--bad); } .sheet .nh-off, .sheet .nh-off * { fill: var(--gold); }
@@ -65,3 +66,8 @@
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media print { nav, .no-print { display: none !important; } }
 @media (max-height: 480px) and (orientation: landscape) { .tabs { position: static; display: none; } }
+
+/* Phones held sideways: give the height to the keyboard and the score. */
+@media (max-height: 480px) and (orientation: landscape) {
+  header h1 { font-size: 1.25rem; } header p { display: none; } header { margin-bottom: 0.5rem !important; } .enter { padding-top: 0.5rem !important; }
+}
