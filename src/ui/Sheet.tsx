@@ -63,15 +63,25 @@ export const Sheet = forwardRef<SheetHandle, Props>(function Sheet({ score, mark
             return n
           })
           const voice = new Voice({ numBeats: score.time[0], beatValue: score.time[1] }).setMode(2); voice.addTickables(notes)
-          const tuplets: Tuplet[] = []; let run: StaveNote[] = []
-          items.forEach((it, k) => { if (it.code.endsWith('3')) { run.push(notes[k]!); if (run.length === 3) { tuplets.push(new Tuplet(run, { numNotes: 3, notesOccupied: 2 })); run = [] } } else run = [] })
+          // a triplet group ends when its notes fill a beat, so long-short swing pairs are bracketed in twos
+          const tuplets: Tuplet[] = []; let run: StaveNote[] = [], sum3 = 0
+          items.forEach((it, k) => {
+            if (!it.code.endsWith('3')) { run = []; sum3 = 0; return }
+            run.push(notes[k]!); sum3 += it.dur
+            if (Math.abs(sum3 - Math.round(sum3)) > 1e-3 && Math.abs(sum3 - 0.5) > 1e-3) return
+            tuplets.push(new Tuplet(run, { numNotes: 3, notesOccupied: 2 })); run = []; sum3 = 0
+          })
           const beams = Beam.generateBeams(notes.filter((_, k) => items[k]!.dur < 1 || true), { groups: [beatLength(score.time) === 1.5 ? new Fraction(3, 8) : new Fraction(1, 4)] })
           return { voice, stave: staves[hi]!, notes, items, beams, tuplets }
         })
         const f = new Formatter(); all.forEach((a) => f.joinVoices([a.voice]))
         f.format(all.map((a) => a.voice), Math.max(30, x + mw - startX - 14))
         all.forEach((a) => {
-          a.voice.draw(ctx, a.stave); a.beams.forEach((b) => b.setContext(ctx).draw()); a.tuplets.forEach((tp) => tp.setContext(ctx).draw())
+          a.voice.draw(ctx, a.stave); a.beams.forEach((b) => b.setContext(ctx).draw()); a.tuplets.forEach((tp) => {
+            // chord symbols sit above the staff, so a bracket goes below; beamed triplets only carry a number
+            if (score.chords.length && tp.getNotes().some((n) => !n.hasBeam())) tp.setTupletLocation(-1)
+            tp.setContext(ctx).draw()
+          })
           a.items.forEach((it, k) => {
             const n = a.notes[k]!
             if (!(it.rest && it.dur === score.measureLen)) anchors.current.push({ q: it.start, x: (n.getAbsoluteX() + 6) * scale, y: y * scale, h: (grand ? 200 : 100) * scale })

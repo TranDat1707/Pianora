@@ -10,16 +10,16 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 | 3 | Cơ bản nâng cao | 11/11 | 41 | 0 | Đã soạn đầy đủ |
 | 4 | Tiền trung cấp | 12/12 | 43 | 0 | Đã soạn đầy đủ |
 | 5 | Trung cấp | 11/11 | 42 | 0 | Đã soạn đầy đủ |
-| 6 | Trung cấp cao | 6/10 | 23 | 15 | Đang soạn |
+| 6 | Trung cấp cao | 10/10 | 38 | 0 | Đã soạn đầy đủ |
 | 7 | Nâng cao | 0/12 | 0 | 40 | Mới có khung, chưa soạn bài |
 | 8 | Nhạc công nâng cao | 0/11 | 0 | 35 | Mới có khung, chưa soạn bài |
 | 9 | Làm chủ biểu diễn | 0/7 | 0 | 21 | Mới có khung, chưa soạn bài |
 | 10 | Nhạc công độc lập | 0/5 | 0 | 13 | Mới có khung, chưa soạn bài |
 
-- Tổng bài học đã soạn đầy đủ: **196**; đã lên khung nhưng chưa soạn: **124**; tổng số module: 94.
-- Hoạt động thực hành trong bài: 884; câu hỏi lý thuyết: 591.
+- Tổng bài học đã soạn đầy đủ: **211**; đã lên khung nhưng chưa soạn: **109**; tổng số module: 94.
+- Hoạt động thực hành trong bài: 951; câu hỏi lý thuyết: 636.
 - Bài kỹ thuật sinh tự động, khác tham số và đã kiểm thử: 762 (chưa tính các bài sinh theo seed).
-- Tác phẩm trong thư viện: 18. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
+- Tác phẩm trong thư viện: 21. Chủ đề nhạc lý: 23. Thuật ngữ: 76. Lộ trình chuyên sâu: 8.
 
 ## Bài đã soạn
 
@@ -328,3 +328,26 @@ Tệp này do `npm run content` tự tạo từ thư mục `content/`. Không s�
 - `L6M6-2` Pedal nửa
 - `L6M6-3` Pedal una corda
 - `L6M6-4` Nocturne dễ
+
+### L6M7 Cửa vào jazz
+- `L6M7-1` Swing
+- `L6M7-2` Vòng ii V I
+- `L6M7-3` Shell voicing
+- `L6M7-4` Đọc lead sheet
+
+### L6M8 Tái hòa âm cơ bản
+- `L6M8-1` Thay hợp âm song song
+- `L6M8-2` Thêm át phụ
+- `L6M8-3` Bass đi từng bậc
+- `L6M8-4` Tái hòa âm bài Ngôi sao nhỏ
+
+### PD1 Jazz I
+- `PD1-1` Blues với hợp âm bảy
+- `PD1-2` Comping hai tay
+- `PD1-3` Solo trên blues
+- `PD1-4` Standard đầu tiên
+
+### PB2 Phối ballad
+- `PB2-1` Bè giữa
+- `PB2-2` Tái hòa âm nhẹ
+- `PB2-3` Chuyển giọng ở điệp khúc cuối

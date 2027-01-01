@@ -10,7 +10,8 @@
 - GitHub Pages đã chạy: https://trandat1707.github.io/Pianora/.
 - Soạn đủ 43 bài Level 4, gồm nhập môn hướng C, F, G. Thêm tác phẩm Andante trong vườn.
 - Soạn đủ 42 bài Level 5, gồm nhập môn hướng E và H. Thêm 3 tác phẩm gốc: Tiếng vọng hai bên, Ngày trở lại, Đường về nhà.
+- Soạn đủ 38 bài Level 6, gồm nhập môn hướng D và phần hai hướng B. Thêm 3 tác phẩm gốc: Sinfonia nhỏ, Bên cửa sổ, Quán nhỏ góc phố. Bộ kiểm nội dung giờ chặn mã và tên tác phẩm trùng nhau.
 
 ## Làm tiếp từ đâu
 1. Đọc KNOWN_LIMITATIONS.md và IMPLEMENTATION_PLAN.md.
-2. Việc lớn nhất: soạn Level 6 trong `content/lessons/L6.yaml`, theo tên bài ở mục `planned` của `content/curriculum.yaml`.
+2. Việc lớn nhất: soạn Level 7 trong `content/lessons/L7.yaml`, theo tên bài ở mục `planned` của `content/curriculum.yaml`.

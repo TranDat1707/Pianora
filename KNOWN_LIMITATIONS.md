@@ -1,7 +1,7 @@
 # Giới hạn đã biết
 
 **Nội dung**
-- Level 6 đến 10 chưa có bài học chi tiết (147 bài). Ứng dụng hiện rõ điều này.
+- Level 7 đến 10 chưa có bài học chi tiết (109 bài). Ứng dụng hiện rõ điều này.
 - Bài học chỉ có tiếng Việt.
 - Thư viện có 15 tác phẩm ngắn. Bản soạn chưa được giáo viên piano duyệt hay đối chiếu với ấn bản.
 
@@ -20,3 +20,4 @@
 **Kỹ thuật**
 - Gia sư AI chưa chạy với khóa thật.
 - `npm audit` báo 4 cảnh báo mức vừa trong công cụ đóng gói PWA, không nằm trong ứng dụng chạy thật. Chờ bản vá của thư viện.
+- Hoa mỹ (trill, mordent, nốt tựa) được viết ra thành nốt thật, chưa có ký hiệu hoa mỹ riêng trên khuông. Swing viết bằng liên ba. Rubato, pedal nửa và pedal trái do người học tự nghe; ứng dụng không chấm.
