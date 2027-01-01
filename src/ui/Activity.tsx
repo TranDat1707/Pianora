@@ -28,7 +28,7 @@ function Choice({ ex, onDone }: P<ChoiceExercise>) {
   const { tl, t } = useApp(), [picked, setPicked] = useState<string | null>(null), score = useMemo(() => (ex.staff ? parseScore(ex.staff) : null), [ex])
   const heard = useRef(false)
   const listen = useCallback(() => { heard.current = true; void engine.cue(ex.cue!) }, [ex])
-  useEffect(() => { if (ex.cue && engine.ctx?.state === 'running' && !heard.current) listen() }, [ex, listen])
+  useEffect(() => { if (ex.cue && engine.live && !heard.current) listen() }, [ex, listen])
   const choose = (id: string) => { if (picked) return; markActive(); setPicked(id); onDone({ score: id === ex.answer ? 100 : 0, assist: 0, ...(id === ex.answer ? {} : { confusion: [ex.answer, id] as [string, string] }) }) }
   useEffect(() => { const f = (e: KeyboardEvent) => { const o = ex.options[+e.key - 1]; if (o && !(e.target as HTMLElement).closest('input,textarea')) choose(o.id) }; addEventListener('keydown', f); return () => removeEventListener('keydown', f) })
   const marks = useMemo(() => new Map<number, KeyMark>((ex.keys ?? []).map((m) => [m, { tone: 'hint' }])), [ex])
@@ -52,7 +52,7 @@ function Keys({ ex, onDone }: P<KeysExercise>) {
   const miss = useRef(new Set<number>()), hinted = useRef(0), got = useRef(new Set<number>()), at = useRef(0), fin = useRef(false)
   const score = useMemo(() => (ex.staff ? parseScore(ex.staff) : null), [ex])
   const listen = useCallback(() => void engine.cue(ex.cue!), [ex])
-  useEffect(() => { if (ex.cue && engine.ctx?.state === 'running') listen() }, [ex, listen])
+  useEffect(() => { if (ex.cue && engine.live) listen() }, [ex, listen])
   const same = (a: number, b: number) => (ex.anyOctave ? mod(a - b, 12) === 0 : a === b)
   useEffect(() => onNote((e) => {
     if (e.type === 'off' || fin.current) return

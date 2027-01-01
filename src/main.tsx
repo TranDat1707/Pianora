@@ -39,7 +39,13 @@ const NotFound = () => { const { t } = useApp(); return <Page title={t('Không t
 
 function Update() {
   const { t } = useApp(), [up, setUp] = useState<(() => void) | null>(null), [off, setOff] = useState(!navigator.onLine)
-  useEffect(() => { const go = registerSW({ onNeedRefresh: () => setUp(() => () => void go(true)) }); const f = () => setOff(!navigator.onLine); addEventListener('online', f); addEventListener('offline', f); return () => { removeEventListener('online', f); removeEventListener('offline', f) } }, [])
+  useEffect(() => {
+    registerSW({}); const f = () => setOff(!navigator.onLine), sw = navigator.serviceWorker, had = !!sw?.controller
+    // a new version takes over at once: reload straight away just after opening, otherwise ask, so practice is not cut off
+    const fresh = () => { if (!had) return; if (performance.now() < 15000) location.reload(); else setUp(() => () => location.reload()) }
+    addEventListener('online', f); addEventListener('offline', f); sw?.addEventListener('controllerchange', fresh)
+    return () => { removeEventListener('online', f); removeEventListener('offline', f); sw?.removeEventListener('controllerchange', fresh) }
+  }, [])
   if (up) return <div role="status" className="flex flex-wrap items-center justify-center gap-3 bg-accent-soft px-4 py-2 text-sm">{t('Có phiên bản mới.', 'A new version is ready.')}<button className="font-semibold text-accent underline" onClick={up}>{t('Cập nhật', 'Update')}</button></div>
   return off ? <div role="status" className="bg-sunk px-4 py-1.5 text-center text-sm text-mute">{t('Đang ngoại tuyến. Bài học và tiến độ vẫn dùng bình thường.', 'Offline. Lessons and progress still work.')}</div> : null
 }
@@ -76,4 +82,6 @@ function Shell() {
     </div>
   )
 }
+// a screen from an older version is gone after an update: load the new version once
+addEventListener('vite:preloadError', () => { const k = 'pianora-reloaded'; if (Date.now() - Number(sessionStorage.getItem(k) ?? 0) > 30000) { sessionStorage.setItem(k, String(Date.now())); location.reload() } })
 createRoot(document.getElementById('root')!).render(<StrictMode><HashRouter><AppProvider>{(ready) => (ready ? <Shell /> : <div className="p-10 text-mute" role="status">Pianora</div>)}</AppProvider></HashRouter></StrictMode>)
